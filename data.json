@@ -1,0 +1,771 @@
+{
+  "site_info": {
+    "name_en": "GUIZHOU XIANGFENG TEA CO.,LTD.",
+    "name_zh": "贵州湘丰茶叶有限公司",
+    "short_en": "Xiangfeng Tea",
+    "short_zh": "湘丰茶叶",
+    "desc_en": "Professional Chinese tea manufacturer and exporter with over 20 years of experience. We supply organic green tea, black tea, white tea, oolong tea and more to 70+ countries worldwide.",
+    "desc_zh": "拥有20余年行业经验的专业茶叶生产出口商，为全球70多个国家供应有机绿茶、红茶、白茶、乌龙茶等全品类茶叶产品。"
+  },
+  "images": {
+    "hero_bg": "https://picsum.photos/id/225/1920/1080",
+    "hero_main": "https://picsum.photos/id/430/800/1000",
+    "product_green": "https://picsum.photos/id/493/600/400",
+    "product_black": "https://picsum.photos/id/312/600/400",
+    "product_oolong": "https://picsum.photos/id/225/600/400",
+    "product_white": "https://picsum.photos/id/488/600/400",
+    "product_yellow": "https://picsum.photos/id/442/600/400",
+    "product_dark": "https://picsum.photos/id/431/600/400",
+    "product_flower": "https://picsum.photos/id/287/600/400",
+    "cert_1": "https://picsum.photos/id/1015/800/600",
+    "cert_2": "https://picsum.photos/id/1016/800/600",
+    "cert_3": "https://picsum.photos/id/1018/800/600",
+    "cert_4": "https://picsum.photos/id/1019/800/600",
+    "cert_5": "https://picsum.photos/id/1020/800/600",
+    "cert_6": "https://picsum.photos/id/1021/800/600",
+    "cert_7": "https://picsum.photos/id/1022/800/600",
+    "cert_8": "https://picsum.photos/id/1023/800/600",
+    "cert_9": "https://picsum.photos/id/1024/800/600",
+    "cert_10": "https://picsum.photos/id/1025/800/600",
+    "cert_11": "",
+    "cert_12": "",
+    "cert_13": "",
+    "cert_14": "",
+    "cert_15": "",
+    "cert_16": "",
+    "cert_17": "",
+    "cert_18": "",
+    "cert_19": "",
+    "cert_20": ""
+  },
+  "contact_info": {
+    "email_1": "info@xiangfengtea.com",
+    "email_2": "export@xiangfengtea.com",
+    "phone_1": "+86 731 8465 2476",
+    "phone_2": "+86 731 8465 2208",
+    "address_1": "Changsha, Hunan Province, China",
+    "address_2": "Anshun, Guizhou Province, China"
+  },
+  "about_video": {
+    "embed_code": "",
+    "direct_url": ""
+  },
+  "social_links": [
+    {
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@XiangfengTea"
+    },
+    {
+      "platform": "linkedin",
+      "url": "https://cn.linkedin.com/company/xiangfengtea"
+    },
+    {
+      "platform": "phone",
+      "url": "tel:+8673184652476"
+    },
+    {
+      "platform": "wechat",
+      "url": "#contact"
+    }
+  ],
+  "exhibitions": [
+    {
+      "id": 1,
+      "date": "1 - 3 April 2026",
+      "name": "UzFood 2026",
+      "location": "Uzexpocentre NEC, Tashkent, Uzbekistan",
+      "booth": "F92",
+      "status": "confirmed"
+    },
+    {
+      "id": 2,
+      "date": "Coming Soon",
+      "name": "BIOFACH 2026",
+      "location": "Nuremberg, Germany",
+      "booth": "TBA",
+      "status": "upcoming"
+    },
+    {
+      "id": 3,
+      "date": "Coming Soon",
+      "name": "Gulfood 2026",
+      "location": "Dubai, UAE",
+      "booth": "TBA",
+      "status": "upcoming"
+    }
+  ],
+  "brochure_url": "",
+  "cert_icons": {
+    "cert_eu": "",
+    "cert_us": "",
+    "cert_haccp": "",
+    "cert_iso": "",
+    "cert_fairtrade": ""
+  },
+  "news_summary": [
+    {
+      "id": 1,
+      "date": "2026-04-01",
+      "title_en": "Xiangfeng Tea Debuts at UzFood 2026 in Tashkent",
+      "title_zh": "湘丰茶叶亮相2026年乌兹别克斯坦食品展",
+      "title_ru": "Xiangfeng Tea дебютирует на UzFood 2026",
+      "title_de": "Xiangfeng Tea debütiert auf der UzFood 2026",
+      "summary_en": "Our team participated in UzFood 2026, showcasing premium organic teas.",
+      "summary_zh": "团队参展UzFood 2026，展示优质有机茶叶。",
+      "summary_ru": "Наша команда участвовала в UzFood 2026.",
+      "summary_de": "Unser Team nahm an der UzFood 2026 teil.",
+      "image": ""
+    },
+    {
+      "id": 2,
+      "date": "2026-03-15",
+      "title_en": "New Organic Green Tea Line Launched",
+      "title_zh": "全新有机绿茶系列推出",
+      "title_ru": "Запущена новая линейка органического зелёного чая",
+      "title_de": "Neue Bio-Grüntee-Linie eingeführt",
+      "summary_en": "Introducing our latest organic green tea collection with EU and USDA certification.",
+      "summary_zh": "推出最新有机绿茶系列，获欧盟和美国农业部认证。",
+      "summary_ru": "Представляем новую коллекцию органического зелёного чая.",
+      "summary_de": "Wir stellen unsere neueste Bio-Grüntee-Kollektion vor.",
+      "image": ""
+    },
+    {
+      "id": 3,
+      "date": "2026-02-20",
+      "title_en": "ISO 9001:2015 Certification Awarded",
+      "title_zh": "获得ISO 9001:2015认证",
+      "title_ru": "Получена сертификация ISO 9001:2015",
+      "title_de": "ISO 9001:2015 Zertifizierung erhalten",
+      "summary_en": "Xiangfeng Tea awarded ISO 9001:2015 certification for quality management.",
+      "summary_zh": "湘丰茶叶荣获ISO 9001:2015质量管理体系认证。",
+      "summary_ru": "Xiangfeng Tea получила сертификацию ISO 9001:2015.",
+      "summary_de": "Xiangfeng Tea erhielt ISO 9001:2015 Zertifizierung.",
+      "image": ""
+    },
+    {
+      "id": 4,
+      "date": "2026-01-10",
+      "title_en": "New European Distribution Partnership",
+      "title_zh": "与欧洲分销商建立新合作",
+      "title_ru": "Новое партнёрство с европейскими дистрибьюторами",
+      "title_de": "Neue europäische Vertriebspartnerschaft",
+      "summary_en": "New partnership with leading tea importers in Germany and Netherlands.",
+      "summary_zh": "与德国和荷兰领先茶叶进口商建立新合作。",
+      "summary_ru": "Новое партнёрство с ведущими импортёрами чая.",
+      "summary_de": "Neue Partnerschaft mit führenden Teeimporteuren.",
+      "image": ""
+    },
+    {
+      "id": 5,
+      "date": "2025-12-05",
+      "title_en": "World Tea Expo 2025 Showcase",
+      "title_zh": "2025世界茶叶博览会参展",
+      "title_ru": "Участие в World Tea Expo 2025",
+      "title_de": "Teilnahme an der World Tea Expo 2025",
+      "summary_en": "Export team attended World Tea Expo in Las Vegas, meeting international buyers.",
+      "summary_zh": "出口团队参加拉斯维加斯世界茶叶博览会。",
+      "summary_ru": "Экспортная команда посетила World Tea Expo.",
+      "summary_de": "Exportteam nahm an der World Tea Expo teil.",
+      "image": ""
+    },
+    {
+      "id": 6,
+      "date": "2025-11-18",
+      "title_en": "Organic White Tea Available for Export",
+      "title_zh": "有机白茶开放出口供应",
+      "title_ru": "Органический белый чай доступен для экспорта",
+      "title_de": "Bio-Weißtee für Export verfügbar",
+      "summary_en": "New batch of organic white teas certified and ready for global export.",
+      "summary_zh": "新批次有机白茶完成认证，开放全球出口。",
+      "summary_ru": "Новая партия органического белого чая готова к экспорту.",
+      "summary_de": "Neue Charge Bio-Weißtee exportbereit.",
+      "image": ""
+    }
+  ],
+  "news_detail": [
+    {
+      "id": 1,
+      "date": "2026-04-01",
+      "title_en": "Xiangfeng Tea Debuts at UzFood 2026 in Tashkent",
+      "title_zh": "湘丰茶叶亮相2026年乌兹别克斯坦食品展",
+      "title_ru": "Xiangfeng Tea дебютирует на UzFood 2026 в Ташкенте",
+      "title_de": "Xiangfeng Tea feiert Debüt auf der UzFood 2026 in Taschkent",
+      "image": "",
+      "image2": "",
+      "image3": "",
+      "content_en": "Our team successfully participated in UzFood 2026, showcasing our premium organic tea series and connecting with buyers from Central Asia.\n\nThe exhibition attracted over 15,000 visitors from 40+ countries. At booth F92, we displayed our latest organic green tea, black tea, and white tea collections.\n\nSeveral promising partnership discussions are underway. Contact us for more information.",
+      "content_zh": "团队成功参加2026年乌兹别克斯坦食品展，展示有机茶叶系列产品。\n\n本次展会吸引了来自40多个国家的超过15000名观众。在F92展位展示最新有机绿茶、红茶和白茶系列。\n\n多项合作洽谈正在进行中。欢迎联系我们了解更多。",
+      "content_ru": "Команда успешно участвовала в UzFood 2026.",
+      "content_de": "Unser Team nahm erfolgreich an der UzFood 2026 teil.",
+      "link": ""
+    },
+    {
+      "id": 2,
+      "date": "2026-03-15",
+      "title_en": "Xiangfeng Tea Launches New Organic Green Tea Line",
+      "title_zh": "湘丰茶叶推出全新有机绿茶系列",
+      "title_ru": "Xiangfeng Tea запускает новую линейку зелёного чая",
+      "title_de": "Xiangfeng Tea bringt neue Bio-Grüntee-Linie",
+      "image": "",
+      "image2": "",
+      "image3": "",
+      "content_en": "We are proud to introduce our latest organic green tea collection, featuring Chunmee and Gunpowder varieties certified by EU and USDA standards.\n\nThe collection includes five distinct grades suitable for retail and foodservice. All products available in packaging from 50g pouches to 5kg bulk.\n\nSamples available for qualified buyers. Contact our export team.",
+      "content_zh": "自豪推出最新有机绿茶系列，包含珍眉和珠茶品种，获欧盟及美国农业部认证。\n\n该系列包括五种等级，适用于零售和餐饮渠道。包装从50克小袋到5公斤大包装可选。\n\n欢迎合格买家索取样品。联系出口团队了解更多。",
+      "content_ru": "Представляем новую коллекцию органического зелёного чая.",
+      "content_de": "Wir stellen unsere neueste Bio-Grüntee-Kollektion vor.",
+      "link": ""
+    },
+    {
+      "id": 3,
+      "date": "2026-02-20",
+      "title_en": "Xiangfeng Tea Receives ISO 9001:2015 Certification",
+      "title_zh": "湘丰茶叶获ISO 9001:2015质量管理体系认证",
+      "title_ru": "Xiangfeng Tea получила сертификацию ISO 9001:2015",
+      "title_de": "Xiangfeng Tea erhält ISO 9001:2015 Zertifizierung",
+      "image": "",
+      "image2": "",
+      "image3": "",
+      "content_en": "Xiangfeng Tea has been awarded ISO 9001:2015 certification, demonstrating our commitment to quality management.\n\nThe audit was conducted by SGS, covering quality documentation, production processes, customer feedback, and continuous improvement.\n\nThis reinforces our position as a reliable partner for global tea distributors.",
+      "content_zh": "湘丰茶叶荣获ISO 9001:2015认证，彰显我们对质量管理的承诺。\n\n审核由SGS进行，涵盖质量文件、生产流程、客户反馈和持续改进。\n\n这巩固了我们作为全球茶叶分销商可靠合作伙伴的地位。",
+      "content_ru": "Xiangfeng Tea получила сертификацию ISO 9001:2015.",
+      "content_de": "Xiangfeng Tea wurde mit ISO 9001:2015 zertifiziert.",
+      "link": ""
+    },
+    {
+      "id": 4,
+      "date": "2026-01-10",
+      "title_en": "New Partnership with European Tea Distributors",
+      "title_zh": "湘丰茶叶与欧洲茶叶分销商建立新合作",
+      "title_ru": "Новое партнёрство с европейскими дистрибьюторами",
+      "title_de": "Neue Partnerschaft mit europäischen Distributoren",
+      "image": "",
+      "image2": "",
+      "image3": "",
+      "content_en": "We announce a new partnership with leading tea importers in Germany and the Netherlands.\n\nInitial product range includes organic green and white tea collections, with plans to expand to black and oolong by Q3 2026.\n\nThis marks a significant milestone in our European market strategy.",
+      "content_zh": "宣布与德国和荷兰领先茶叶进口商建立新分销合作关系。\n\n首批产品线包括有机绿茶和白茶，计划2026年第三季度扩展至红茶和乌龙茶。\n\n这标志着欧洲市场战略的重要里程碑。",
+      "content_ru": "Новое партнёрство с ведущими импортёрами чая в Германии и Нидерландах.",
+      "content_de": "Neue Partnerschaft mit führenden Teeimporteuren in Deutschland und den Niederlanden.",
+      "link": ""
+    },
+    {
+      "id": 5,
+      "date": "2025-12-05",
+      "title_en": "Xiangfeng Tea at World Tea Expo 2025",
+      "title_zh": "湘丰茶叶参展2025世界茶叶博览会",
+      "title_ru": "Xiangfeng Tea на World Tea Expo 2025",
+      "title_de": "Xiangfeng Tea auf der World Tea Expo 2025",
+      "image": "",
+      "image2": "",
+      "image3": "",
+      "content_en": "Our export team attended World Tea Expo 2025 in Las Vegas, conducting over 80 business meetings.\n\nOur booth featured a tasting area for visitors to experience premium organic teas. The show generated significant interest in private label programs.\n\nWe look forward to converting these leads into long-term partnerships.",
+      "content_zh": "出口团队参加拉斯维加斯世界茶叶博览会，进行了80多场商务会议。\n\n展位设有品鉴区展示优质有机茶叶，引发了自有品牌计划的浓厚兴趣。\n\n期待将这些意向转化为长期合作。",
+      "content_ru": "Экспортная команда посетила World Tea Expo 2025.",
+      "content_de": "Exportteam nahm an der World Tea Expo 2025 teil.",
+      "link": ""
+    },
+    {
+      "id": 6,
+      "date": "2025-11-18",
+      "title_en": "Organic White Tea Collection Available for Export",
+      "title_zh": "有机白茶系列开放出口供应",
+      "title_ru": "Коллекция белого чая доступна для экспорта",
+      "title_de": "Weißtee-Kollektion für Export verfügbar",
+      "image": "",
+      "image2": "",
+      "image3": "",
+      "content_en": "New batch of organic white teas (Silver Needle, White Peony, Yunnan White Peony) certified and ready for export.\n\nAll products EU and USDA organic certified. Available in loose leaf, tea bags, and gift boxes.\n\nMinimum order from 50kg. Contact us for pricing and samples.",
+      "content_zh": "新批次有机白茶（白毫银针、白牡丹、云南白牡丹）完成认证，开放出口。\n\n全系产品获欧盟和美国农业部有机认证。提供散叶、茶包和礼盒包装。\n\n最低50公斤起订。联系我们获取报价和样品。",
+      "content_ru": "Новая партия органического белого чая готова к экспорту.",
+      "content_de": "Neue Charge Bio-Weißtee exportbereit.",
+      "link": ""
+    }
+  ],
+  "timeline": [
+    {
+      "year": "1998",
+      "title": {
+        "en": "Founding",
+        "ru": "Основание",
+        "de": "Gründung",
+        "zh": "公司成立"
+      },
+      "desc": {
+        "en": "Changsha Tuojiacha Tea Factory reorganized; Xiangfeng Tea Factory established in Jinjing Town, Changsha County.",
+        "ru": "Реорганизована чайная фабрика Туоцзяча уезда Чанша; основана Xiangfeng Tea Factory в посёлке Цзиньцзин уезда Чанша.",
+        "de": "Die Teefabrik Tuojiacha im Kreis Changsha wurde umorganisiert; die Xiangfeng-Teefabrik wurde in der Gemeinde Jinjing im Kreis Changsha gegründet.",
+        "zh": "长沙县脱甲茶厂改制，长沙县金井镇湘丰茶厂成立。"
+      }
+    },
+    {
+      "year": "2002",
+      "title": {
+        "en": "Industry-Academia Partnership",
+        "ru": "Промышленно-академическое партнёрство",
+        "de": "Industrie-Akademie-Partnerschaft",
+        "zh": "产学研战略合作"
+      },
+      "desc": {
+        "en": "Strategic cooperation with the Institute of Subtropical Agroecology, Chinese Academy of Sciences.",
+        "ru": "Стратегическое сотрудничество с Институтом субтропической агроэкологии Китайской академии наук.",
+        "de": "Strategische Zusammenarbeit mit dem Institut für subtropische Agrarökologie der Chinesischen Akademie der Wissenschaften.",
+        "zh": "与中国科学院亚热带农业生态研究所达成产学研战略合作。"
+      }
+    },
+    {
+      "year": "2005",
+      "title": {
+        "en": "Provincial Key Enterprise",
+        "ru": "Провинциальное ключевое предприятие",
+        "de": "Provinzielles Schlüsselunternehmen",
+        "zh": "省级龙头企业"
+      },
+      "desc": {
+        "en": "Recognized as a Hunan Provincial Key Leading Enterprise in Agricultural Industrialization.",
+        "ru": "Признано ключевым ведущим предприятием сельскохозяйственной индустриализации провинции Хунань.",
+        "de": "Anerkennung als Schlüsselunternehmen der landwirtschaftlichen Industrialisierung der Provinz Hunan.",
+        "zh": "被评定为湖南省农业产业化龙头企业。"
+      }
+    },
+    {
+      "year": "2007",
+      "title": {
+        "en": "Hundred-li Tea Gallery",
+        "ru": "Сотня чайных галерей",
+        "de": "Hundert-li-Tee-Galerie",
+        "zh": "百里茶廊"
+      },
+      "desc": {
+        "en": "Holding established Hunan Baili Tea Gallery Co., Ltd., forming the initial Changsha Green Tea pattern.",
+        "ru": "Основана контролируемая компания Hunan Baili Tea Gallery; сформирована первоначальная схема Чанша Зелёный чай.",
+        "de": "Gründung der kontrollierten Hunan Baili Tea Gallery Co., Ltd.",
+        "zh": "控股成立湖南百里茶廊有限公司，长沙绿茶一廊三片的格局初步形成。"
+      }
+    },
+    {
+      "year": "2010",
+      "title": {
+        "en": "Automated Processing Breakthrough",
+        "ru": "Прорыв в автоматизации",
+        "de": "Durchbruch bei der Automatisierung",
+        "zh": "全国首条全自动生产线"
+      },
+      "desc": {
+        "en": "First fully automated roasted green tea production line in China; Foreign Trade Division established; Changsha Green Tea Engineering Technology Research Center approved.",
+        "ru": "Первая в Китае полностью автоматизированная линия по производству жареного зелёного чая.",
+        "de": "Erste vollautomatisierte Linie für gerösteten grünen Tee in China.",
+        "zh": "长沙湘丰智能装备股份有限公司成功研制全国首条全自动炒青绿茶生产线；外贸事业部成立；获批长沙市绿茶工程技术研究中心。"
+      }
+    },
+    {
+      "year": "2011",
+      "title": {
+        "en": "China Famous Trademark",
+        "ru": "Известный китайский товарный знак",
+        "de": "Bekannte chinesische Marke",
+        "zh": "中国驰名商标"
+      },
+      "desc": {
+        "en": "'Xiangfeng' trademark recognized as China Famous Trademark; Hunan Provincial Enterprise Technology Center approved.",
+        "ru": "Товарный знак Сянфэн признан известным китайским товарным знаком.",
+        "de": "Die Marke Xiangfeng wurde als bekannte chinesische Marke anerkannt.",
+        "zh": "湘丰商标被认定为中国驰名商标；获批湖南省企业技术中心。"
+      }
+    },
+    {
+      "year": "2013",
+      "title": {
+        "en": "Academician Workstation",
+        "ru": "Академическая рабочая станция",
+        "de": "Akademiker-Arbeitsstation",
+        "zh": "院士工作站"
+      },
+      "desc": {
+        "en": "Changsha Academician Workstation approved.",
+        "ru": "Утверждена академическая рабочая станция Чанша.",
+        "de": "Die Changsha-Akademiker-Arbeitsstation wurde genehmigt.",
+        "zh": "获批长沙市院士工作站。"
+      }
+    },
+    {
+      "year": "2014",
+      "title": {
+        "en": "Diversified Subsidiaries",
+        "ru": "Диверсифицированные дочерние компании",
+        "de": "Diversifizierte Tochtergesellschaften",
+        "zh": "多元化子公司"
+      },
+      "desc": {
+        "en": "Wholly-owned Hunan Xiangfeng Tea Tourism Development and Changsha Xiangfeng E-commerce established; Hunan Tea Processing Equipment Engineering Technology Research Center approved.",
+        "ru": "Созданы дочерние компании по туризму и электронной коммерции.",
+        "de": "Tochtergesellschaften für Teetourismus und E-Commerce gegründet.",
+        "zh": "全资成立湖南湘丰茶业旅游开发有限公司和长沙湘丰电子商务有限公司；获批湖南省茶叶加工装备工程技术研究中心。"
+      }
+    },
+    {
+      "year": "2015",
+      "title": {
+        "en": "Tea Culture Tourism Festival",
+        "ru": "Фестиваль чайного туризма",
+        "de": "Teekulturtourism-Festival",
+        "zh": "长沙国际茶文化旅游节"
+      },
+      "desc": {
+        "en": "First Changsha International Tea Culture Tourism Festival held at Xiangfeng Tea Manor.",
+        "ru": "Первый Чаншаский международный фестиваль чайного культурного туризма прошёл в поместье Сянфэн.",
+        "de": "Das erste Changsha International Teekulturtourism-Festival fand im Xiangfeng-Teeanwesen statt.",
+        "zh": "首届长沙国际茶文化旅游节在湘丰茶业庄园举办。"
+      }
+    },
+    {
+      "year": "2016",
+      "title": {
+        "en": "National Top-10 Tea Exporter",
+        "ru": "Топ-10 экспортёров чая",
+        "de": "Top-10 Teeexporteur",
+        "zh": "中国茶业十大领军企业"
+      },
+      "desc": {
+        "en": "Tuojiacha Village renamed Xiangfeng Village; recognized as National High-tech Enterprise and Top-10 China Tea Industry Leader.",
+        "ru": "Деревня Туоцзяча переименована в деревню Сянфэн.",
+        "de": "Das Dorf Tuojiacha wurde in Xiangfeng-Dorf umbenannt.",
+        "zh": "脱甲村更名为湘丰村；荣获高新技术企业称号；被中国茶叶流通协会评定为中国茶业十大领军企业。"
+      }
+    },
+    {
+      "year": "2017",
+      "title": {
+        "en": "AAA Tourism Attraction",
+        "ru": "Туристическая достопримечательность AAA",
+        "de": "AAA-Tourismusattraktion",
+        "zh": "国家AAA旅游景区"
+      },
+      "desc": {
+        "en": "Xiangfeng Tea Manor recognized as National AAA Tourism Attraction; Hunan Xiangfeng Sangzhi White Tea Co., Ltd. established.",
+        "ru": "Поместье Сянфэн признано национальной туристической достопримечательностью AAA.",
+        "de": "Das Xiangfeng-Teeanwesen wurde als nationale AAA-Tourismusattraktion anerkannt.",
+        "zh": "湘丰茶业庄园被评定为国家AAA旅游景区；控股成立湖南湘丰桑植白茶有限公司。"
+      }
+    },
+    {
+      "year": "2018",
+      "title": {
+        "en": "National Green Factory",
+        "ru": "Национальная зелёная фабрика",
+        "de": "Nationale grüne Fabrik",
+        "zh": "国家绿色工厂"
+      },
+      "desc": {
+        "en": "Renamed to Xiangfeng Tea Group Co., Ltd.; recognized as National Green Factory; Anhua Dark Tea and Zhangjiajie Tea subsidiaries established.",
+        "ru": "Переименовано в Xiangfeng Tea Group Co., Ltd.",
+        "de": "Umbenennung in Xiangfeng Tea Group Co., Ltd.",
+        "zh": "更名为湘丰茶业集团有限公司；获评国家绿色工厂；长沙湘丰电子商务有限公司控股成立安化湘丰黑茶有限公司和张家界湘丰茶业有限公司。"
+      }
+    },
+    {
+      "year": "2019",
+      "title": {
+        "en": "National Key Leading Enterprise",
+        "ru": "Национальное ключевое ведущее предприятие",
+        "de": "Nationales Schlüsselunternehmen",
+        "zh": "国家重点龙头企业"
+      },
+      "desc": {
+        "en": "Recognized as National Key Leading Enterprise in Agricultural Industrialization and China Forest Wellness Base.",
+        "ru": "Признание как национального ключевого ведущего предприятия.",
+        "de": "Anerkennung als nationales Schlüsselunternehmen.",
+        "zh": "湘丰茶业集团有限公司获评农业产业化国家重点龙头企业和中国森林养生基地。"
+      }
+    },
+    {
+      "year": "2020",
+      "title": {
+        "en": "Top-30 Agricultural Industry",
+        "ru": "Топ-30 сельскохозяйственной отрасли",
+        "de": "Top-30 Agrarindustrie",
+        "zh": "湖南农业30强"
+      },
+      "desc": {
+        "en": "Hunan Provincial Benchmark Enterprise; Top-30 Hunan Agricultural Advantage Industry; awarded China Green Cup Special Gold Award.",
+        "ru": "Признание как образцовое предприятие провинции Хунань.",
+        "de": "Anerkennung als Vorzeigeunternehmen der Provinz Hunan.",
+        "zh": "荣获湖南省标杆龙头企业、湖南农业优势特色产业30强；湘丰牌长沙绿茶湘波绿毛尖荣获第十届中绿杯特金奖。"
+      }
+    },
+    {
+      "year": "2021",
+      "title": {
+        "en": "Mayor's Quality Award",
+        "ru": "Премия качества мэра",
+        "de": "Bürgermeister-Qualitätspreis",
+        "zh": "长沙市市长质量奖"
+      },
+      "desc": {
+        "en": "Changsha Mayor Quality Award; flagship store in Xingsha officially opened.",
+        "ru": "Премия качества мэра Чанша.",
+        "de": "Bürgermeister-Qualitätspreis Changsha.",
+        "zh": "荣获长沙市市长质量奖；湘丰茶业星沙旗舰店天华北路旗舰店正式开业。"
+      }
+    },
+    {
+      "year": "2022",
+      "title": {
+        "en": "Dual Industrial Parks",
+        "ru": "Двойные промышленные парки",
+        "de": "Doppelte Industrieparks",
+        "zh": "双产业园投入运营"
+      },
+      "desc": {
+        "en": "Zhangjiajie Sangzhi White Tea Industrial Park and Xiangfeng Innovation Industrial Park operational; National High-Quality Development Base for Agricultural International Trade.",
+        "ru": "Введены в эксплуатацию два промышленных парка.",
+        "de": "Zwei Industrieparks in Betrieb genommen.",
+        "zh": "张家界桑植白茶产业园投入运营；湘丰创新产业园投入运营；获认农业国际贸易高质量发展基地。"
+      }
+    },
+    {
+      "year": "2023",
+      "title": {
+        "en": "Hunan Time-Honored Brand",
+        "ru": "Хунаньский старинный бренд",
+        "de": "Hunan altehrwürdige Marke",
+        "zh": "湖南老字号"
+      },
+      "desc": {
+        "en": "Recognized as Ministry of Agriculture Informatization Demonstration Base and Hunan Time-Honored Brand.",
+        "ru": "Признание как демонстрационная база информатизации.",
+        "de": "Anerkennung als Informationsisierungs-Demonstrationsbasis.",
+        "zh": "农业农村部认定为2023年度农业农村信息化示范基地；荣认湖南老字号。"
+      }
+    },
+    {
+      "year": "2024",
+      "title": {
+        "en": "Tech Innovation Congress",
+        "ru": "Конгресс технологических инноваций",
+        "de": "Tech-Innovationskongress",
+        "zh": "首届科技创新大会"
+      },
+      "desc": {
+        "en": "Xiangfeng Tea Germplasm Resource Innovation Team selected for Hunan Innovation Team; first Tech Innovation Congress successfully held.",
+        "ru": "Команда инноваций Сянфэн отобрана в инновационную команду Хунань.",
+        "de": "Das Xiangfeng-Teekeimplasma-Innovationsteam wurde für das Hunan-Innovationsteam ausgewählt.",
+        "zh": "湘丰茶种质资源开发创新团队入选湖南省企业科技创新创业团队；湘丰茶业集团首届科技创新大会胜利召开。"
+      }
+    }
+  ],
+  "stats": [
+    {
+      "value": "20+",
+      "label_en": "Years Experience",
+      "label_zh": "年行业经验"
+    },
+    {
+      "value": "60+",
+      "label_en": "Countries Exported",
+      "label_zh": "出口国家"
+    },
+    {
+      "value": "200+",
+      "label_en": "Tea Products",
+      "label_zh": "茶叶产品"
+    },
+    {
+      "value": "15+",
+      "label_en": "Certifications",
+      "label_zh": "国际认证"
+    }
+  ],
+  "videos": [
+    {
+      "title_en": "Tea Garden Tour",
+      "title_zh": "茶园之旅",
+      "url": "",
+      "thumbnail": ""
+    },
+    {
+      "title_en": "Processing Workshop",
+      "title_zh": "加工车间",
+      "url": "",
+      "thumbnail": ""
+    },
+    {
+      "title_en": "Brand Story",
+      "title_zh": "品牌故事",
+      "url": "",
+      "thumbnail": ""
+    }
+  ],
+  "inquiry": {
+    "phone": "+86-731-84652476",
+    "email": "admin@xf-tea.com"
+  },
+  "certificates": [
+    {
+      "id": 1,
+      "order": 1,
+      "icon": "",
+      "image": "",
+      "name": {
+        "en": "EU Organic",
+        "ru": "",
+        "de": "",
+        "zh": ""
+      },
+      "desc": {
+        "en": "Certified compliant with EU Regulation (EC) No 834/2007 and 889/2008. Our organic tea plantations undergo annual inspections by EU-accredited certification bodies to ensure zero pesticide residues and sustainable farming practices.",
+        "ru": "",
+        "de": "",
+        "zh": ""
+      },
+      "year": {
+        "en": "Certified since 2005",
+        "ru": "",
+        "de": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": 2,
+      "order": 2,
+      "icon": "",
+      "image": "",
+      "name": {
+        "en": "USDA Organic",
+        "ru": "",
+        "de": "",
+        "zh": ""
+      },
+      "desc": {
+        "en": "Certified under the USDA National Organic Program (NOP) standards. Our products meet the strict requirements for the United States organic market, verified by USDA-accredited certifying agents.",
+        "ru": "",
+        "de": "",
+        "zh": ""
+      },
+      "year": {
+        "en": "Certified since 2008",
+        "ru": "",
+        "de": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": 3,
+      "order": 3,
+      "icon": "",
+      "image": "",
+      "name": {
+        "en": "Rainforest Alliance",
+        "ru": "",
+        "de": "",
+        "zh": ""
+      },
+      "desc": {
+        "en": "Rainforest Alliance Certified™ for sustainable agriculture. This certification verifies that our tea is grown and harvested to meet rigorous environmental, social, and economic standards that conserve biodiversity.",
+        "ru": "",
+        "de": "",
+        "zh": ""
+      },
+      "year": {
+        "en": "Certified since 2012",
+        "ru": "",
+        "de": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": 4,
+      "order": 4,
+      "icon": "",
+      "image": "",
+      "name": {
+        "en": "ISO 22000 Food Safety",
+        "ru": "",
+        "de": "",
+        "zh": ""
+      },
+      "desc": {
+        "en": "ISO 22000:2018 certified food safety management system. Covers the entire supply chain from primary production to final consumer, ensuring systematic hazard control at every stage.",
+        "ru": "",
+        "de": "",
+        "zh": ""
+      },
+      "year": {
+        "en": "Certified since 2010",
+        "ru": "",
+        "de": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": 5,
+      "order": 5,
+      "icon": "",
+      "image": "",
+      "name": {
+        "en": "HACCP Certification",
+        "ru": "",
+        "de": "",
+        "zh": ""
+      },
+      "desc": {
+        "en": "Hazard Analysis and Critical Control Points (HACCP) certified. A systematic preventive approach to food safety that addresses physical, chemical, and biological hazards throughout production.",
+        "ru": "",
+        "de": "",
+        "zh": ""
+      },
+      "year": {
+        "en": "Certified since 2009",
+        "ru": "",
+        "de": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": 6,
+      "order": 6,
+      "icon": "",
+      "image": "",
+      "name": {
+        "en": "World Tea Expo Gold Award",
+        "ru": "",
+        "de": "",
+        "zh": ""
+      },
+      "desc": {
+        "en": "The highest honor awarded at the 2026 World Tea Expo, recognizing our premium Maojian green tea for exceptional quality, flavor, and packaging. Selected from over 1,500 entries worldwide.",
+        "ru": "",
+        "de": "",
+        "zh": ""
+      },
+      "year": {
+        "en": "Awarded 2026",
+        "ru": "",
+        "de": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": 7,
+      "order": 7,
+      "icon": "",
+      "image": "",
+      "name": {
+        "en": "FSSC 22000 Food Safety",
+        "ru": "FSSC 22000 Пищевая безопасность",
+        "de": "FSSC 22000 Lebensmittelsicherheit",
+        "zh": "FSSC 22000 食品安全"
+      },
+      "desc": {
+        "en": "FSSC 22000 certified food safety management system. Covers the entire supply chain from primary production to final consumer, ensuring systematic hazard control and full compliance with global food safety standards.",
+        "ru": "Сертифицированная система менеджмента пищевой безопасности FSSC 22000.",
+        "de": "FSSC 22000 zertifiziertes Lebensmittelsicherheits-Managementsystem.",
+        "zh": "FSSC 22000 食品安全管理体系认证。"
+      },
+      "year": {
+        "en": "Certified since 2018",
+        "ru": "Сертифицировано с 2018",
+        "de": "Zertifiziert seit 2018",
+        "zh": "自 2018 年获得认证"
+      }
+    }
+  ]
+}

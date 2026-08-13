@@ -245,7 +245,7 @@ function get_default_config(): array
         'logo_text_sub'    => 'Tea Group',
 
         /* --- Hero 区 --- */
-        'hero_badge'       => 'Est. 1996 · B2B Tea Export Expert',
+        'hero_badge'       => 'Est. 1998 · B2B Tea Export Expert',
         'hero_title'       => 'Premium Chinese Tea',
         'hero_subtitle'    => 'Direct from Origin · Certified Quality · Global Shipping',
         'hero_cta_products'=> 'Explore Products',
@@ -285,7 +285,7 @@ function get_default_config(): array
         /* --- 联系信息 --- */
         'contact_email'     => 'export@xiangfengtea.com',
         'contact_phone'     => '+86 731 8800 0000',
-        'contact_whatsapp'  => '8613800000000',
+        'contact_phone'  => '+86-731-84652476',
         'social_linkedin'   => 'https://www.linkedin.com',
         'social_facebook'   => 'https://www.facebook.com',
         'social_instagram'  => 'https://www.instagram.com',

@@ -23,6 +23,16 @@ $RATE_LIMIT_DIR        = __DIR__ . '/data/rate_limit/';
 $MAX_SUBMISSIONS_PER_HOUR = 5;
 $CSRF_TOKEN_MAX_AGE    = 3600; // seconds (1 hour)
 
+// SMTP Configuration (Alibaba Cloud DirectMail / or any SMTP provider)
+// *** IMPORTANT: Fill in your SMTP credentials below before deploying ***
+$SMTP_HOST             = 'smtpdm.aliyun.com';   // Alibaba Cloud DirectMail SMTP
+$SMTP_PORT             = 465;                    // SSL port (use 25 or 80 for non-SSL)
+$SMTP_USER             = '';                     // Your SMTP username (fill in before deploy)
+$SMTP_PASS             = '';                     // Your SMTP password (fill in before deploy)
+$SMTP_FROM_ADDR        = 'inquiry@xiangfengtea.com'; // Must match verified sender in DirectMail
+$SMTP_FROM_NAME        = 'Xiangfeng Tea Group';
+$SMTP_SSL              = true;                   // Use SSL/TLS for port 465
+
 // =============================================================================
 // ERROR REPORTING (suppress display in production)
 // =============================================================================
@@ -50,6 +60,111 @@ function jsonResponse($success, $message, $httpCode = 200) {
         'message' => $message
     ));
     exit;
+}
+
+// =============================================================================
+// SMTP SEND FUNCTION (replaces PHP mail() — Alibaba Cloud compatible)
+// =============================================================================
+
+/**
+ * SMTP dialog helper — send a command and verify expected response code.
+ * Must be defined at top level (PHP doesn't support nested function redefinition).
+ *
+ * @param resource $socket       SMTP socket connection
+ * @param string   $cmd          SMTP command to send
+ * @param string   $expectedCode Expected 3-digit response code
+ * @param bool     &$ok         Dialog status flag (set to false on failure)
+ * @return string  Server response line
+ */
+function smtpCommand($socket, $cmd, $expectedCode, &$ok) {
+    if (!$ok) return '';
+    fputs($socket, $cmd . "\r\n");
+    $response = fgets($socket, 512);
+    $code = substr($response, 0, 3);
+    if ($code !== $expectedCode) {
+        error_log('[Xiangfeng SMTP] Command "' . trim($cmd) . '" failed. Expected ' . $expectedCode . ', got: ' . $response);
+        $ok = false;
+    }
+    return $response;
+}
+
+/**
+ * Send email via SMTP socket connection.
+ * Pure PHP implementation — no external libraries required.
+ * Compatible with Alibaba Cloud DirectMail (smtpdm.aliyun.com:465 SSL).
+ *
+ * @param string $to       Recipient email address
+ * @param string $subject  Email subject (already encoded for UTF-8)
+ * @param string $headers  Email headers string
+ * @param string $body     Full email body (including MIME parts)
+ * @return bool  True if sent successfully, false otherwise
+ */
+function smtpSend($to, $subject, $headers, $body) {
+    global $SMTP_HOST, $SMTP_PORT, $SMTP_USER, $SMTP_PASS;
+    global $SMTP_FROM_ADDR, $SMTP_FROM_NAME, $SMTP_SSL;
+
+    // Validate SMTP config
+    if (empty($SMTP_USER) || empty($SMTP_PASS)) {
+        error_log('[Xiangfeng SMTP] SMTP credentials not configured. Cannot send email.');
+        return false;
+    }
+
+    // Connect to SMTP server
+    $connectMethod = $SMTP_SSL ? 'ssl://' : '';
+    $socket = @fsockopen($connectMethod . $SMTP_HOST, $SMTP_PORT, $errno, $errstr, 30);
+    if (!$socket) {
+        error_log('[Xiangfeng SMTP] Connection failed: ' . $errstr . ' (' . $errno . ')');
+        return false;
+    }
+
+    // Read server greeting
+    $greeting = fgets($socket, 512);
+    if (substr($greeting, 0, 3) !== '220') {
+        error_log('[Xiangfeng SMTP] Bad greeting: ' . $greeting);
+        fclose($socket);
+        return false;
+    }
+
+    $dialogOk = true;
+
+    // EHLO
+    smtpCommand($socket, 'EHLO xiangfengtea.com', '250', $dialogOk);
+
+    // AUTH LOGIN
+    smtpCommand($socket, 'AUTH LOGIN', '334', $dialogOk);
+    smtpCommand($socket, base64_encode($SMTP_USER), '334', $dialogOk);
+    smtpCommand($socket, base64_encode($SMTP_PASS), '235', $dialogOk);
+
+    // MAIL FROM
+    smtpCommand($socket, 'MAIL FROM:<' . $SMTP_FROM_ADDR . '>', '250', $dialogOk);
+
+    // RCPT TO
+    smtpCommand($socket, 'RCPT TO:<' . $to . '>', '250', $dialogOk);
+
+    // DATA
+    smtpCommand($socket, 'DATA', '354', $dialogOk);
+
+    // Send email content
+    if ($dialogOk) {
+        // Build the raw email: headers + blank line + body
+        $rawEmail = $headers . "\r\n" . $body;
+        // Escape any lone \r\n.\r\n that would prematurely end DATA
+        $rawEmail = str_replace("\r\n.\r\n", "\r\n..\r\n", $rawEmail);
+        fputs($socket, $rawEmail);
+        fputs($socket, "\r\n.\r\n");
+        $dataResponse = fgets($socket, 512);
+        $code = substr($dataResponse, 0, 3);
+        if ($code !== '250') {
+            error_log('[Xiangfeng SMTP] DATA send failed: ' . $dataResponse);
+            $dialogOk = false;
+        }
+    }
+
+    // QUIT
+    smtpCommand($socket, 'QUIT', '221', $dialogOk);
+    fclose($socket);
+
+    return $dialogOk;
 }
 
 // =============================================================================
@@ -472,11 +587,13 @@ $textBody = buildTextBody(array(
 // Build MIME boundary for multipart email
 $boundary = md5(uniqid(time(), true));
 
-// Email headers
+// Email headers (include To and Subject for SMTP raw email format)
 $headers = '';
+$headers .= 'To: ' . $TO_EMAIL . "\r\n";
+$headers .= 'Subject: ' . $encodedSubject . "\r\n";
 $headers .= 'MIME-Version: 1.0' . "\r\n";
 $headers .= 'Content-Type: multipart/alternative; boundary="' . $boundary . '"' . "\r\n";
-$headers .= 'From: ' . $SITE_NAME . ' <' . $FROM_EMAIL . '>' . "\r\n";
+$headers .= 'From: ' . $SMTP_FROM_NAME . ' <' . $SMTP_FROM_ADDR . '>' . "\r\n";
 // Sanitize name and email for use in email headers (strip dangerous chars beyond \r\n)
 $nameHeaderSafe = preg_replace('/[\r\n\t<>";,()\\\\]/', '', $name);
 $emailHeaderSafe = preg_replace('/[\r\n\t<>";,()\\\\]/', '', $email);
@@ -500,19 +617,14 @@ $fullMessage .= $htmlBody . "\r\n";
 $fullMessage .= "\r\n";
 $fullMessage .= '--' . $boundary . '--' . "\r\n";
 
-// Send email
+// Send email via SMTP (Alibaba Cloud compatible — replaces disabled mail())
 $mailSent = false;
 $mailError = '';
 
-// Try sending via PHP mail()
-$oldErrorReporting = error_reporting(0);
-$mailSent = @mail($TO_EMAIL, $encodedSubject, $fullMessage, $headers);
-error_reporting($oldErrorReporting);
+$mailSent = smtpSend($TO_EMAIL, $encodedSubject, $headers, $fullMessage);
 
 if ($mailSent === false) {
-    // Capture last error for logging (but don't expose to user)
-    $lastError = error_get_last();
-    $mailError = $lastError ? $lastError['message'] : 'Unknown mail() error';
+    $mailError = 'SMTP send failed — check credentials and server config';
 }
 
 // =============================================================================

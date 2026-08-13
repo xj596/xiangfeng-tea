@@ -1,0 +1,1487 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xiangfeng Tea - Admin Panel</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        tea: { 50: '#f2f7f4', 100: '#d9ece2', 200: '#b4d9c5', 300: '#84c0a0', 400: '#58a37a', 500: '#3a8760', 600: '#2d6a4f', 700: '#255542', 800: '#1f4436', 900: '#1a382d', 950: '#0d1f18' },
+        gold: { 400: '#c9a96e', 500: '#b8944f', 600: '#9a7b3f' }
+      }
+    }
+  }
+}
+</script>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f3ee; }
+  .sidebar { transition: width 0.3s; }
+  .tab-btn { transition: all 0.2s; }
+  .tab-btn.active { background: #2d6a4f; color: white; border-left: 3px solid #c9a96e; }
+  .tab-btn:hover:not(.active) { background: #1f4436; }
+  .preview-img { max-height: 80px; border-radius: 6px; border: 2px solid #e5e7eb; }
+  .preview-img:hover { border-color: #3a8760; }
+  .toast { animation: slideIn 0.3s ease-out, fadeOut 0.3s 2.7s ease-in forwards; }
+  @keyframes slideIn { from { transform: translateX(100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+  @keyframes fadeOut { from { opacity: 1; } to { opacity: 0; } }
+  .spinner { border: 3px solid #e5e7eb; border-top: 3px solid #3a8760; border-radius: 50%; width: 24px; height: 24px; animation: spin 0.8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .modal-overlay { animation: fadeIn 0.2s ease; }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  input:focus, textarea:focus, select:focus { border-color: #3a8760 !important; box-shadow: 0 0 0 3px rgba(58,135,96,0.15) !important; outline: none; }
+  .badge-confirmed { background: #dcfce7; color: #166534; }
+  .badge-upcoming { background: #fef9c3; color: #854d0e; }
+  .status-badge { padding: 2px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: 600; }
+  input[type="url"], input[type="text"], input[type="email"], input[type="tel"], textarea, select { border: 1px solid #d1d5db; border-radius: 8px; padding: 8px 12px; width: 100%; transition: border-color 0.2s; font-size: 0.9rem; }
+  textarea { resize: vertical; min-height: 60px; }
+  label { font-size: 0.8rem; font-weight: 600; color: #4b5563; margin-bottom: 4px; display: block; text-transform: uppercase; letter-spacing: 0.5px; }
+  .card { background: white; border-radius: 12px; padding: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); border: 1px solid #e5e7eb; }
+  .btn-primary { background: #2d6a4f; color: white; padding: 10px 24px; border-radius: 8px; font-weight: 600; transition: all 0.2s; border: none; cursor: pointer; font-size: 0.9rem; }
+  .btn-primary:hover { background: #255542; transform: translateY(-1px); box-shadow: 0 4px 12px rgba(45,106,79,0.3); }
+  .btn-primary:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+  .btn-secondary { background: #e5e7eb; color: #374151; padding: 8px 16px; border-radius: 8px; font-weight: 600; transition: all 0.2s; border: none; cursor: pointer; font-size: 0.85rem; }
+  .btn-secondary:hover { background: #d1d5db; }
+  .btn-danger { background: #fee2e2; color: #991b1b; padding: 8px 16px; border-radius: 8px; font-weight: 600; transition: all 0.2s; border: none; cursor: pointer; font-size: 0.85rem; }
+  .btn-danger:hover { background: #fecaca; }
+  .btn-sm { padding: 5px 12px; font-size: 0.8rem; border-radius: 6px; }
+  .list-item { background: white; border: 1px solid #e5e7eb; border-radius: 12px; padding: 16px; margin-bottom: 12px; position: relative; transition: all 0.2s; }
+  .list-item:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+  .grid-4 { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 12px; }
+  @media (max-width: 768px) { .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; } }
+  .section-title { font-size: 1rem; font-weight: 700; color: #1a382d; margin-bottom: 16px; padding-bottom: 8px; border-bottom: 2px solid #d9ece2; display: flex; align-items: center; gap: 8px; }
+  .section-title i { color: #3a8760; }
+  .empty-state { text-align: center; padding: 40px; color: #9ca3af; }
+  .empty-state i { font-size: 2.5rem; margin-bottom: 12px; display: block; }
+</style>
+</head>
+<body class="min-h-screen">
+
+<!-- ===== LOGIN SCREEN ===== -->
+<div id="login-screen" class="min-h-screen flex items-center justify-center bg-gradient-to-br from-tea-50 to-tea-100 p-4">
+  <div class="bg-white rounded-2xl shadow-xl p-8 max-w-md w-full">
+    <div class="text-center mb-8">
+      <div class="w-16 h-16 bg-tea-600 rounded-full flex items-center justify-center mx-auto mb-4">
+        <i class="fas fa-leaf text-white text-2xl"></i>
+      </div>
+      <h1 class="text-2xl font-bold text-tea-900">Xiangfeng Tea</h1>
+      <p class="text-gray-500 text-sm mt-1">后台管理系统</p>
+    </div>
+    <div class="space-y-4">
+      <div>
+        <label class="text-xs font-semibold text-gray-600 uppercase tracking-wide">GitHub 访问令牌</label>
+        <div class="relative">
+          <input type="password" id="login-token" placeholder="ghp_开头访问令牌" class="mt-1 pr-10">
+          <button onclick="toggleTokenVisibility()" class="absolute right-3 top-[34px] text-gray-400 hover:text-gray-600"><i class="fas fa-eye" id="token-eye"></i></button>
+        </div>
+        <p class="text-xs text-gray-400 mt-1">需要 repo 权限</p>
+      </div>
+      <div>
+        <label class="text-xs font-semibold text-gray-600 uppercase tracking-wide">GitHub 用户名</label>
+        <input type="text" id="login-owner" placeholder="你的用户名" class="mt-1">
+      </div>
+      <div>
+        <label class="text-xs font-semibold text-gray-600 uppercase tracking-wide">仓库名称</label>
+        <input type="text" id="login-repo" placeholder="仓库名称" class="mt-1">
+      </div>
+      <div>
+        <label class="text-xs font-semibold text-gray-600 uppercase tracking-wide">分支</label>
+        <input type="text" id="login-branch" placeholder="main" value="main" class="mt-1">
+      </div>
+      <button onclick="handleLogin()" id="login-btn" class="w-full bg-tea-600 hover:bg-tea-700 text-white font-semibold py-3 rounded-xl transition-all duration-200 mt-2">
+        <i class="fas fa-sign-in-alt mr-2"></i>连接 GitHub
+      </button>
+      <p id="login-error" class="text-red-500 text-sm text-center hidden"></p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== MAIN APP (hidden until login) ===== -->
+<div id="main-app" class="hidden flex h-screen overflow-hidden">
+  <!-- SIDEBAR -->
+  <div class="sidebar w-64 bg-tea-900 text-white flex flex-col flex-shrink-0 overflow-y-auto">
+    <div class="p-5 border-b border-tea-800">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 bg-tea-600 rounded-lg flex items-center justify-center"><i class="fas fa-leaf text-white"></i></div>
+        <div>
+          <div class="text-sm font-bold">Xiangfeng Tea</div>
+          <div class="text-xs text-tea-300">管理后台</div>
+        </div>
+      </div>
+    </div>
+    <div class="p-3 border-b border-tea-800 text-xs text-tea-300">
+      <div><i class="fas fa-user mr-1"></i><span id="sidebar-user">-</span></div>
+      <div class="mt-1"><i class="fas fa-code-branch mr-1"></i><span id="sidebar-repo">-</span></div>
+    </div>
+    <nav class="flex-1 py-2 overflow-y-auto">
+      <button class="tab-btn active w-full text-left px-5 py-3 text-sm flex items-center gap-3 border-l-3 border-transparent" data-tab="1" onclick="switchTab(1)">
+        <i class="fas fa-image w-5 text-center"></i>图片管理
+      </button>
+      <button class="tab-btn w-full text-left px-5 py-3 text-sm flex items-center gap-3 border-l-3 border-transparent" data-tab="2" onclick="switchTab(2)">
+        <i class="fas fa-address-book w-5 text-center"></i>联系信息
+      </button>
+      <button class="tab-btn w-full text-left px-5 py-3 text-sm flex items-center gap-3 border-l-3 border-transparent" data-tab="4" onclick="switchTab(4)">
+        <i class="fas fa-share-nodes w-5 text-center"></i>社交链接
+      </button>
+      <button class="tab-btn w-full text-left px-5 py-3 text-sm flex items-center gap-3 border-l-3 border-transparent" data-tab="5" onclick="switchTab(5)">
+        <i class="fas fa-calendar-check w-5 text-center"></i>展会信息
+      </button>
+      <button class="tab-btn w-full text-left px-5 py-3 text-sm flex items-center gap-3 border-l-3 border-transparent" data-tab="6" onclick="switchTab(6)">
+        <i class="fas fa-certificate w-5 text-center"></i>证书资质
+      </button>
+      <button class="tab-btn w-full text-left px-5 py-3 text-sm flex items-center gap-3 border-l-3 border-transparent" data-tab="7" onclick="switchTab(7)">
+        <i class="fas fa-file-pdf w-5 text-center"></i>宣传册
+      </button>
+      <button class="tab-btn w-full text-left px-5 py-3 text-sm flex items-center gap-3 border-l-3 border-transparent" data-tab="8" onclick="switchTab(8)">
+        <i class="fas fa-newspaper w-5 text-center"></i>新闻摘要
+      </button>
+      <button class="tab-btn w-full text-left px-5 py-3 text-sm flex items-center gap-3 border-l-3 border-transparent" data-tab="9" onclick="switchTab(9)">
+        <i class="fas fa-file-lines w-5 text-center"></i>新闻详情
+      </button>
+      <button class="tab-btn w-full text-left px-5 py-3 text-sm flex items-center gap-3 border-l-3 border-transparent" data-tab="10" onclick="switchTab(10)">
+        <i class="fas fa-timeline w-5 text-center"></i>发展历程
+      </button>
+      <button class="tab-btn w-full text-left px-5 py-3 text-sm flex items-center gap-3 border-l-3 border-transparent" data-tab="11" onclick="switchTab(11)">
+        <i class="fas fa-chart-bar w-5 text-center"></i>数据统计
+      </button>
+      <button class="tab-btn w-full text-left px-5 py-3 text-sm flex items-center gap-3 border-l-3 border-transparent" data-tab="13" onclick="switchTab(13)">
+        <i class="fas fa-envelope w-5 text-center"></i>询盘设置
+      </button>
+      <button class="tab-btn w-full text-left px-5 py-3 text-sm flex items-center gap-3 border-l-3 border-transparent" data-tab="14" onclick="switchTab(14)">
+        <i class="fas fa-boxes w-5 text-center"></i>产品管理
+      </button>
+    </nav>
+    <div class="p-3 border-t border-tea-800">
+      <button onclick="handleLogout()" class="w-full text-left px-4 py-2 text-sm flex items-center gap-3 text-tea-300 hover:text-white rounded-lg hover:bg-tea-800 transition-colors">
+        <i class="fas fa-sign-out-alt w-5 text-center"></i>退出登录
+      </button>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="flex-1 flex flex-col overflow-hidden">
+    <header class="bg-white border-b border-gray-200 px-6 py-4 flex items-center justify-between flex-shrink-0">
+      <div>
+        <h2 class="text-lg font-bold text-tea-900" id="tab-title">图片管理</h2>
+        <p class="text-xs text-gray-500 mt-0.5" id="tab-desc">管理所有图片 URL</p>
+      </div>
+      <div class="flex items-center gap-3">
+        <button onclick="reloadData()" class="btn-secondary" title="Reload from GitHub"><i class="fas fa-sync-alt mr-1"></i>刷新</button>
+      </div>
+    </header>
+    <main class="flex-1 overflow-y-auto p-6" id="tab-content"></main>
+    <footer class="bg-white border-t border-gray-200 px-6 py-3 flex items-center justify-between flex-shrink-0">
+      <p class="text-xs text-gray-400" id="footer-data-note">数据来源：GitHub API - data.json</p>
+      <button onclick="saveCurrentTab()" id="save-btn" class="btn-primary">
+        <i class="fas fa-cloud-upload-alt mr-2"></i>保存并推送到 GitHub
+      </button>
+    </footer>
+  </div>
+</div>
+
+<!-- ===== TOAST CONTAINER ===== -->
+<div id="toast-container" class="fixed top-4 right-4 z-[9999] flex flex-col gap-2" style="max-width:380px;"></div>
+
+<!-- ===== CONFIRMATION DIALOG ===== -->
+<div id="confirm-dialog" class="modal-overlay fixed inset-0 bg-black/40 z-[9998] flex items-center justify-center hidden">
+  <div class="bg-white rounded-2xl shadow-2xl p-6 max-w-sm w-full mx-4">
+    <div class="flex items-start gap-3">
+      <div class="w-10 h-10 bg-yellow-100 rounded-full flex items-center justify-center flex-shrink-0"><i class="fas fa-exclamation-triangle text-yellow-600"></i></div>
+      <div class="flex-1">
+        <h3 class="font-bold text-gray-800">确认推送</h3>
+        <p class="text-sm text-gray-500 mt-1" id="confirm-message">确定要将更改推送到 GitHub 吗？这将更新仓库中的 data.json。</p>
+        <div class="flex gap-2 mt-4 justify-end">
+          <button onclick="closeConfirm(false)" class="btn-secondary">取消</button>
+          <button onclick="closeConfirm(true)" id="confirm-yes-btn" class="btn-primary bg-tea-600 hover:bg-tea-700">
+            <i class="fas fa-cloud-upload-alt mr-1"></i>推送到 GitHub
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ============================================================
+// GLOBAL STATE
+// ============================================================
+let AUTH = { token: '', owner: '', repo: '', branch: 'main' };
+let SERVER_DATA = null;
+let CURRENT_SHA = '';
+let CURRENT_TAB = 1;
+let confirmResolve = null;
+let PRODUCTS_DATA = null;
+let PRODUCTS_SHA = '';
+let PRODUCTS_LOADED = false;
+let DATA_READONLY = false;      // true when loaded from relative data.json (GitHub unavailable)
+let PRODUCTS_READONLY = false;  // true when loaded from relative products.json
+
+// ============================================================
+// UTF-8 SAFE GITHUB CONTENT DECODE
+// GitHub stores file content as base64 of UTF-8 bytes. The raw
+// atob()+JSON.parse() path mangles multi-byte (Chinese) text and is
+// fragile on parse errors. Use TextDecoder to restore UTF-8 exactly.
+// ============================================================
+function decodeGitHubContent(content) {
+  const clean = (content || '').replace(/\s/g, '');
+  if (!clean) throw new Error('文件内容为空');
+  const binary = atob(clean);
+  const bytes = Uint8Array.from(binary, c => c.charCodeAt(0));
+  const text = new TextDecoder('utf-8').decode(bytes);
+  try {
+    return JSON.parse(text);
+  } catch (pe) {
+    throw new Error('JSON 解析失败：' + pe.message + '（文件可能不是合法 JSON）');
+  }
+}
+async function loadFromRelative(url) {
+  const res = await fetch(url, { cache: 'no-store' });
+  if (!res.ok) throw new Error('HTTP ' + res.status);
+  return await res.json();
+}
+
+const TAB_NAMES = {
+  1: ['图片管理', '管理首页横幅、产品与证书图片 URL'],
+  2: ['联系信息', '管理邮箱、电话与地址'],
+  4: ['社交链接', '管理社交媒体平台链接'],
+  5: ['展会信息', '管理展会与贸易展条目'],
+  6: ['证书资质', '管理公司资质证书（名称/描述/图片）'],
+  7: ['宣传册PDF', '管理可下载 PDF 链接'],
+  8: ['新闻摘要', '管理首页新闻轮播'],
+  9: ['新闻详情', '管理新闻文章完整内容'],
+  10: ['发展历程', '管理公司历史里程碑'],
+  11: ['数据统计', '管理首页统计数据'],
+  13: ['询盘设置', '管理询盘联系信息'],
+  14: ['产品管理', '管理产品图片与认证标签']
+};
+
+// ============================================================
+// LOCAL STORAGE
+// ============================================================
+function saveCredentials() {
+  localStorage.setItem('xftea_token', AUTH.token);
+  localStorage.setItem('xftea_owner', AUTH.owner);
+  localStorage.setItem('xftea_repo', AUTH.repo);
+  localStorage.setItem('xftea_branch', AUTH.branch);
+}
+function loadCredentials() {
+  AUTH.token = localStorage.getItem('xftea_token') || '';
+  AUTH.owner = localStorage.getItem('xftea_owner') || '';
+  AUTH.repo = localStorage.getItem('xftea_repo') || '';
+  AUTH.branch = localStorage.getItem('xftea_branch') || 'main';
+  if (AUTH.token) {
+    document.getElementById('login-token').value = AUTH.token;
+    document.getElementById('login-owner').value = AUTH.owner;
+    document.getElementById('login-repo').value = AUTH.repo;
+    document.getElementById('login-branch').value = AUTH.branch;
+  }
+}
+function clearCredentials() {
+  localStorage.removeItem('xftea_token');
+  localStorage.removeItem('xftea_owner');
+  localStorage.removeItem('xftea_repo');
+  localStorage.removeItem('xftea_branch');
+}
+
+// ============================================================
+// TOAST NOTIFICATIONS
+// ============================================================
+function showToast(message, type = 'info') {
+  const colors = {
+    success: 'bg-green-50 border-green-400 text-green-800',
+    error: 'bg-red-50 border-red-400 text-red-800',
+    info: 'bg-blue-50 border-blue-400 text-blue-800',
+    warning: 'bg-yellow-50 border-yellow-400 text-yellow-800'
+  };
+  const icons = {
+    success: 'fa-check-circle',
+    error: 'fa-exclamation-circle',
+    info: 'fa-info-circle',
+    warning: 'fa-exclamation-triangle'
+  };
+  const container = document.getElementById('toast-container');
+  const toast = document.createElement('div');
+  toast.className = `toast ${colors[type] || colors.info} border rounded-xl px-4 py-3 flex items-center gap-3 shadow-lg`;
+  toast.innerHTML = `<i class="fas ${icons[type]}"></i><span class="text-sm">${message}</span>`;
+  container.appendChild(toast);
+  setTimeout(() => { if (toast.parentNode) toast.remove(); }, 3000);
+}
+
+// ============================================================
+// CONFIRMATION DIALOG
+// ============================================================
+function showConfirm(message) {
+  return new Promise((resolve) => {
+    confirmResolve = resolve;
+    document.getElementById('confirm-message').textContent = message || 'Are you sure you want to push changes to GitHub?';
+    document.getElementById('confirm-dialog').classList.remove('hidden');
+  });
+}
+function closeConfirm(result) {
+  document.getElementById('confirm-dialog').classList.add('hidden');
+  if (confirmResolve) { confirmResolve(result); confirmResolve = null; }
+}
+
+// ============================================================
+// UTILITIES
+// ============================================================
+function setLoading(el, loading) {
+  if (typeof el === 'string') el = document.getElementById(el);
+  if (!el) return;
+  if (loading) {
+    el.disabled = true;
+    el.setAttribute('data-orig', el.innerHTML);
+    el.innerHTML = `<div class="spinner" style="width:18px;height:18px;display:inline-block;vertical-align:middle;margin-right:6px;"></div>Processing...`;
+  } else {
+    el.disabled = false;
+    if (el.getAttribute('data-orig')) el.innerHTML = el.getAttribute('data-orig');
+  }
+}
+function toBase64(str) {
+  const bytes = new TextEncoder().encode(str);
+  let binary = '';
+  bytes.forEach(b => binary += String.fromCharCode(b));
+  return btoa(binary);
+}
+function getImgPreview(url) {
+  if (!url || !url.trim()) return '';
+  return `<img src="${escHtml(url)}" class="preview-img mt-2" onerror="this.style.display='none'" alt="preview">`;
+}
+function escHtml(s) {
+  if (!s) return '';
+  return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+}
+
+// ============================================================
+// 4-LANGUAGE INPUT HELPERS (Req 4)
+// ============================================================
+const LANGS = [['en','EN 英文'],['ru','RU 俄文'],['de','DE 德文'],['zh','ZH 中文']];
+function langInput(id, label, obj, type) {
+  const o = obj || {};
+  let h = '<div class="lang-group" style="margin-bottom:12px;">'
+        + '<label style="margin-bottom:6px;">' + label + '</label>'
+        + '<div class="grid-4">';
+  for (const [l, lab] of LANGS) {
+    const v = (o[l] !== undefined ? o[l] : '');
+    if (type === 'textarea') {
+      h += '<textarea id="' + id + '_' + l + '" rows="3" placeholder="' + lab + '">' + escHtml(v) + '</textarea>';
+    } else {
+      h += '<input type="text" id="' + id + '_' + l + '" value="' + escHtml(v) + '" placeholder="' + lab + '">';
+    }
+  }
+  h += '</div></div>';
+  return h;
+}
+function collectLang(id) {
+  return {
+    en: (document.getElementById(id + '_en')?.value || '').trim(),
+    ru: (document.getElementById(id + '_ru')?.value || '').trim(),
+    de: (document.getElementById(id + '_de')?.value || '').trim(),
+    zh: (document.getElementById(id + '_zh')?.value || '').trim()
+  };
+}
+
+// ============================================================
+// GITHUB API
+// ============================================================
+async function githubApi(path, method = 'GET', body = null) {
+  const base = 'https://api.github.com';
+  const opts = {
+    method,
+    headers: {
+      'Authorization': `Bearer ${AUTH.token}`,
+      'Accept': 'application/vnd.github+json',
+      'X-GitHub-Api-Version': '2022-11-28'
+    }
+  };
+  if (body) {
+    opts.headers['Content-Type'] = 'application/json';
+    opts.body = JSON.stringify(body);
+  }
+  const res = await fetch(`${base}${path}`, opts);
+  if (!res.ok) {
+    let msg = `HTTP ${res.status}`;
+    try { const e = await res.json(); msg = e.message || msg; } catch(e) {}
+    throw new Error(msg);
+  }
+  if (res.status === 204) return null;
+  return res.json();
+}
+
+// ============================================================
+// AUTH
+// ============================================================
+async function handleLogin() {
+  const btn = document.getElementById('login-btn');
+  const errEl = document.getElementById('login-error');
+  errEl.classList.add('hidden');
+  AUTH.token = document.getElementById('login-token').value.trim();
+  AUTH.owner = document.getElementById('login-owner').value.trim();
+  AUTH.repo = document.getElementById('login-repo').value.trim();
+  AUTH.branch = document.getElementById('login-branch').value.trim() || 'main';
+  if (!AUTH.token || !AUTH.owner || !AUTH.repo) {
+    errEl.textContent = '请填写所有必填项。';
+    errEl.classList.remove('hidden');
+    return;
+  }
+  setLoading(btn, true);
+  try {
+    // Verify the token (optional). Some tokens (fine-grained, contents-only)
+    // cannot call /user yet can still read repo contents — so a /user failure
+    // must NOT block loading data.
+    try {
+      const user = await githubApi('/user');
+      document.getElementById('sidebar-user').textContent = user.login;
+    } catch (ue) {
+      document.getElementById('sidebar-user').textContent = AUTH.owner;
+    }
+    saveCredentials();
+    document.getElementById('sidebar-repo').textContent = `${AUTH.owner}/${AUTH.repo} (${AUTH.branch})`;
+    document.getElementById('login-screen').classList.add('hidden');
+    document.getElementById('main-app').classList.remove('hidden');
+    await loadDataJson();
+    if (DATA_READONLY) {
+      showToast('已连接，但 GitHub 读取受限，当前以站点本地 data.json 只读加载。', 'warning');
+    } else {
+      showToast('已连接 GitHub：' + (document.getElementById('sidebar-user').textContent || AUTH.owner), 'success');
+    }
+  } catch (e) {
+    errEl.textContent = '加载失败：' + e.message;
+    errEl.classList.remove('hidden');
+  } finally {
+    setLoading(btn, false);
+  }
+}
+
+async function handleLogout() {
+  clearCredentials();
+  SERVER_DATA = null;
+  CURRENT_SHA = '';
+  PRODUCTS_DATA = null;
+  PRODUCTS_SHA = '';
+  PRODUCTS_LOADED = false;
+  document.getElementById('main-app').classList.add('hidden');
+  document.getElementById('login-screen').classList.remove('hidden');
+  loadCredentials();
+  document.getElementById('login-error').classList.add('hidden');
+  showToast('已退出登录', 'info');
+}
+
+function toggleTokenVisibility() {
+  const inp = document.getElementById('login-token');
+  const eye = document.getElementById('token-eye');
+  if (inp.type === 'password') { inp.type = 'text'; eye.className = 'fas fa-eye-slash'; }
+  else { inp.type = 'password'; eye.className = 'fas fa-eye'; }
+}
+
+// ============================================================
+// LOAD DATA FROM GITHUB
+// ============================================================
+async function loadDataJson() {
+  const saveBtn = document.getElementById('save-btn');
+  if (saveBtn) saveBtn.disabled = true;
+  try {
+    const res = await githubApi(`/repos/${AUTH.owner}/${AUTH.repo}/contents/data.json?ref=${encodeURIComponent(AUTH.branch)}`);
+    CURRENT_SHA = res.sha;
+    SERVER_DATA = decodeGitHubContent(res.content);
+    DATA_READONLY = false;
+    showToast('data.json 已从 GitHub 加载成功', 'success');
+    switchTab(CURRENT_TAB);
+    if (saveBtn) saveBtn.disabled = false;
+  } catch (e) {
+    // Fallback: read data.json from the same host (e.g. 阿里云虚拟主机).
+    // This lets the admin display content even when GitHub is unreachable,
+    // but saving back is disabled (read-only).
+    try {
+      SERVER_DATA = await loadFromRelative('data.json');
+      CURRENT_SHA = '';
+      DATA_READONLY = true;
+      showToast('GitHub 读取失败（' + e.message + '），已改用站点本地 data.json 只读加载。', 'warning');
+      switchTab(CURRENT_TAB);
+      if (saveBtn) { saveBtn.disabled = true; saveBtn.title = '当前为只读模式：GitHub 不可用，无法保存'; }
+      return;
+    } catch (e2) { /* ignore, report original error below */ }
+    showToast('data.json 加载失败：' + e.message, 'error');
+  }
+}
+
+async function reloadData() {
+  if (CURRENT_TAB === 14) {
+    showToast('正在从 GitHub 重新加载产品...', 'info');
+    PRODUCTS_LOADED = false;
+    await loadProductsJson();
+  } else {
+    showToast('正在从 GitHub 重新加载数据...', 'info');
+    await loadDataJson();
+  }
+}
+
+// ============================================================
+// SAVE TO GITHUB
+// ============================================================
+async function saveCurrentTab() {
+  if (CURRENT_TAB === 14) {
+    await saveProductsJson();
+    return;
+  }
+  if (DATA_READONLY) {
+    showToast('当前为只读模式：GitHub 连接失败，无法保存。请检查 Token / 仓库 / 分支后点击「刷新」。', 'error');
+    return;
+  }
+  if (!SERVER_DATA || !CURRENT_SHA) {
+    showToast('尚未加载数据，请先刷新。', 'error');
+    return;
+  }
+  const confirmed = await showConfirm('确定要推送到 GitHub 的 data.json 吗？这将更新线上站点内容。');
+  if (!confirmed) return;
+  const saveBtn = document.getElementById('save-btn');
+  setLoading(saveBtn, true);
+  try {
+    // Read form data for current tab and update SERVER_DATA
+    getTabFormData(CURRENT_TAB);
+    const jsonStr = JSON.stringify(SERVER_DATA, null, 2);
+    const base64Content = toBase64(jsonStr);
+    const body = {
+      message: 'Update site content via admin panel',
+      content: base64Content,
+      sha: CURRENT_SHA,
+      branch: AUTH.branch
+    };
+    const res = await githubApi(`/repos/${AUTH.owner}/${AUTH.repo}/contents/data.json`, 'PUT', body);
+    CURRENT_SHA = res.content.sha;
+    showToast('已成功推送到 GitHub！', 'success');
+  } catch (e) {
+    showToast('保存失败：' + e.message, 'error');
+  } finally {
+    setLoading(saveBtn, false);
+  }
+}
+
+// ============================================================
+// TAB SWITCHING
+// ============================================================
+function switchTab(num) {
+  CURRENT_TAB = num;
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  const targetBtn = document.querySelector(`.tab-btn[data-tab="${num}"]`);
+  if (targetBtn) targetBtn.classList.add('active');
+  const info = TAB_NAMES[num] || ['', ''];
+  document.getElementById('tab-title').textContent = info[0];
+  document.getElementById('tab-desc').textContent = info[1];
+  const footerNote = document.getElementById('footer-data-note');
+  if (num === 14) {
+    if (footerNote) footerNote.textContent = 'Data source: GitHub API - products.json (separate from data.json)';
+    if (!PRODUCTS_LOADED) {
+      loadProductsJson();
+    }
+  } else {
+    if (footerNote) footerNote.textContent = '数据来源：GitHub API - data.json';
+  }
+  renderTab(num);
+}
+
+// ============================================================
+// TAB RENDERERS
+// ============================================================
+function renderTab(num) {
+  const content = document.getElementById('tab-content');
+  if (num !== 14 && !SERVER_DATA) { content.innerHTML = '<div class="empty-state"><i class="fas fa-cloud-download-alt"></i><p class="text-lg font-medium">No data loaded</p><p class="text-sm">Please refresh to load data from GitHub.</p></div>'; return; }
+  switch(num) {
+    case 1: content.innerHTML = renderTabImages(); break;
+    case 2: content.innerHTML = renderTabContact(); break;
+    case 4: content.innerHTML = renderTabSocial(); break;
+    case 5: content.innerHTML = renderTabExhibitions(); break;
+    case 6: content.innerHTML = renderTabCertificates(); break;
+    case 7: content.innerHTML = renderTabBrochure(); break;
+    case 8: content.innerHTML = renderTabNewsSummary(); break;
+    case 9: content.innerHTML = renderTabNewsDetail(); break;
+    case 10: content.innerHTML = renderTabTimeline(); break;
+    case 11: content.innerHTML = renderTabStats(); break;
+    case 13: content.innerHTML = renderTabInquiry(); break;
+    case 14: content.innerHTML = renderTabProducts(); break;
+  }
+}
+
+function getTabFormData(num) {
+  if (num !== 14 && !SERVER_DATA) return;
+  switch(num) {
+    case 1: getTabImagesData(); break;
+    case 2: getTabContactData(); break;
+    case 4: getTabSocialData(); break;
+    case 5: getTabExhibitionsData(); break;
+    case 6: collectCertificates(); break;
+    case 7: getTabBrochureData(); break;
+    case 8: getTabNewsSummaryData(); break;
+    case 9: getTabNewsDetailData(); break;
+    case 10: getTabTimelineData(); break;
+    case 11: getTabStatsData(); break;
+    case 13: getTabInquiryData(); break;
+    case 14: getTabProductsData(); break;
+  }
+}
+
+// ============================================================
+// HELPER: Render image field with preview
+// ============================================================
+function imgField(key, label, val) {
+  const v = val !== undefined ? val : (SERVER_DATA.images && SERVER_DATA.images[key] !== undefined ? SERVER_DATA.images[key] : '');
+  const preview = getImgPreview(v);
+  return `<div class="flex-1 min-w-[200px]">
+    <label>${label}</label>
+    <input type="url" id="img_${key}" value="${escHtml(v)}" placeholder="https://...">
+    ${preview}
+  </div>`;
+}
+
+// ============================================================
+// TAB 1: IMAGES
+// ============================================================
+function renderTabImages() {
+  const d = SERVER_DATA.images || {};
+  let h = '';
+  // Hero
+  h += '<div class="card mb-6">';
+  h += '<div class="section-title"><i class="fas fa-image"></i>Hero Images</div>';
+  h += '<div class="grid-2">';
+  h += imgField('hero_bg', 'Hero Background', d.hero_bg);
+  h += imgField('hero_main', 'Hero Main Image', d.hero_main);
+  h += '</div></div>';
+  // Products
+  h += '<div class="card mb-6">';
+  h += '<div class="section-title"><i class="fas fa-leaf"></i>Product Category Covers</div>';
+  h += '<div class="grid-3">';
+  const products = [
+    ['product_green','Green Tea'],['product_black','Black Tea'],['product_oolong','Oolong Tea'],
+    ['product_white','White Tea'],['product_yellow','Yellow Tea'],['product_dark','Dark Tea'],['product_flower','Flower Tea']
+  ];
+  products.forEach(([k,l]) => { h += imgField(k, l, d[k]); });
+  h += '</div></div>';
+  // Certificates
+  h += '<div class="card mb-6">';
+  h += '<div class="section-title"><i class="fas fa-certificate"></i>Certificate Images (20 fields)</div>';
+  h += '<div class="grid-3">';
+  for (let i = 1; i <= 20; i++) {
+    h += imgField(`cert_${i}`, `Certificate ${i}`, d[`cert_${i}`]);
+  }
+  h += '</div></div>';
+  return h;
+}
+function getTabImagesData() {
+  if (!SERVER_DATA.images) SERVER_DATA.images = {};
+  const imgs = SERVER_DATA.images;
+  imgs.hero_bg = document.getElementById('img_hero_bg')?.value || '';
+  imgs.hero_main = document.getElementById('img_hero_main')?.value || '';
+  ['product_green','product_black','product_oolong','product_white','product_yellow','product_dark','product_flower'].forEach(k => {
+    imgs[k] = document.getElementById(`img_${k}`)?.value || '';
+  });
+  for (let i = 1; i <= 20; i++) {
+    imgs[`cert_${i}`] = document.getElementById(`img_cert_${i}`)?.value || '';
+  }
+}
+
+// ============================================================
+// TAB 2: CONTACT INFO
+// ============================================================
+function renderTabContact() {
+  const d = SERVER_DATA.contact_info || {};
+  const fields = [
+    ['email_1','Email 1','email'],['email_2','Email 2','email'],
+    ['phone_1','Phone 1','tel'],['phone_2','Phone 2','tel'],
+    ['address_1','Address 1','text'],['address_2','Address 2','text']
+  ];
+  let h = '<div class="card"><div class="section-title"><i class="fas fa-address-book"></i>Contact Information</div><div class="grid-2">';
+  fields.forEach(([k,l,t]) => {
+    h += `<div><label>${l}</label><input type="${t}" id="ct_${k}" value="${escHtml(d[k] || '')}" placeholder="Enter ${l.toLowerCase()}"></div>`;
+  });
+  h += '</div></div>';
+  return h;
+}
+function getTabContactData() {
+  if (!SERVER_DATA.contact_info) SERVER_DATA.contact_info = {};
+  ['email_1','email_2','phone_1','phone_2','address_1','address_2'].forEach(k => {
+    SERVER_DATA.contact_info[k] = document.getElementById(`ct_${k}`)?.value || '';
+  });
+}
+
+
+// ============================================================
+// TAB 4: SOCIAL LINKS
+// ============================================================
+function renderTabSocial() {
+  const list = SERVER_DATA.social_links || [];
+  const platforms = ['youtube','linkedin','phone','wechat','facebook','instagram','twitter'];
+  let h = '<div class="card"><div class="section-title"><i class="fas fa-share-nodes"></i>Social Media Links <span class="text-xs text-gray-400 ml-2">('+list.length+'/10)</span></div>';
+  h += '<div id="social-list">';
+  list.forEach((item, idx) => {
+    h += `<div class="list-item" data-sidx="${idx}">
+      <div class="flex items-center justify-between mb-2">
+        <span class="text-sm font-semibold text-tea-700">Link #${idx+1}</span>
+        ${list.length > 1 ? `<button onclick="deleteSocialItem(${idx})" class="btn-danger btn-sm"><i class="fas fa-trash mr-1"></i>Delete</button>` : ''}
+      </div>
+      <div class="grid-2">
+        <div><label>Platform</label><select id="soc_plat_${idx}">`;
+    platforms.forEach(p => {
+      h += `<option value="${p}" ${item.platform===p?'selected':''}>${p.charAt(0).toUpperCase()+p.slice(1)}</option>`;
+    });
+    h += `</select></div>`;
+    h += `<div><label>URL</label><input type="url" id="soc_url_${idx}" value="${escHtml(item.url || '')}" placeholder="https://..."></div>`;
+    h += '</div></div>';
+  });
+  h += '</div>';
+  h += `<div class="mt-4"><button onclick="addSocialItem()" class="btn-secondary" ${list.length>=10?'disabled':''}>`;
+  h += '<i class="fas fa-plus mr-1"></i>Add Social Link</button></div>';
+  h += '</div>';
+  return h;
+}
+function addSocialItem() {
+  if (!SERVER_DATA.social_links) SERVER_DATA.social_links = [];
+  if (SERVER_DATA.social_links.length >= 10) { showToast('最多允许 10 个链接', 'warning'); return; }
+  SERVER_DATA.social_links.push({platform:'youtube',url:''});
+  renderTab(4);
+}
+function deleteSocialItem(idx) {
+  if (SERVER_DATA.social_links.length <= 1) { showToast('至少需要 1 个链接', 'warning'); return; }
+  SERVER_DATA.social_links.splice(idx, 1);
+  renderTab(4);
+}
+function getTabSocialData() {
+  if (!SERVER_DATA.social_links) SERVER_DATA.social_links = [];
+  const items = document.querySelectorAll('#social-list .list-item');
+  const result = [];
+  items.forEach(el => {
+    const idx = parseInt(el.getAttribute('data-sidx'));
+    const platEl = document.getElementById(`soc_plat_${idx}`);
+    const urlEl = document.getElementById(`soc_url_${idx}`);
+    result.push({
+      platform: platEl ? platEl.value : 'youtube',
+      url: urlEl ? urlEl.value : ''
+    });
+  });
+  SERVER_DATA.social_links = result;
+}
+
+// ============================================================
+// TAB 5: EXHIBITIONS
+// ============================================================
+function renderTabExhibitions() {
+  const list = SERVER_DATA.exhibitions || [];
+  let h = '<div class="card"><div class="section-title"><i class="fas fa-calendar-check"></i>Exhibition Entries</div>';
+  h += '<div id="exhibit-list">';
+  list.forEach((item, idx) => {
+    h += `<div class="list-item" data-eidx="${idx}">
+      <div class="flex items-center justify-between mb-3">
+        <span class="text-sm font-semibold text-tea-700">${escHtml((item.name&&item.name.en)||(typeof item.name==='string'?item.name:'')||'New Exhibition')}</span>
+        <span class="status-badge ${item.status==='confirmed'?'badge-confirmed':'badge-upcoming'}">${item.status||'upcoming'}</span>
+      </div>
+      <div class="grid-2">
+        <div><label>ID</label><input type="number" id="exh_id_${idx}" value="${item.id||idx+1}" min="1"></div>
+        <div><label>Date</label><input type="text" id="exh_date_${idx}" value="${escHtml(item.date||'')}" placeholder="e.g. 1-3 April 2026"></div>
+        ${langInput('exh_name_'+idx, '展会名称', (typeof item.name==='string'?{en:item.name}:item.name), 'text')}
+        ${langInput('exh_loc_'+idx, '展会地点', (typeof item.location==='string'?{en:item.location}:item.location), 'text')}
+        <div><label>Booth</label><input type="text" id="exh_booth_${idx}" value="${escHtml(item.booth||'')}" placeholder="e.g. F92"></div>
+        <div><label>Status</label><select id="exh_status_${idx}">
+          <option value="confirmed" ${item.status==='confirmed'?'selected':''}>Confirmed</option>
+          <option value="upcoming" ${item.status==='upcoming'?'selected':''}>Upcoming</option>
+        </select></div>
+      </div>
+      <div class="mt-3"><button onclick="deleteExhibitItem(${idx})" class="btn-danger btn-sm"><i class="fas fa-trash mr-1"></i>Delete</button></div>
+    </div>`;
+  });
+  h += '</div>';
+  h += '<div class="mt-4"><button onclick="addExhibitItem()" class="btn-secondary"><i class="fas fa-plus mr-1"></i>Add Exhibition</button></div>';
+  h += '</div>';
+  return h;
+}
+function addExhibitItem() {
+  if (!SERVER_DATA.exhibitions) SERVER_DATA.exhibitions = [];
+  const newId = SERVER_DATA.exhibitions.length > 0 ? Math.max(...SERVER_DATA.exhibitions.map(e=>e.id||0)) + 1 : 1;
+  SERVER_DATA.exhibitions.push({id:newId,date:'',name:{en:'',ru:'',de:'',zh:''},location:{en:'',ru:'',de:'',zh:''},booth:'',status:'upcoming'});
+  renderTab(5);
+}
+function deleteExhibitItem(idx) {
+  SERVER_DATA.exhibitions.splice(idx, 1);
+  renderTab(5);
+}
+function getTabExhibitionsData() {
+  if (!SERVER_DATA.exhibitions) SERVER_DATA.exhibitions = [];
+  const items = document.querySelectorAll('#exhibit-list .list-item');
+  const result = [];
+  items.forEach(el => {
+    const idx = parseInt(el.getAttribute('data-eidx'));
+    result.push({
+      id: parseInt(document.getElementById(`exh_id_${idx}`)?.value) || 0,
+      date: document.getElementById(`exh_date_${idx}`)?.value || '',
+      name: collectLang('exh_name_'+idx),
+      location: collectLang('exh_loc_'+idx),
+      booth: document.getElementById(`exh_booth_${idx}`)?.value || '',
+      status: document.getElementById(`exh_status_${idx}`)?.value || 'upcoming'
+    });
+  });
+  SERVER_DATA.exhibitions = result;
+}
+
+// ============================================================
+// TAB 6: CERTIFICATES (公司资质 — four languages)
+// ============================================================
+function renderTabCertificates() {
+  if (!SERVER_DATA.certificates) {
+    const old = SERVER_DATA.cert_icons || {};
+    const seed = [
+      ['EU Organic','cert_eu'],['USDA Organic','cert_us'],['Rainforest Alliance','cert_rainforest'],
+      ['ISO 22000','cert_iso'],['HACCP','cert_haccp'],['World Tea Expo Gold','cert_gold']
+    ];
+    SERVER_DATA.certificates = seed.map((s, i) => ({
+      id: i + 1,
+      order: i + 1,
+      icon: old[s[1]] || '',
+      image: '',
+      name: { en: s[0], ru: '', de: '', zh: '' },
+      desc: { en: '', ru: '', de: '', zh: '' },
+      year: { en: '', ru: '', de: '', zh: '' }
+    }));
+  }
+  const list = SERVER_DATA.certificates || [];
+  let h = '<div class="card"><div class="section-title"><i class="fas fa-certificate"></i>Certificates / 公司资质</div>';
+  h += '<div id="cert-list">';
+  list.forEach((item, idx) => {
+    const nm = (typeof item.name === 'string') ? { en: item.name, ru: '', de: '', zh: '' } : (item.name || { en: '', ru: '', de: '', zh: '' });
+    const ds = (typeof item.desc === 'string') ? { en: item.desc, ru: '', de: '', zh: '' } : (item.desc || { en: '', ru: '', de: '', zh: '' });
+    const yr = (typeof item.year === 'string') ? { en: item.year, ru: '', de: '', zh: '' } : (item.year || { en: '', ru: '', de: '', zh: '' });
+    h += `<div class="list-item" data-cidx="${idx}">
+      <div class="flex items-center justify-between mb-3">
+        <span class="text-sm font-semibold text-tea-700">${escHtml(nm.en || 'New Certificate')}</span>
+        <button onclick="deleteCertItem(${idx})" class="btn-danger btn-sm"><i class="fas fa-trash mr-1"></i>删除</button>
+      </div>
+      <div class="grid-2 mb-2">
+        <div><label>ID</label><input type="number" id="cert_id_${idx}" value="${item.id || idx + 1}" min="1"></div>
+        <div><label>Display Order / 排序</label><input type="number" id="cert_order_${idx}" value="${item.order || idx + 1}" min="1"></div>
+      </div>
+      <div class="grid-2 mb-2">
+        <div><label>Badge Icon URL / 徽标图标</label><input type="url" id="cert_icon_${idx}" value="${escHtml(item.icon || '')}" placeholder="https://...">${getImgPreview(item.icon || '')}</div>
+        <div><label>Certificate Image URL / 证书图片</label><input type="url" id="cert_image_${idx}" value="${escHtml(item.image || '')}" placeholder="https://...">${getImgPreview(item.image || '')}</div>
+      </div>
+      ${langInput('cert_name_' + idx, '证书名称 / Certificate Name', nm, 'text')}
+      ${langInput('cert_desc_' + idx, '证书描述 / Description', ds, 'textarea')}
+      ${langInput('cert_year_' + idx, '年份 / Year', yr, 'text')}
+    </div>`;
+  });
+  h += '</div>';
+  h += '<div class="mt-4"><button onclick="addCertItem()" class="btn-secondary"><i class="fas fa-plus mr-1"></i>Add Certificate</button></div>';
+  h += '</div>';
+  return h;
+}
+function addCertItem() {
+  if (!SERVER_DATA.certificates) SERVER_DATA.certificates = [];
+  const newId = SERVER_DATA.certificates.length > 0 ? Math.max(...SERVER_DATA.certificates.map(e => e.id || 0)) + 1 : 1;
+  SERVER_DATA.certificates.push({ id: newId, order: newId, icon: '', image: '', name: { en: '', ru: '', de: '', zh: '' }, desc: { en: '', ru: '', de: '', zh: '' }, year: { en: '', ru: '', de: '', zh: '' } });
+  renderTab(6);
+}
+function deleteCertItem(idx) {
+  SERVER_DATA.certificates.splice(idx, 1);
+  renderTab(6);
+}
+function collectCertificates() {
+  if (!SERVER_DATA.certificates) SERVER_DATA.certificates = [];
+  const items = document.querySelectorAll('#cert-list .list-item');
+  const result = [];
+  items.forEach(el => {
+    const idx = parseInt(el.getAttribute('data-cidx'));
+    result.push({
+      id: parseInt(document.getElementById(`cert_id_${idx}`)?.value) || 0,
+      order: parseInt(document.getElementById(`cert_order_${idx}`)?.value) || 0,
+      icon: document.getElementById(`cert_icon_${idx}`)?.value || '',
+      image: document.getElementById(`cert_image_${idx}`)?.value || '',
+      name: collectLang('cert_name_' + idx),
+      desc: collectLang('cert_desc_' + idx),
+      year: collectLang('cert_year_' + idx)
+    });
+  });
+  SERVER_DATA.certificates = result;
+}
+
+// ============================================================
+// TAB 7: BROCHURE PDF
+// ============================================================
+function renderTabBrochure() {
+  const url = SERVER_DATA.brochure_url || '';
+  let h = '<div class="card"><div class="section-title"><i class="fas fa-file-pdf"></i>Brochure PDF</div>';
+  h += `<div class="mb-4"><label>Brochure PDF URL</label><input type="url" id="brochure_url" value="${escHtml(url)}" placeholder="https://...pdf"></div>`;
+  h += '<div class="flex gap-3">';
+  if (url) {
+    h += `<a href="${escHtml(url)}" target="_blank" rel="noopener" class="btn-primary bg-tea-600"><i class="fas fa-external-link-alt mr-1"></i>Open PDF</a>`;
+  }
+  h += `<button onclick="testBrochure()" class="btn-secondary"><i class="fas fa-check mr-1"></i>Test URL</button></div></div>`;
+  return h;
+}
+function testBrochure() {
+  const url = document.getElementById('brochure_url')?.value;
+  if (!url) { showToast('请输入宣传册 URL', 'warning'); return; }
+  window.open(url, '_blank');
+  showToast('正在新标签页打开 PDF...', 'info');
+}
+function getTabBrochureData() {
+  SERVER_DATA.brochure_url = document.getElementById('brochure_url')?.value || '';
+}
+
+// ============================================================
+// TAB 8: NEWS SUMMARY
+// ============================================================
+function renderTabNewsSummary() {
+  const list = SERVER_DATA.news_summary || [];
+  let h = '<div class="card"><div class="section-title"><i class="fas fa-newspaper"></i>News Summary (Homepage Carousel)</div>';
+  h += '<div id="nsum-list">';
+  list.forEach((item, idx) => {
+    h += `<div class="list-item" data-nsidx="${idx}">
+      <div class="flex items-center justify-between mb-3">
+        <span class="text-sm font-semibold text-tea-700">News #${idx+1}: ${escHtml(item.title_en || 'Untitled')}</span>
+        <button onclick="deleteNewsSummaryItem(${idx})" class="btn-danger btn-sm"><i class="fas fa-trash mr-1"></i>Delete</button>
+      </div>
+      <div class="grid-2 mb-2">
+        <div><label>ID</label><input type="number" id="nsum_id_${idx}" value="${item.id||idx+1}" min="1"></div>
+        <div><label>Date</label><input type="date" id="nsum_date_${idx}" value="${escHtml(item.date||'')}"></div>
+      </div>
+      <div class="grid-2 mb-2">
+        <div><label>Title (EN)</label><input type="text" id="nsum_title_en_${idx}" value="${escHtml(item.title_en||'')}" placeholder="English title"></div>
+        <div><label>Title (ZH)</label><input type="text" id="nsum_title_zh_${idx}" value="${escHtml(item.title_zh||'')}" placeholder="中文标题"></div>
+        <div><label>Title (RU)</label><input type="text" id="nsum_title_ru_${idx}" value="${escHtml(item.title_ru||'')}" placeholder="Русский заголовок"></div>
+        <div><label>Title (DE)</label><input type="text" id="nsum_title_de_${idx}" value="${escHtml(item.title_de||'')}" placeholder="Deutscher Titel"></div>
+      </div>
+      <div class="grid-2 mb-2">
+        <div><label>Summary (EN)</label><textarea id="nsum_summary_en_${idx}" rows="2">${escHtml(item.summary_en||'')}</textarea></div>
+        <div><label>Summary (ZH)</label><textarea id="nsum_summary_zh_${idx}" rows="2">${escHtml(item.summary_zh||'')}</textarea></div>
+      </div>
+      <div class="grid-2 mb-2">
+        <div><label>Summary (RU)</label><textarea id="nsum_summary_ru_${idx}" rows="2">${escHtml(item.summary_ru||'')}</textarea></div>
+        <div><label>Summary (DE)</label><textarea id="nsum_summary_de_${idx}" rows="2">${escHtml(item.summary_de||'')}</textarea></div>
+      </div>
+      <div><label>Image URL</label><input type="url" id="nsum_image_${idx}" value="${escHtml(item.image||'')}" placeholder="https://...">${getImgPreview(item.image||'')}</div>
+      <div class="mt-3 p-3 bg-tea-50 rounded-lg text-sm">
+        <strong>Preview:</strong>
+        <div class="mt-1 font-semibold">${escHtml(item.title_en || 'No title')}</div>
+        <div class="text-gray-600 text-xs">${escHtml((item.summary_en || '').substring(0, 120))}</div>
+      </div>
+    </div>`;
+  });
+  h += '</div>';
+  h += '<div class="mt-4"><button onclick="addNewsSummaryItem()" class="btn-secondary"><i class="fas fa-plus mr-1"></i>Add News Summary</button></div>';
+  h += '</div>';
+  return h;
+}
+function addNewsSummaryItem() {
+  if (!SERVER_DATA.news_summary) SERVER_DATA.news_summary = [];
+  const newId = SERVER_DATA.news_summary.length > 0 ? Math.max(...SERVER_DATA.news_summary.map(e=>e.id||0)) + 1 : 1;
+  SERVER_DATA.news_summary.push({id:newId,date:'',title_en:'',title_zh:'',title_ru:'',title_de:'',summary_en:'',summary_zh:'',summary_ru:'',summary_de:'',image:''});
+  renderTab(8);
+}
+function deleteNewsSummaryItem(idx) {
+  SERVER_DATA.news_summary.splice(idx, 1);
+  renderTab(8);
+}
+function getTabNewsSummaryData() {
+  if (!SERVER_DATA.news_summary) SERVER_DATA.news_summary = [];
+  const items = document.querySelectorAll('#nsum-list .list-item');
+  const result = [];
+  items.forEach(el => {
+    const idx = parseInt(el.getAttribute('data-nsidx'));
+    result.push({
+      id: parseInt(document.getElementById(`nsum_id_${idx}`)?.value) || 0,
+      date: document.getElementById(`nsum_date_${idx}`)?.value || '',
+      title_en: document.getElementById(`nsum_title_en_${idx}`)?.value || '',
+      title_zh: document.getElementById(`nsum_title_zh_${idx}`)?.value || '',
+      title_ru: document.getElementById(`nsum_title_ru_${idx}`)?.value || '',
+      title_de: document.getElementById(`nsum_title_de_${idx}`)?.value || '',
+      summary_en: document.getElementById(`nsum_summary_en_${idx}`)?.value || '',
+      summary_zh: document.getElementById(`nsum_summary_zh_${idx}`)?.value || '',
+      summary_ru: document.getElementById(`nsum_summary_ru_${idx}`)?.value || '',
+      summary_de: document.getElementById(`nsum_summary_de_${idx}`)?.value || '',
+      image: document.getElementById(`nsum_image_${idx}`)?.value || ''
+    });
+  });
+  SERVER_DATA.news_summary = result;
+}
+
+// ============================================================
+// TAB 9: NEWS DETAIL
+// ============================================================
+function renderTabNewsDetail() {
+  const list = SERVER_DATA.news_detail || [];
+  let h = '<div class="card"><div class="section-title"><i class="fas fa-file-lines"></i>News Detail Articles</div>';
+  h += '<div id="ndet-list">';
+  list.forEach((item, idx) => {
+    h += `<div class="list-item" data-ndidx="${idx}">
+      <div class="flex items-center justify-between mb-3">
+        <span class="text-sm font-semibold text-tea-700">Article #${idx+1}: ${escHtml(item.title_en || 'Untitled')}</span>
+        <button onclick="deleteNewsDetailItem(${idx})" class="btn-danger btn-sm"><i class="fas fa-trash mr-1"></i>Delete</button>
+      </div>
+      <div class="grid-2 mb-2">
+        <div><label>ID</label><input type="number" id="ndet_id_${idx}" value="${item.id||idx+1}" min="1"></div>
+        <div><label>Date</label><input type="date" id="ndet_date_${idx}" value="${escHtml(item.date||'')}"></div>
+      </div>
+      <div class="grid-2 mb-2">
+        <div><label>Title (EN)</label><input type="text" id="ndet_title_en_${idx}" value="${escHtml(item.title_en||'')}" placeholder="English title"></div>
+        <div><label>Title (ZH)</label><input type="text" id="ndet_title_zh_${idx}" value="${escHtml(item.title_zh||'')}" placeholder="中文标题"></div>
+        <div><label>Title (RU)</label><input type="text" id="ndet_title_ru_${idx}" value="${escHtml(item.title_ru||'')}" placeholder="Русский заголовок"></div>
+        <div><label>Title (DE)</label><input type="text" id="ndet_title_de_${idx}" value="${escHtml(item.title_de||'')}" placeholder="Deutscher Titel"></div>
+      </div>
+      <div class="grid-3 mb-2">
+        <div><label>Image URL 1</label><input type="url" id="ndet_image_${idx}" value="${escHtml(item.image||'')}" placeholder="https://...">${getImgPreview(item.image||'')}</div>
+        <div><label>Image URL 2</label><input type="url" id="ndet_image2_${idx}" value="${escHtml(item.image2||'')}" placeholder="https://...">${getImgPreview(item.image2||'')}</div>
+        <div><label>Image URL 3</label><input type="url" id="ndet_image3_${idx}" value="${escHtml(item.image3||'')}" placeholder="https://...">${getImgPreview(item.image3||'')}</div>
+      </div>
+      <div class="grid-2 mb-2">
+        <div><label>Content (EN)</label><textarea id="ndet_content_en_${idx}" rows="5" placeholder="Full English content...">${escHtml(item.content_en||'')}</textarea></div>
+        <div><label>Content (ZH)</label><textarea id="ndet_content_zh_${idx}" rows="5" placeholder="完整中文内容...">${escHtml(item.content_zh||'')}</textarea></div>
+      </div>
+      <div class="grid-2 mb-2">
+        <div><label>Content (RU)</label><textarea id="ndet_content_ru_${idx}" rows="5" placeholder="Полный русский текст...">${escHtml(item.content_ru||'')}</textarea></div>
+        <div><label>Content (DE)</label><textarea id="ndet_content_de_${idx}" rows="5" placeholder="Vollständiger deutscher Text...">${escHtml(item.content_de||'')}</textarea></div>
+      </div>
+      <div class="mb-2"><label>External Link</label><input type="url" id="ndet_link_${idx}" value="${escHtml(item.link||'')}" placeholder="https://..."></div>
+      <div class="mt-3 p-3 bg-tea-50 rounded-lg text-sm">
+        <strong>Preview:</strong>
+        <div class="mt-1 font-semibold">${escHtml(item.title_en || 'No title')}</div>
+        <div class="text-gray-600 text-xs">${escHtml((item.content_en || '').substring(0, 200))}...</div>
+      </div>
+    </div>`;
+  });
+  h += '</div>';
+  h += '<div class="mt-4"><button onclick="addNewsDetailItem()" class="btn-secondary"><i class="fas fa-plus mr-1"></i>Add News Article</button></div>';
+  h += '</div>';
+  return h;
+}
+function addNewsDetailItem() {
+  if (!SERVER_DATA.news_detail) SERVER_DATA.news_detail = [];
+  const newId = SERVER_DATA.news_detail.length > 0 ? Math.max(...SERVER_DATA.news_detail.map(e=>e.id||0)) + 1 : 1;
+  SERVER_DATA.news_detail.push({id:newId,date:'',title_en:'',title_zh:'',title_ru:'',title_de:'',image:'',image2:'',image3:'',content_en:'',content_zh:'',content_ru:'',content_de:'',link:''});
+  renderTab(9);
+}
+function deleteNewsDetailItem(idx) {
+  SERVER_DATA.news_detail.splice(idx, 1);
+  renderTab(9);
+}
+function getTabNewsDetailData() {
+  if (!SERVER_DATA.news_detail) SERVER_DATA.news_detail = [];
+  const items = document.querySelectorAll('#ndet-list .list-item');
+  const result = [];
+  items.forEach(el => {
+    const idx = parseInt(el.getAttribute('data-ndidx'));
+    result.push({
+      id: parseInt(document.getElementById(`ndet_id_${idx}`)?.value) || 0,
+      date: document.getElementById(`ndet_date_${idx}`)?.value || '',
+      title_en: document.getElementById(`ndet_title_en_${idx}`)?.value || '',
+      title_zh: document.getElementById(`ndet_title_zh_${idx}`)?.value || '',
+      title_ru: document.getElementById(`ndet_title_ru_${idx}`)?.value || '',
+      title_de: document.getElementById(`ndet_title_de_${idx}`)?.value || '',
+      image: document.getElementById(`ndet_image_${idx}`)?.value || '',
+      image2: document.getElementById(`ndet_image2_${idx}`)?.value || '',
+      image3: document.getElementById(`ndet_image3_${idx}`)?.value || '',
+      content_en: document.getElementById(`ndet_content_en_${idx}`)?.value || '',
+      content_zh: document.getElementById(`ndet_content_zh_${idx}`)?.value || '',
+      content_ru: document.getElementById(`ndet_content_ru_${idx}`)?.value || '',
+      content_de: document.getElementById(`ndet_content_de_${idx}`)?.value || '',
+      link: document.getElementById(`ndet_link_${idx}`)?.value || ''
+    });
+  });
+  SERVER_DATA.news_detail = result;
+}
+
+// ============================================================
+// TAB 10: TIMELINE
+// ============================================================
+function renderTabTimeline() {
+  const list = SERVER_DATA.timeline || [];
+  let h = '<div class="card"><div class="section-title"><i class="fas fa-timeline"></i>Company History Timeline</div>';
+  h += '<div id="tl-list">';
+  list.forEach((item, idx) => {
+    h += `<div class="list-item" data-tlidx="${idx}">
+      <div class="flex items-center justify-between mb-3">
+        <span class="text-sm font-semibold text-tea-700">${escHtml(item.year || '????')} - ${escHtml((item.title&&item.title.en)||(typeof item.title==='string'?item.title:'')||'Untitled')}</span>
+        <button onclick="deleteTimelineItem(${idx})" class="btn-danger btn-sm"><i class="fas fa-trash mr-1"></i>Delete</button>
+      </div>
+      <div class="grid-3 mb-2">
+        <div><label>Year</label><input type="text" id="tl_year_${idx}" value="${escHtml(item.year||'')}" placeholder="e.g. 2016"></div>
+      </div>
+      ${langInput('tl_title_'+idx, '里程碑标题', (typeof item.title==='string'?{en:item.title}:item.title), 'text')}
+      ${langInput('tl_desc_'+idx, '里程碑描述', (typeof item.desc==='string'?{en:item.desc}:item.desc), 'textarea')}
+    </div>`;
+  });
+  h += '</div>';
+  h += '<div class="mt-4"><button onclick="addTimelineItem()" class="btn-secondary"><i class="fas fa-plus mr-1"></i>Add Milestone</button></div>';
+  h += '</div>';
+  return h;
+}
+function addTimelineItem() {
+  if (!SERVER_DATA.timeline) SERVER_DATA.timeline = [];
+  SERVER_DATA.timeline.push({year:'',title:{en:'',ru:'',de:'',zh:''},desc:{en:'',ru:'',de:'',zh:''}});
+  renderTab(10);
+}
+function deleteTimelineItem(idx) {
+  SERVER_DATA.timeline.splice(idx, 1);
+  renderTab(10);
+}
+function getTabTimelineData() {
+  if (!SERVER_DATA.timeline) SERVER_DATA.timeline = [];
+  const items = document.querySelectorAll('#tl-list .list-item');
+  const result = [];
+  items.forEach(el => {
+    const idx = parseInt(el.getAttribute('data-tlidx'));
+    result.push({
+      year: document.getElementById(`tl_year_${idx}`)?.value || '',
+      title: collectLang('tl_title_'+idx),
+      desc: collectLang('tl_desc_'+idx)
+    });
+  });
+  SERVER_DATA.timeline = result;
+}
+
+// ============================================================
+// TAB 11: STATS
+// ============================================================
+function renderTabStats() {
+  const list = SERVER_DATA.stats || [];
+  let h = '<div class="card"><div class="section-title"><i class="fas fa-chart-bar"></i>Statistics Numbers</div>';
+  h += '<div id="stats-list">';
+  list.forEach((item, idx) => {
+    h += `<div class="list-item" data-stidx="${idx}">
+      <div class="grid-3">
+        <div><label>Value</label><input type="text" id="st_value_${idx}" value="${escHtml(item.value||'')}" placeholder="e.g. 20+"></div>
+      </div>
+      ${langInput('st_label_'+idx, '统计标签', (typeof item.label==='string'?{en:item.label}:item.label), 'text')}
+    </div>`;
+  });
+  h += '</div>';
+  h += '</div>';
+  return h;
+}
+function getTabStatsData() {
+  if (!SERVER_DATA.stats) SERVER_DATA.stats = [];
+  const items = document.querySelectorAll('#stats-list .list-item');
+  const result = [];
+  items.forEach(el => {
+    const idx = parseInt(el.getAttribute('data-stidx'));
+    result.push({
+      value: document.getElementById(`st_value_${idx}`)?.value || '',
+      label: collectLang('st_label_'+idx)
+    });
+  });
+  SERVER_DATA.stats = result;
+}
+
+
+// ============================================================
+// TAB 13: INQUIRY
+// ============================================================
+function renderTabInquiry() {
+  const d = SERVER_DATA.inquiry || {};
+  let h = '<div class="card"><div class="section-title"><i class="fas fa-envelope"></i>Inquiry Contact</div>';
+  h += `<div class="grid-2">
+    <div><label><i class="fas fa-phone text-green-600 mr-1"></i>Phone Number</label><input type="text" id="inq_phone" value="${escHtml(d.phone||'')}" placeholder="+86 ..."></div>
+    <div><label><i class="fas fa-envelope text-tea-600 mr-1"></i>Email Address</label><input type="email" id="inq_email" value="${escHtml(d.email||'')}" placeholder="info@..."></div>
+  </div></div>`;
+  return h;
+}
+function getTabInquiryData() {
+  if (!SERVER_DATA.inquiry) SERVER_DATA.inquiry = {};
+  SERVER_DATA.inquiry.phone = document.getElementById('inq_phone')?.value || '';
+  SERVER_DATA.inquiry.email = document.getElementById('inq_email')?.value || '';
+}
+
+// ============================================================
+// TAB 14: PRODUCTS (separate products.json file)
+// ============================================================
+async function loadProductsJson() {
+  const saveBtn = document.getElementById('save-btn');
+  if (saveBtn) saveBtn.disabled = true;
+  try {
+    const res = await githubApi(`/repos/${AUTH.owner}/${AUTH.repo}/contents/products.json?ref=${encodeURIComponent(AUTH.branch)}`);
+    PRODUCTS_SHA = res.sha;
+    PRODUCTS_DATA = decodeGitHubContent(res.content);
+    PRODUCTS_LOADED = true;
+    PRODUCTS_READONLY = false;
+    showToast('products.json 已从 GitHub 加载成功', 'success');
+    renderTab(14);
+    if (saveBtn) saveBtn.disabled = false;
+  } catch (e) {
+    // Fallback: relative products.json (read-only)
+    try {
+      PRODUCTS_DATA = await loadFromRelative('products.json');
+      PRODUCTS_SHA = '';
+      PRODUCTS_LOADED = true;
+      PRODUCTS_READONLY = true;
+      showToast('GitHub 读取失败（' + e.message + '），已改用站点本地 products.json 只读加载。', 'warning');
+      renderTab(14);
+      if (saveBtn) { saveBtn.disabled = true; saveBtn.title = '当前为只读模式：GitHub 不可用，无法保存'; }
+      return;
+    } catch (e2) { /* ignore */ }
+    if (e.message && e.message.indexOf('404') !== -1) {
+      PRODUCTS_DATA = { products: [] };
+      PRODUCTS_SHA = '';
+      PRODUCTS_LOADED = true;
+      PRODUCTS_READONLY = false;
+      showToast('未找到 products.json，保存时将创建新文件。', 'warning');
+      renderTab(14);
+      if (saveBtn) saveBtn.disabled = false;
+    } else {
+      showToast('products.json 加载失败：' + e.message, 'error');
+    }
+  }
+}
+
+async function saveProductsJson() {
+  if (PRODUCTS_READONLY) {
+    showToast('当前为只读模式：GitHub 连接失败，无法保存产品。请检查 Token / 仓库 / 分支后刷新。', 'error');
+    return;
+  }
+  if (!PRODUCTS_DATA) {
+    showToast('尚未加载产品数据，请先刷新。', 'error');
+    return;
+  }
+  const confirmed = await showConfirm('确定要推送到 GitHub 的 products.json 吗？这将更新产品数据（独立于 data.json）。');
+  if (!confirmed) return;
+  const saveBtn = document.getElementById('save-btn');
+  setLoading(saveBtn, true);
+  try {
+    getTabProductsData();
+    const jsonStr = JSON.stringify(PRODUCTS_DATA, null, 2);
+    const base64Content = toBase64(jsonStr);
+    const body = {
+      message: 'Update products via admin panel',
+      content: base64Content,
+      branch: AUTH.branch
+    };
+    if (PRODUCTS_SHA) body.sha = PRODUCTS_SHA;
+    const res = await githubApi(`/repos/${AUTH.owner}/${AUTH.repo}/contents/products.json`, 'PUT', body);
+    PRODUCTS_SHA = res.content.sha;
+    showToast('已成功推送 products.json 到 GitHub！', 'success');
+  } catch (e) {
+    showToast('保存失败：' + e.message, 'error');
+  } finally {
+    setLoading(saveBtn, false);
+  }
+}
+
+function renderTabProducts() {
+  if (!PRODUCTS_DATA) {
+    return '<div class="empty-state"><i class="fas fa-cloud-download-alt"></i><p class="text-lg font-medium">Loading products...</p><p class="text-sm">Fetching products.json from GitHub.</p></div>';
+  }
+  const list = PRODUCTS_DATA.products || [];
+  const categories = [
+    ['products.catGreen','Green Tea'],
+    ['products.catBlack','Black Tea'],
+    ['products.catOolong','Oolong Tea'],
+    ['products.catWhite','White Tea'],
+    ['products.catPuer','Pu-erh Tea'],
+    ['products.catFlower','Flower Tea'],
+    ['products.catOEM','OEM/ODM']
+  ];
+  const standards = [
+    {key:'conventional', label:'Conventional (国标)'},
+    {key:'eu', label:'EU (欧标)'},
+    {key:'organic', label:'Organic (有机)'}
+  ];
+  const certOptions = [
+    {key:'conventional', label:'Conventional (国标)'},
+    {key:'eu', label:'EU (欧标)'},
+    {key:'organic', label:'Organic (有机)'}
+  ];
+  const pfName = (item, l) => (item.name && typeof item.name === 'object') ? (item.name[l] || (l==='en' ? (item.nameKey||'') : '')) : (item.name || '');
+  const pfDesc = (item, l) => {
+    const d = item.description || item.desc;
+    if (d && typeof d === 'object') return d[l] || '';
+    return item.descriptionKey || '';
+  };
+  const pfImg = (item, std, kind) => {
+    const blk = (item.images && item.images[std]) ? item.images[std] : {dry:'', liquor:''};
+    return blk[kind] || '';
+  };
+  let h = '<div class="card"><div class="section-title"><i class="fas fa-boxes"></i>Product Management <span class="text-xs text-gray-400 ml-2">('+list.length+' products)</span></div>';
+  h += '<div id="prod-list">';
+  list.forEach((item, idx) => {
+    const tags = item.certTags || [];
+    const specs = item.specs || {};
+    const hasLiquor = item.has_liquor !== false;
+    h += `<div class="list-item" data-pidx="${idx}">
+      <div class="flex items-center justify-between mb-3">
+        <span class="text-sm font-semibold text-tea-700">Product #${idx+1}: ${escHtml(pfName(item,'en') || 'Untitled')}</span>
+        <button onclick="deleteProductItem(${idx})" class="btn-danger btn-sm"><i class="fas fa-trash mr-1"></i>Delete</button>
+      </div>
+      <div class="grid-2 mb-2">
+        <div><label>Product ID</label><input type="text" id="prod_id_${idx}" value="${escHtml(item.id||'')}" placeholder="e.g. green-gunpowder"></div>
+        <div><label>Category</label><select id="prod_category_${idx}">`;
+    categories.forEach(([val,lbl]) => {
+      h += `<option value="${val}" ${item.category===val?'selected':''}>${lbl}</option>`;
+    });
+    h += `</select></div>
+      </div>
+      <div class="mb-2">
+        ${langInput('prod_name_'+idx, '产品名称 / Product Name', (typeof item.name==='string'?{en:item.name,ru:'',de:'',zh:''}:(item.name||{en:'',ru:'',de:'',zh:''})), 'text')}
+      </div>
+      <div class="mb-2">
+        ${langInput('prod_standard_'+idx, '产品标准 / Standard', (item.standard||{en:'',ru:'',de:'',zh:''}), 'text')}
+      </div>
+      <div class="mb-2">
+        ${langInput('prod_spec_'+idx, '产品规格 / Specification', (item.spec||{en:'',ru:'',de:'',zh:''}), 'text')}
+      </div>
+      <div class="mb-2"><label class="inline-flex items-center gap-2"><input type="checkbox" id="prod_hasliquor_${idx}" ${hasLiquor?'checked':''}> Has Tea Soup (Liquor) Image</label></div>`;
+    standards.forEach(std => {
+      h += `<div class="mb-2"><div class="text-xs font-semibold text-tea-700 mb-1">${escHtml(std.label)}</div><div class="grid-2">`;
+      h += `<div><label>Dry Tea Image URL</label><input type="url" id="prod_img_${std.key}_dry_${idx}" value="${escHtml(pfImg(item, std.key, 'dry'))}" placeholder="https://...">${getImgPreview(pfImg(item, std.key, 'dry'))}</div>`;
+      h += `<div><label>Tea Soup Image URL</label><input type="url" id="prod_img_${std.key}_liquor_${idx}" value="${escHtml(pfImg(item, std.key, 'liquor'))}" placeholder="https://...">${getImgPreview(pfImg(item, std.key, 'liquor'))}</div>`;
+      h += `</div></div>`;
+    });
+    h += `<div class="mb-2"><label>Certification Tags</label><div class="flex gap-2 flex-wrap">`;
+    certOptions.forEach(co => {
+      const active = tags.indexOf(co.key) !== -1;
+      h += `<button type="button" onclick="toggleCertTag(${idx},'${co.key}')" id="prod_cert_${idx}_${co.key}" data-active="${active}" data-label="${escHtml(co.label)}" class="btn-sm ${active?'btn-primary':'btn-secondary'}">${active?'<i class="fas fa-check mr-1"></i>':''}${escHtml(co.label)}</button>`;
+    });
+    h += `</div></div>`;
+    h += `<div class="mb-2">
+        ${langInput('prod_desc_'+idx, '产品描述 / Description', (typeof item.description==='string'?{en:item.description,ru:'',de:'',zh:''}:(item.description||{en: pfDesc(item,'en'), ru:'', de:'', zh: pfDesc(item,'zh')})), 'textarea')}
+      </div>`;
+    h += '<div class="section-title" style="font-size:0.85rem;"><i class="fas fa-info-circle"></i>Specifications</div>';
+    h += `<div class="mb-2">${langInput('prod_origin_'+idx, '产地 / Origin', (item.origin||(specs.origin?{en:specs.origin,ru:'',de:'',zh:''}:{en:'',ru:'',de:'',zh:''})), 'text')}</div>`;
+    h += '<div class="grid-3 mb-2">';
+    h += `<div><label>Packaging</label><input type="text" id="prod_pack_${idx}" value="${escHtml(specs.packaging||'')}" placeholder="25kg/bag"></div>`;
+    h += `<div><label>Min Order</label><input type="text" id="prod_minorder_${idx}" value="${escHtml(specs.minOrder||'')}" placeholder="100kg"></div>`;
+    h += `<div><label>Certifications</label><input type="text" id="prod_certs_${idx}" value="${escHtml(specs.certifications||'')}" placeholder="EU Organic, USDA"></div>`;
+    h += '</div>';
+    h += '</div>';
+  });
+  h += '</div>';
+  h += '<div class="mt-4"><button onclick="addProductItem()" class="btn-secondary"><i class="fas fa-plus mr-1"></i>Add Product</button></div>';
+  h += '</div>';
+  return h;
+}
+
+function toggleCertTag(idx, key) {
+  const btn = document.getElementById(`prod_cert_${idx}_${key}`);
+  if (!btn) return;
+  const active = btn.getAttribute('data-active') === 'true';
+  const label = btn.getAttribute('data-label') || '';
+  if (active) {
+    btn.setAttribute('data-active', 'false');
+    btn.className = 'btn-sm btn-secondary';
+    btn.innerHTML = escHtml(label);
+  } else {
+    btn.setAttribute('data-active', 'true');
+    btn.className = 'btn-sm btn-primary';
+    btn.innerHTML = '<i class="fas fa-check mr-1"></i>' + escHtml(label);
+  }
+}
+
+function addProductItem() {
+  if (!PRODUCTS_DATA) PRODUCTS_DATA = { products: [] };
+  if (!PRODUCTS_DATA.products) PRODUCTS_DATA.products = [];
+  const newIdx = PRODUCTS_DATA.products.length + 1;
+  PRODUCTS_DATA.products.push({
+    id: 'product-' + newIdx,
+    name: { en: '', ru: '', de: '', zh: '' },
+    category: 'products.catGreen',
+    images: {
+      conventional: { dry: '', liquor: '' },
+      eu: { dry: '', liquor: '' },
+      organic: { dry: '', liquor: '' }
+    },
+    has_liquor: true,
+    certTags: [],
+    description: { en: '', ru: '', de: '', zh: '' },
+    standard: { en: '', ru: '', de: '', zh: '' },
+    spec: { en: '', ru: '', de: '', zh: '' },
+    origin: { en: '', ru: '', de: '', zh: '' },
+    specs: { packaging:'', minOrder:'', certifications:'' }
+  });
+  renderTab(14);
+}
+
+function deleteProductItem(idx) {
+  if (!PRODUCTS_DATA || !PRODUCTS_DATA.products) return;
+  PRODUCTS_DATA.products.splice(idx, 1);
+  renderTab(14);
+}
+
+function getTabProductsData() {
+  if (!PRODUCTS_DATA) PRODUCTS_DATA = { products: [] };
+  if (!PRODUCTS_DATA.products) PRODUCTS_DATA.products = [];
+  const items = document.querySelectorAll('#prod-list .list-item');
+  const standards = ['conventional','eu','organic'];
+  const certKeys = ['conventional','eu','organic'];
+  const result = [];
+  items.forEach(el => {
+    const idx = parseInt(el.getAttribute('data-pidx'));
+    const nameObj = collectLang('prod_name_' + idx);
+    const descObj = collectLang('prod_desc_' + idx);
+    const standardObj = collectLang('prod_standard_' + idx);
+    const specObj = collectLang('prod_spec_' + idx);
+    const originObj = collectLang('prod_origin_' + idx);
+    const images = {};
+    standards.forEach(std => {
+      images[std] = {
+        dry: document.getElementById(`prod_img_${std}_dry_${idx}`)?.value || '',
+        liquor: document.getElementById(`prod_img_${std}_liquor_${idx}`)?.value || ''
+      };
+    });
+    const certTags = [];
+    certKeys.forEach(k => {
+      const btn = document.getElementById(`prod_cert_${idx}_${k}`);
+      if (btn && btn.getAttribute('data-active') === 'true') certTags.push(k);
+    });
+    result.push({
+      id: document.getElementById(`prod_id_${idx}`)?.value || ('product-' + (idx+1)),
+      name: nameObj,
+      category: document.getElementById(`prod_category_${idx}`)?.value || '',
+      images: images,
+      has_liquor: document.getElementById(`prod_hasliquor_${idx}`)?.checked !== false,
+      certTags: certTags,
+      description: descObj,
+      standard: standardObj,
+      spec: specObj,
+      origin: originObj,
+      specs: {
+        packaging: document.getElementById(`prod_pack_${idx}`)?.value || '',
+        minOrder: document.getElementById(`prod_minorder_${idx}`)?.value || '',
+        certifications: document.getElementById(`prod_certs_${idx}`)?.value || ''
+      }
+    });
+  });
+  PRODUCTS_DATA.products = result;
+}
+
+
+
+// ============================================================
+// KEYBOARD SHORTCUT & CLOSE CONFIRM ON ESC
+// ============================================================
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') {
+    if (!document.getElementById('confirm-dialog').classList.contains('hidden')) {
+      closeConfirm(false);
+    }
+  }
+});
+
+// ============================================================
+// INITIALIZATION
+// ============================================================
+function init() {
+  loadCredentials();
+  if (AUTH.token && AUTH.owner && AUTH.repo) {
+    // Auto-login attempt
+    handleLogin();
+  }
+  // Close confirm dialog on overlay click
+  document.getElementById('confirm-dialog').addEventListener('click', function(e) {
+    if (e.target === this) closeConfirm(false);
+  });
+}
+
+init();
+</script>
+
+</body>
+</html>

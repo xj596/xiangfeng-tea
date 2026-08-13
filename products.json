@@ -1,0 +1,1177 @@
+{
+  "products": [
+    {
+      "id": "green-gunpowder",
+      "name": {
+        "en": "Gunpowder Tea (Zhu Cha)",
+        "zh": "珠茶"
+      },
+      "category": "products.catGreen",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "eu",
+        "organic"
+      ],
+      "description": {
+        "en": "Gunpowder tea (Zhu Cha) is a classic Chinese green tea rolled into small pellets. Available grades: 3505 A05, 3505AAA, 3505AA, 3505A, 3505B, 9372, 9373, 9374, 9375, 9501, 9502.",
+        "zh": "珠茶（Gunpowder）是中国经典绿茶，外形卷曲如颗粒。可供等级：3505 A05、3505AAA、3505AA、3505A、3505B、9372、9373、9374、9375、9501、9502。"
+      },
+      "specs": {
+        "origin": "Zhejiang, China",
+        "packaging": "25kg/bag, 1kg/foil bag",
+        "minOrder": "100kg",
+        "certifications": "EU Organic, USDA Organic"
+      }
+    },
+    {
+      "id": "green-chummee",
+      "name": {
+        "en": "Chun Mee (Mei Cha)",
+        "zh": "眉茶"
+      },
+      "category": "products.catGreen",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "eu",
+        "organic"
+      ],
+      "description": {
+        "en": "Chun Mee (Mei Cha) is a popular eyebrow-shaped green tea. Available grades: 41022AAA, 41022AA, 41022A, 9371AA, 9371A, 9370, 9369, 9368, 9367, 9366, 3010, 3008.",
+        "zh": "眉茶（Chun Mee / Mei Cha）是广受欢迎的眉形绿茶。可供等级：41022AAA、41022AA、41022A、9371AA、9371A、9370、9369、9368、9367、9366、3010、3008。"
+      },
+      "specs": {
+        "origin": "Zhejiang, China",
+        "packaging": "25kg/bag, 1kg/foil bag",
+        "minOrder": "100kg",
+        "certifications": "EU Organic"
+      }
+    },
+    {
+      "id": "green-xiumei",
+      "name": {
+        "en": "Xiu Mei Green Tea",
+        "zh": "秀眉"
+      },
+      "category": "products.catGreen",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "conventional"
+      ],
+      "description": {
+        "en": "Xiu Mei is a fine-leaf green tea. Available grades: Xiu Mei A, Xiu Mei.",
+        "zh": "秀眉为细嫩绿茶。可供等级：秀眉 A、秀眉。"
+      },
+      "specs": {
+        "origin": "Zhejiang, China",
+        "packaging": "25kg/bag, 1kg/bag",
+        "minOrder": "100kg",
+        "certifications": "ISO 22000"
+      }
+    },
+    {
+      "id": "green-snail",
+      "name": {
+        "en": "Green Snail (Bi Luo Chun)",
+        "zh": "绿螺"
+      },
+      "category": "products.catGreen",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "eu",
+        "organic"
+      ],
+      "description": {
+        "en": "Green Snail (Bi Luo Chun) is a spiral-rolled green tea. Available grades: Green Snail 3A, Green Snail 2A, Green Snail A.",
+        "zh": "绿螺（碧螺春）为螺旋卷曲形绿茶。可供等级：绿螺 3A、绿螺 2A、绿螺 A。"
+      },
+      "specs": {
+        "origin": "Hunan, China",
+        "packaging": "20kg/bag, 500g/box",
+        "minOrder": "100kg",
+        "certifications": "EU Organic"
+      }
+    },
+    {
+      "id": "green-fanning",
+      "name": {
+        "en": "Green Tea Fanning",
+        "zh": "绿碎"
+      },
+      "category": "products.catGreen",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "conventional"
+      ],
+      "description": {
+        "en": "Green Tea Fanning is broken-leaf green tea ideal for tea bags. Available grades: Green Tea Fanning 3A, 2A, 2A, Fanning, Fanning.",
+        "zh": "绿碎为 Broken-leaf 绿茶，适合袋泡茶。可供等级：绿碎 3A、2A、2A、碎、碎。"
+      },
+      "specs": {
+        "origin": "Hunan, China",
+        "packaging": "25kg/bag",
+        "minOrder": "100kg",
+        "certifications": "HACCP, ISO 22000"
+      }
+    },
+    {
+      "id": "green-wulu",
+      "name": {
+        "en": "Wulu Tea (Xiang Cha)",
+        "zh": "香茶"
+      },
+      "category": "products.catGreen",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "organic"
+      ],
+      "description": {
+        "en": "Wulu (Xiang Cha) is a fragrant green tea. Available grades: WULU AAA, WULU AA, WULU.",
+        "zh": "香茶（Wulu / Xiang Cha）为清香型绿茶。可供等级：WULU AAA、WULU AA、WULU。"
+      },
+      "specs": {
+        "origin": "Hunan, China",
+        "packaging": "25kg/bag, 500g/box",
+        "minOrder": "100kg",
+        "certifications": "USDA Organic"
+      }
+    },
+    {
+      "id": "green-sencha",
+      "name": {
+        "en": "Sencha (Zheng Qing)",
+        "zh": "蒸青"
+      },
+      "category": "products.catGreen",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "eu",
+        "organic"
+      ],
+      "description": {
+        "en": "Steamed green tea (Sencha / Zheng Qing) using Japanese-style steam processing. Available grades: Sencha 3A, 3A, 2A, 2A, A, Sencha.",
+        "zh": "蒸青（Sencha / Zheng Qing）采用日式蒸汽杀青工艺。可供等级：蒸青 3A、3A、2A、2A、A、Sencha。"
+      },
+      "specs": {
+        "origin": "Zhejiang, China",
+        "packaging": "20kg/bag, 200g/box",
+        "minOrder": "100kg",
+        "certifications": "EU Organic, JAS Organic"
+      }
+    },
+    {
+      "id": "green-premium",
+      "name": {
+        "en": "Premium Famous Green Teas",
+        "zh": "名优绿茶"
+      },
+      "category": "products.catGreen",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "eu",
+        "organic"
+      ],
+      "description": {
+        "en": "Premium famous green teas from top regions. Available varieties: Maofeng No.1, Xiangxi Maojian A, Xiangxi Maojian, Luosi Maojian, Maojian, Anji White Tea, Golden Tea, Longjing AA, Longjing A, Longjing.",
+        "zh": "名优绿茶精选自核心产区。可供品种：毛峰1号、湘西毛尖单芽、湘西毛尖一芽一叶、螺丝毛尖、毛尖、安吉白茶、黄金茶、龙井特级、龙井一级、龙井。"
+      },
+      "specs": {
+        "origin": "Hunan / Zhejiang, China",
+        "packaging": "20kg/bag, 250g/tin",
+        "minOrder": "100kg",
+        "certifications": "EU Organic, USDA Organic"
+      }
+    },
+    {
+      "id": "green-others",
+      "name": {
+        "en": "Other Green Teas",
+        "zh": "其他绿茶"
+      },
+      "category": "products.catGreen",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "conventional"
+      ],
+      "description": {
+        "en": "Other specialty green teas. Available varieties: Xiao Maojian No.1, Stir-fried Green Tea Super Premium, Stir-fried Green Tea A, Yunnan Baked Xiao Maojian, Yunnan Straight-Leaf Green Tea, Yunnan Straight-Leaf Green Tea Grade 1, 8810, 4011.",
+        "zh": "其他特色绿茶。可供品种：小毛尖1号、炒绿特优级、炒绿A、云南烘青小毛尖、云南直条、云南直条一级、8810、4011。"
+      },
+      "specs": {
+        "origin": "Yunnan / Hunan, China",
+        "packaging": "25kg/bag, 500g/bag",
+        "minOrder": "100kg",
+        "certifications": "ISO 22000"
+      }
+    },
+    {
+      "id": "green-matcha",
+      "name": {
+        "en": "Matcha",
+        "zh": "抹茶"
+      },
+      "category": "products.catGreen",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "eu",
+        "organic"
+      ],
+      "description": {
+        "en": "Stone-ground matcha from shade-grown tea leaves. Available grades: Matcha 5A, Matcha 4A, Matcha 3A, Matcha A. (No tea soup image.)",
+        "zh": "抹茶由遮荫栽培茶叶石磨研磨而成。可供等级：抹茶 5A、4A、3A、A。（无茶汤）"
+      },
+      "specs": {
+        "origin": "Zhejiang, China",
+        "packaging": "20kg/bag, 30g/can, 100g/bag",
+        "minOrder": "50kg",
+        "certifications": "EU Organic, USDA Organic, JAS Organic"
+      }
+    },
+    {
+      "id": "black-fanning",
+      "name": {
+        "en": "Black Tea Fanning",
+        "zh": "红碎"
+      },
+      "category": "products.catBlack",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "eu",
+        "organic",
+        "conventional"
+      ],
+      "description": {
+        "en": "Broken-leaf black tea ideal for tea bags and blending. Available grades: Black Tea Fanning 2A, A, A, Fanning, Fanning, Black Tea CTC, Black Tea CTC.",
+        "zh": "红碎为 Broken-leaf 红茶，适合袋泡与拼配。可供等级：红碎 2A、A、A、碎、碎、红CTC、红CTC。"
+      },
+      "specs": {
+        "origin": "Yunnan, China",
+        "packaging": "30kg/bag",
+        "minOrder": "100kg",
+        "certifications": "EU Organic, Rainforest Alliance"
+      }
+    },
+    {
+      "id": "black-tea",
+      "name": {
+        "en": "Black Tea (Hong Tiao Cha)",
+        "zh": "红条茶"
+      },
+      "category": "products.catBlack",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "eu",
+        "organic",
+        "conventional"
+      ],
+      "description": {
+        "en": "Whole-leaf black tea (Hong Tiao Cha). Available varieties: Premium Dian Hong Black Tea, Black Tea OP, Black Tea Grade 5, 4, 3, 2, 1, 1.",
+        "zh": "红条茶（Hong Tiao Cha）为整叶红茶。可供品种：滇红特级、红OP、红茶五级、四级、三级、二级、一级、一级。"
+      },
+      "specs": {
+        "origin": "Yunnan, China",
+        "packaging": "25kg/bag, 500g/box",
+        "minOrder": "100kg",
+        "certifications": "EU Organic, ISO 22000"
+      }
+    },
+    {
+      "id": "black-premium",
+      "name": {
+        "en": "Premium Famous Black Teas",
+        "zh": "名优红茶"
+      },
+      "category": "products.catBlack",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "eu",
+        "organic"
+      ],
+      "description": {
+        "en": "Premium famous black teas. Available varieties: Red Maofeng, Golden Needle Black Tea, Floral Souchong, Golden Peony No.1.",
+        "zh": "名优红茶精选自优质产区。可供品种：红毛峰、金针红茶、花香小种、金牡丹1号。"
+      },
+      "specs": {
+        "origin": "Fujian / Yunnan, China",
+        "packaging": "20kg/bag, 250g/tin",
+        "minOrder": "100kg",
+        "certifications": "EU Organic, USDA Organic"
+      }
+    },
+    {
+      "id": "puer-fanning",
+      "name": {
+        "en": "Pu'er Tea Fanning",
+        "zh": "普洱碎"
+      },
+      "category": "products.catPuer",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "conventional"
+      ],
+      "description": {
+        "en": "Fermented Pu-erh tea fanning (broken-leaf) for tea bags and blending. Ripened and aged for deep, earthy flavor.",
+        "zh": "普洱碎（熟碎目茶）为发酵普洱的碎茶，适合袋泡与拼配，陈香醇厚。"
+      },
+      "specs": {
+        "origin": "Yunnan, China",
+        "packaging": "25kg/bag",
+        "minOrder": "100kg",
+        "certifications": "HACCP, ISO 22000"
+      }
+    },
+    {
+      "id": "puer-fermented",
+      "name": {
+        "en": "Fermented Pu'er (Shou Pu)",
+        "zh": "熟普"
+      },
+      "category": "products.catPuer",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "conventional"
+      ],
+      "description": {
+        "en": "Fermented (ripe) Pu-erh tea with rich, mellow taste. Wet-pile fermented for smooth, earthy character with sweet aftertaste.",
+        "zh": "熟普（Shou Pu）经渥堆发酵，滋味醇厚顺滑，带甜润回甘。"
+      },
+      "specs": {
+        "origin": "Yunnan, China",
+        "packaging": "40kg/bag, 357g/cake",
+        "minOrder": "100kg",
+        "certifications": "Rainforest Alliance"
+      }
+    },
+    {
+      "id": "puer-fossil",
+      "name": {
+        "en": "Tea Fossil (Cha Hua Shi)",
+        "zh": "茶化石"
+      },
+      "category": "products.catPuer",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "conventional"
+      ],
+      "description": {
+        "en": "Tea Fossil (Cha Hua Shi) is a premium-grade Pu-erh made from ancient tree buds, naturally crystallized during fermentation. Exceptionally smooth and sweet.",
+        "zh": "茶化石（Cha Hua Shi）以古树芽头制成，发酵中自然结晶，汤感极顺滑甘甜。"
+      },
+      "specs": {
+        "origin": "Yunnan, China",
+        "packaging": "20kg/bag, 200g/box",
+        "minOrder": "100kg",
+        "certifications": "ISO 22000"
+      }
+    },
+    {
+      "id": "puer-cake",
+      "name": {
+        "en": "Pu'er Tea Cakes",
+        "zh": "普洱饼"
+      },
+      "category": "products.catPuer",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "conventional"
+      ],
+      "description": {
+        "en": "Compressed Pu-erh tea cakes, available in 3 varieties. Aged for depth and complexity. Traditional stone-pressed cakes. (No tea soup image.)",
+        "zh": "普洱饼为紧压普洱茶饼，共 3 款，越陈越香，传统石模压制。（无茶汤）"
+      },
+      "specs": {
+        "origin": "Yunnan, China",
+        "packaging": "357g/cake, 5 cakes/stack",
+        "minOrder": "100kg",
+        "certifications": "HACCP"
+      }
+    },
+    {
+      "id": "white-silver-needle",
+      "name": {
+        "en": "Silver Needle (Bai Hao Yin Zhen)",
+        "zh": "白毫银针"
+      },
+      "category": "products.catWhite",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "eu",
+        "organic"
+      ],
+      "description": {
+        "en": "Silver Needle (Bai Hao Yin Zhen) — premium white tea made entirely of buds. Available grades: Silver Needle AA, Silver Needle A, Silver Needle.",
+        "zh": "白毫银针为全芽白茶。可供等级：银针 AA、银针 A、银针。"
+      },
+      "specs": {
+        "origin": "Fujian, China",
+        "packaging": "15kg/bag, 100g/box",
+        "minOrder": "100kg",
+        "certifications": "EU Organic, USDA Organic"
+      }
+    },
+    {
+      "id": "white-peony",
+      "name": {
+        "en": "White Peony (Bai Mu Dan)",
+        "zh": "白牡丹"
+      },
+      "category": "products.catWhite",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "eu",
+        "organic"
+      ],
+      "description": {
+        "en": "White Peony (Bai Mu Dan) — white tea with buds and leaves. Available grades: White Peony AA, White Peony A, White Peony.",
+        "zh": "白牡丹为含芽带叶的白茶。可供等级：白牡丹 AA、白牡丹 A、白牡丹。"
+      },
+      "specs": {
+        "origin": "Fujian, China",
+        "packaging": "20kg/bag, 250g/box",
+        "minOrder": "100kg",
+        "certifications": "EU Organic"
+      }
+    },
+    {
+      "id": "white-dragon-pearl",
+      "name": {
+        "en": "White Dragon Pearl",
+        "zh": "白龙珠"
+      },
+      "category": "products.catWhite",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "eu",
+        "organic"
+      ],
+      "description": {
+        "en": "White Dragon Pearl — hand-rolled white tea pearls. Delicate, sweet, and smooth with a floral aroma.",
+        "zh": "白龙珠为手工揉捻的白茶珠，清甜顺滑，花香明显。"
+      },
+      "specs": {
+        "origin": "Fujian, China",
+        "packaging": "10kg/bag, 100g/jar",
+        "minOrder": "50kg",
+        "certifications": "EU Organic, USDA Organic"
+      }
+    },
+    {
+      "id": "white-fanning",
+      "name": {
+        "en": "White Tea Fanning",
+        "zh": "白茶碎"
+      },
+      "category": "products.catWhite",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "conventional"
+      ],
+      "description": {
+        "en": "Broken-leaf white tea fanning for tea bags. Available grades: White Tea Fanning A, White Tea Fanning.",
+        "zh": "白茶碎为 Broken-leaf 白茶，适合袋泡。可供等级：白茶碎 A、白茶碎。"
+      },
+      "specs": {
+        "origin": "Fujian, China",
+        "packaging": "25kg/bag",
+        "minOrder": "100kg",
+        "certifications": "ISO 22000"
+      }
+    },
+    {
+      "id": "flower-large-leaf",
+      "name": {
+        "en": "Large-leaf Scented Tea",
+        "zh": "大叶种花茶"
+      },
+      "category": "products.catFlower",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "conventional"
+      ],
+      "description": {
+        "en": "Large-leaf scented tea — a fragrant flower tea made from large-leaf tea base. Aromatic and smooth.",
+        "zh": "大叶种花茶以大叶茶为坯，香气馥郁，滋味柔顺。"
+      },
+      "specs": {
+        "origin": "Hunan, China",
+        "packaging": "25kg/bag, 500g/box",
+        "minOrder": "100kg",
+        "certifications": "ISO 22000"
+      }
+    },
+    {
+      "id": "flower-jasmine",
+      "name": {
+        "en": "Jasmine Tea",
+        "zh": "茉莉花茶"
+      },
+      "category": "products.catFlower",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "eu",
+        "organic",
+        "conventional"
+      ],
+      "description": {
+        "en": "Classic jasmine tea, scented with fresh jasmine blossoms. Available varieties: Jasmine Tea No.1, Jasmine Tea No.3.",
+        "zh": "茉莉花茶以新鲜茉莉鲜花窨制。可供品种：茉莉花茶1号、茉莉花茶3号。"
+      },
+      "specs": {
+        "origin": "Fujian, China",
+        "packaging": "25kg/bag, 500g/jar",
+        "minOrder": "100kg",
+        "certifications": "EU Organic, ISO 22000"
+      }
+    },
+    {
+      "id": "flower-jasmine-pearl",
+      "name": {
+        "en": "Jasmine Dragon Pearl",
+        "zh": "茉莉龙珠"
+      },
+      "category": "products.catFlower",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "eu",
+        "organic"
+      ],
+      "description": {
+        "en": "Jasmine Dragon Pearl — hand-rolled tea pearls scented with jasmine. Delicate, sweet, and intensely fragrant.",
+        "zh": "茉莉龙珠为手工揉捻、茉莉窨制的茶珠，清甜香浓。"
+      },
+      "specs": {
+        "origin": "Fujian, China",
+        "packaging": "10kg/bag, 100g/jar",
+        "minOrder": "50kg",
+        "certifications": "EU Organic, USDA Organic"
+      }
+    },
+    {
+      "id": "flower-blooming",
+      "name": {
+        "en": "Blooming Tea (Gong Yi Hua Cha)",
+        "zh": "工艺花茶"
+      },
+      "category": "products.catFlower",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "conventional"
+      ],
+      "description": {
+        "en": "Artisan blooming tea (Gong Yi Hua Cha) — hand-tied tea balls that bloom in water. Available varieties: Daqian Rihong Lychee, Golden Altar (Jin Zhan Yin Tan), Dragon Pearl (Shuang Long Xi Zhu), Lily Fairy (Jasmine & Lily).",
+        "zh": "工艺花茶为手工捆扎、入水绽放的艺术茶。可供品种：大千日红荔枝、金盏银坛、双龙戏珠、百合仙子（茉莉百合）。"
+      },
+      "specs": {
+        "origin": "Fujian, China",
+        "packaging": "5kg/box, 10 balls/box",
+        "minOrder": "50kg",
+        "certifications": "ISO 22000, HACCP"
+      }
+    },
+    {
+      "id": "oolong-minbei",
+      "name": {
+        "en": "Minbei Oolong",
+        "zh": "闽北乌龙"
+      },
+      "category": "products.catOolong",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "eu",
+        "organic",
+        "conventional"
+      ],
+      "description": {
+        "en": "Minbei (Northern Fujian) Oolong — rock tea from Wuyi Mountains. Available varieties: Floral Da Hong Pao A, Floral Da Hong Pao, Da Hong Pao No.2, Da Hong Pao No.1.",
+        "zh": "闽北乌龙（武夷岩茶）风味醇厚。可供品种：花香大红袍A级、花香大红袍、大红袍2号、大红袍1号。"
+      },
+      "specs": {
+        "origin": "Fujian, China",
+        "packaging": "20kg/bag, 250g/box",
+        "minOrder": "100kg",
+        "certifications": "EU Organic, ISO 22000"
+      }
+    },
+    {
+      "id": "oolong-minnan",
+      "name": {
+        "en": "Minnan Oolong",
+        "zh": "闽南乌龙"
+      },
+      "category": "products.catOolong",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "eu",
+        "organic"
+      ],
+      "description": {
+        "en": "Minnan (Southern Fujian) Oolong — including Tieguanyin and Dongding. Available varieties: Dongding Oolong, Floral Tieguanyin A, Floral Tieguanyin, Green Oolong AA, Green Oolong, Rich Aroma Oolong.",
+        "zh": "闽南乌龙含铁观音与冻顶。可供品种：冻顶乌龙、花香铁观音A级、花香铁观音、绿乌龙AA、绿乌龙、浓香乌龙。"
+      },
+      "specs": {
+        "origin": "Fujian, China",
+        "packaging": "20kg/bag, 250g/box",
+        "minOrder": "100kg",
+        "certifications": "EU Organic, USDA Organic"
+      }
+    },
+    {
+      "id": "oolong-milk",
+      "name": {
+        "en": "Milk Oolong (Nai Xiang)",
+        "zh": "奶香乌龙"
+      },
+      "category": "products.catOolong",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "eu",
+        "organic"
+      ],
+      "description": {
+        "en": "Milk Oolong (Nai Xiang) — naturally creamy and smooth oolong with a sweet, buttery aroma. No artificial flavoring.",
+        "zh": "奶香乌龙（Nai Xiang）天然奶香顺滑，带甜润奶油香，无人工添加。"
+      },
+      "specs": {
+        "origin": "Fujian, China",
+        "packaging": "15kg/bag, 150g/box",
+        "minOrder": "50kg",
+        "certifications": "EU Organic"
+      }
+    },
+    {
+      "id": "oolong-ginseng",
+      "name": {
+        "en": "Ginseng Oolong (Ren Shen)",
+        "zh": "人参乌龙"
+      },
+      "category": "products.catOolong",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "conventional"
+      ],
+      "description": {
+        "en": "Ginseng Oolong (Ren Shen Wu Long) — oolong tea rolled with ginseng powder. Energizing and naturally sweet.",
+        "zh": "人参乌龙（Ren Shen）为乌龙茶与参粉揉制，提神清甜。"
+      },
+      "specs": {
+        "origin": "Fujian, China",
+        "packaging": "15kg/bag, 200g/box",
+        "minOrder": "50kg",
+        "certifications": "ISO 22000"
+      }
+    },
+    {
+      "id": "oolong-fanning",
+      "name": {
+        "en": "Oolong Tea Fanning",
+        "zh": "乌龙碎"
+      },
+      "category": "products.catOolong",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "conventional"
+      ],
+      "description": {
+        "en": "Broken-leaf oolong tea fanning for tea bags. Available grades: Oolong Tea Fanning A, Oolong Tea Fanning.",
+        "zh": "乌龙碎为 Broken-leaf 乌龙，适合袋泡。可供等级：乌龙碎 A、乌龙碎。"
+      },
+      "specs": {
+        "origin": "Fujian, China",
+        "packaging": "25kg/bag",
+        "minOrder": "100kg",
+        "certifications": "HACCP, ISO 22000"
+      }
+    },
+    {
+      "id": "oem-custom-blend",
+      "name": {
+        "en": "OEM Custom Blend",
+        "zh": "OEM 定制拼配"
+      },
+      "category": "products.catOEM",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "conventional"
+      ],
+      "description": {
+        "en": "Custom tea blending service — we create unique tea blends tailored to your brand specifications. Choose from our full range of green, black, white, oolong, dark, and flower teas.",
+        "zh": "定制拼配服务——根据品牌需求打造专属茶配方，可选绿茶、红茶、白茶、乌龙、黑茶、花茶等全系列。"
+      },
+      "specs": {
+        "origin": "Hunan / Custom, China",
+        "packaging": "Custom private label packaging",
+        "minOrder": "500kg",
+        "certifications": "As per client requirement"
+      }
+    },
+    {
+      "id": "oem-private-label",
+      "name": {
+        "en": "OEM Private Label",
+        "zh": "OEM 贴牌"
+      },
+      "category": "products.catOEM",
+      "images": {
+        "conventional": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "eu": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        },
+        "organic": {
+          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+        }
+      },
+      "has_liquor": true,
+      "certTags": [
+        "conventional"
+      ],
+      "description": {
+        "en": "Full-service private label tea packaging — from blend selection to packaging design, branding, and certification. We handle every step of your brand creation.",
+        "zh": "一站式贴牌包装——从配方选择到包装设计、品牌与认证，全程代工打造您的品牌。"
+      },
+      "specs": {
+        "origin": "Multi-region, China",
+        "packaging": "Fully customizable packaging & branding",
+        "minOrder": "500kg",
+        "certifications": "All major certifications available"
+      }
+    }
+  ]
+}

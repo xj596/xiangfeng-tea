@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="https://video.aultras-tea.com/%E6%B9%98%E4%B8%B0logo%E5%B9%BF%E5%91%8A%E8%AF%AD-06.png">
   <style>
     /* Product Detail Layout */
@@ -257,6 +257,234 @@
         gap: 2rem;
       }
     }
+
+    /* Certification Badges (detail page) */
+    .detail-cert-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 1rem;
+    }
+    .detail-cert-badges .cert-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      padding: 3px 10px;
+      border-radius: 10px;
+      font-weight: 600;
+      color: #fff;
+      line-height: 1.4;
+      white-space: nowrap;
+      letter-spacing: 0.3px;
+    }
+    .detail-cert-badges .cert-badge-conventional { background: #2196F3; }   /* blue  - 国标 */
+    .detail-cert-badges .cert-badge-eu { background: #4CAF50; }             /* green - EU */
+    .detail-cert-badges .cert-badge-organic { background: #2E7D32; }        /* dark green - Organic */
+
+    /* Carousel wrapper (carousel + tea soup preview) */
+    .detail-carousel-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    /* Tea Soup Preview Thumbnail */
+    .detail-tea-soup-preview {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding: 0.75rem;
+      background: var(--bg-light);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .detail-tea-soup-preview:hover {
+      border-color: var(--primary);
+      box-shadow: var(--shadow-sm);
+    }
+    .detail-tea-soup-preview img {
+      width: 72px;
+      height: 72px;
+      object-fit: cover;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .detail-tea-soup-label {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 0.85rem;
+      color: var(--text);
+      font-weight: 500;
+    }
+    .detail-tea-soup-label .hint {
+      font-size: 0.75rem;
+      color: var(--text-light);
+      font-weight: 400;
+    }
+    .detail-tea-soup-label .hint i { margin-right: 4px; }
+
+    /* Image Lightbox / Modal */
+    .lightbox-overlay {
+      display: none;
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.92);
+      z-index: 9999;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      padding: 2rem 1rem;
+    }
+    .lightbox-overlay.active {
+      display: flex;
+    }
+    .lightbox-content {
+      position: relative;
+      max-width: 90vw;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .lightbox-content img {
+      max-width: 90vw;
+      max-height: 72vh;
+      object-fit: contain;
+      border-radius: var(--radius-md);
+      box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5);
+    }
+    .lightbox-caption {
+      color: #fff;
+      font-size: 0.95rem;
+      margin-top: 0.85rem;
+      text-align: center;
+      letter-spacing: 0.3px;
+    }
+    .lightbox-close,
+    .lightbox-prev,
+    .lightbox-next {
+      position: absolute;
+      background: rgba(255, 255, 255, 0.15);
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+      border-radius: 50%;
+      z-index: 2;
+    }
+    .lightbox-close {
+      top: 20px;
+      right: 24px;
+      width: 44px;
+      height: 44px;
+      font-size: 1.8rem;
+      line-height: 1;
+    }
+    .lightbox-prev,
+    .lightbox-next {
+      top: 50%;
+      transform: translateY(-50%);
+      width: 50px;
+      height: 50px;
+      font-size: 2rem;
+      line-height: 1;
+    }
+    .lightbox-prev { left: 18px; }
+    .lightbox-next { right: 18px; }
+    .lightbox-close:hover,
+    .lightbox-prev:hover,
+    .lightbox-next:hover {
+      background: var(--primary);
+    }
+    .lightbox-dots {
+      display: flex;
+      gap: 8px;
+      margin-top: 1.1rem;
+      z-index: 2;
+    }
+    .lightbox-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.4);
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      transition: var(--transition);
+    }
+    .lightbox-dot.active {
+      background: var(--accent);
+      width: 28px;
+      border-radius: 5px;
+    }
+    body.rtl .lightbox-prev { left: auto; right: 18px; }
+    body.rtl .lightbox-next { right: auto; left: 18px; }
+    body.rtl .lightbox-close { right: auto; left: 24px; }
+
+    /* ===== Dual-Frame Product Viewer + Hover Zoom (26081201) ===== */
+    .xf-viewer { display: flex; flex-direction: column; gap: 1rem; }
+    .xf-std-switch { display: flex; gap: 8px; flex-wrap: wrap; }
+    .xf-std-btn {
+      flex: 1; min-width: 92px;
+      padding: 10px 12px;
+      border: 1px solid var(--border, #e2e8f0);
+      background: #fff; color: var(--text, #334155);
+      border-radius: var(--radius-md, 10px);
+      font-size: 0.85rem; font-weight: 600;
+      cursor: pointer; transition: all 0.25s ease;
+      display: flex; align-items: center; justify-content: center; gap: 6px;
+    }
+    .xf-std-btn i { font-size: 0.8rem; opacity: 0.85; }
+    .xf-std-btn:hover { border-color: var(--primary, #30B4A8); }
+    .xf-std-btn.active {
+      background: var(--primary, #30B4A8); color: #fff;
+      border-color: var(--primary, #30B4A8);
+      box-shadow: 0 4px 14px rgba(48,180,168,0.30);
+    }
+    .xf-frames { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .xf-frame {
+      background: var(--bg-light, #f6faf9);
+      border: 1px solid var(--border-light, #e8eef0);
+      border-radius: var(--radius-lg, 16px);
+      overflow: hidden; display: flex; flex-direction: column;
+    }
+    .xf-frame-head {
+      display: flex; align-items: center; gap: 8px;
+      padding: 10px 14px; font-size: 0.9rem; font-weight: 600; color: var(--dark, #134e4a);
+      border-bottom: 1px solid var(--border-light, #e8eef0); background: #fff;
+    }
+    .xf-frame-head i { color: var(--primary, #30B4A8); }
+    .xf-frame-body {
+      position: relative; aspect-ratio: 1 / 1; cursor: crosshair;
+      overflow: hidden; background: #eef5f4;
+    }
+    .xf-frame-body.has-no-liquor { cursor: default; }
+    .xf-frame-body img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .12s ease-out; will-change: transform; }
+    .xf-zoom-lens {
+      position: absolute; border: 2px solid var(--primary, #30B4A8);
+      background: rgba(48,180,168,0.18);
+      pointer-events: none; display: none; z-index: 3;
+    }
+    .xf-zoom-result {
+      margin-top: 0.5rem; width: 100%; aspect-ratio: 1 / 1;
+      border: 1px solid var(--border-light, #e8eef0);
+      border-radius: var(--radius-md, 10px);
+      background-repeat: no-repeat; background-color: #fff; display: none;
+      box-shadow: var(--shadow-sm, 0 2px 8px rgba(0,0,0,0.06));
+    }
+    .xf-frame-foot {
+      padding: 8px 14px; font-size: 0.76rem; color: var(--text-light, #6b7280);
+      display: flex; align-items: center; gap: 6px;
+      border-top: 1px solid var(--border-light, #e8eef0);
+    }
+    .xf-frame-foot i { color: var(--primary, #30B4A8); }
+    @media (max-width: 600px) { .xf-frames { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body data-page="product-detail">
@@ -267,14 +495,14 @@
 <div class="topbar">
   <div class="container">
     <div class="topbar-left">
-      <a href="mailto:export@xiangfengtea.com" title="Email"><i class="fas fa-envelope"></i> export@xiangfengtea.com</a>
-      <a href="tel:+8673188000000" title="Phone"><i class="fas fa-phone-alt"></i> +86 731 8800 0000</a>
+      <a href="mailto:admin@xf-tea.com" title="Email"><i class="fas fa-envelope"></i> admin@xf-tea.com</a>
+      <a href="tel:+8684652476" title="Phone"><i class="fas fa-phone-alt"></i> +86 8465 2476</a>
     </div>
     <div class="topbar-right">
       <a href="https://www.linkedin.com" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
       <a href="https://www.facebook.com" target="_blank" rel="noopener" title="Facebook"><i class="fab fa-facebook-f"></i></a>
       <a href="https://www.instagram.com" target="_blank" rel="noopener" title="Instagram"><i class="fab fa-instagram"></i></a>
-      <a href="https://wa.me/8613800000000" target="_blank" rel="noopener" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      <a href="tel:+8673184652476" target="_blank" rel="noopener" title="Phone"><i class="fas fa-phone"></i></a>
       <span id="lang-selector"></span>
     </div>
   </div>
@@ -286,11 +514,7 @@
 <header class="header" id="header">
   <div class="container">
     <a href="index.html" class="logo">
-      <span style="font-size:2rem;">🍃</span>
-      <div class="logo-text">
-        Xiangfeng
-        <span>Tea Group</span>
-      </div>
+      <img src="https://video.aultras-tea.com/%E6%A0%87%E5%87%86%E7%89%88-%E6%A8%AA%E5%BC%8F.png" alt="Xiangfeng Tea" class="header-logo-img">
     </a>
 
     <nav class="nav" id="navMenu">
@@ -315,14 +539,11 @@
           <a href="products.html?cat=products.catWhite"><span data-i18n="products.catWhite">White Tea</span></a>
           <a href="products.html?cat=products.catPuer"><span data-i18n="products.catPuer">Pu-erh Tea</span></a>
           <a href="products.html?cat=products.catOEM"><span data-i18n="common.oem">OEM/ODM</span></a>
-          <a href="products.html?cat=products.catMatcha"><span data-i18n="common.matcha">Matcha</span></a>
+          <a href="products.html?cat=products.catFlower"><span data-i18n="products.catFlower">Flower Tea</span></a>
         </div>
       </div>
       <div class="nav-item">
-        <a href="events.html" class="nav-link" data-i18n="common.events">Exhibition Events</a>
-      </div>
-      <div class="nav-item">
-        <a href="news.html" class="nav-link" data-i18n="common.news">News</a>
+        <a href="news.html" class="nav-link" data-i18n="common.latestUpdates">Latest Updates</a>
       </div>
       <div class="nav-item">
         <a href="contact.html" class="nav-link" data-i18n="common.contact">Contact Us</a>
@@ -361,18 +582,38 @@
 <section class="product-detail-section">
   <div class="container">
     <div class="product-detail-layout" id="detailLayout">
-      <!-- Left: Carousel -->
-      <div class="detail-carousel" id="detailCarousel">
-        <div class="detail-carousel-track" id="detailCarouselTrack"></div>
-        <button class="detail-carousel-prev" onclick="detailPrev()" aria-label="Previous">‹</button>
-        <button class="detail-carousel-next" onclick="detailNext()" aria-label="Next">›</button>
-        <div class="detail-carousel-dots" id="detailCarouselDots"></div>
+      <!-- Left: Dual-Frame Viewer (Dry Tea + Tea Soup) with standard switch + hover zoom -->
+      <div class="xf-viewer">
+        <div class="xf-std-switch" id="xfStdSwitch">
+          <button class="xf-std-btn active" data-std="conventional"><i class="fas fa-flag"></i><span data-i18n="std.conventional">国标 Conventional</span></button>
+          <button class="xf-std-btn" data-std="eu"><i class="fas fa-leaf"></i><span data-i18n="std.eu">欧标 EU</span></button>
+          <button class="xf-std-btn" data-std="organic"><i class="fas fa-seedling"></i><span data-i18n="std.organic">有机 Organic</span></button>
+        </div>
+        <div class="xf-frames">
+          <div class="xf-frame">
+            <div class="xf-frame-head"><i class="fas fa-leaf"></i><span data-i18n="detail.dryTea">干茶 Dry Tea</span></div>
+            <div class="xf-frame-body" id="xfDryBody" onclick="xfOpenFullscreen('dry')">
+              <img id="xfDryImg" src="" alt="Dry tea">
+              <span class="xf-zoom-lens" id="xfDryLens"></span>
+            </div>
+            <div class="xf-frame-foot"><i class="fas fa-search-plus"></i><span data-i18n="detail.hoverToZoom">悬停查看大图 Hover to zoom</span></div>
+          </div>
+          <div class="xf-frame" id="xfLiquorFrame">
+            <div class="xf-frame-head"><i class="fas fa-mug-hot"></i><span data-i18n="detail.teaSoup">茶汤 Tea Soup</span></div>
+            <div class="xf-frame-body" id="xfLiquorBody" onclick="xfOpenFullscreen('liquor')">
+              <img id="xfLiquorImg" src="" alt="Tea soup">
+              <span class="xf-zoom-lens" id="xfLiquorLens"></span>
+            </div>
+            <div class="xf-frame-foot" id="xfLiquorFoot"><i class="fas fa-search-plus"></i><span data-i18n="detail.hoverToZoom">悬停查看大图 Hover to zoom</span></div>
+          </div>
+        </div>
       </div>
 
       <!-- Right: Info -->
       <div class="detail-info">
         <h2 id="detailName"></h2>
         <div class="detail-cat" id="detailCat"></div>
+        <div class="detail-cert-badges" id="detailCertBadges"></div>
         <div class="detail-description" id="detailDesc"></div>
         <div class="detail-specs">
           <h4 data-i18n="detail.specifications">Specifications</h4>
@@ -417,18 +658,14 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <div class="logo">
-          <span style="font-size:1.5rem;">🍃</span>
-          <div class="logo-text">
-            Xiangfeng
-            <span>Tea Group</span>
-          </div>
+          <a href="index.html"><img src="https://video.aultras-tea.com/%E6%A0%87%E5%87%86%E7%89%88-%E6%A8%AA%E5%BC%8F.png" alt="Xiangfeng Tea" class="footer-logo-img"></a>
         </div>
-        <p data-i18n="footer.aboutDesc">A leading Chinese tea export enterprise, delivering premium teas worldwide since 1996.</p>
+        <p data-i18n="footer.aboutDesc">A leading Chinese tea export enterprise, delivering premium teas worldwide since 1998.</p>
         <div class="footer-social">
           <a href="https://www.linkedin.com" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
           <a href="https://www.facebook.com" target="_blank" rel="noopener" title="Facebook"><i class="fab fa-facebook-f"></i></a>
           <a href="https://www.instagram.com" target="_blank" rel="noopener" title="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="https://wa.me/8613800000000" target="_blank" rel="noopener" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="tel:+8673184652476" target="_blank" rel="noopener" title="Phone"><i class="fas fa-phone"></i></a>
         </div>
       </div>
       <div>
@@ -440,7 +677,7 @@
           <li><a href="products.html?cat=products.catWhite"><span data-i18n="products.catWhite">White Tea</span></a></li>
           <li><a href="products.html?cat=products.catPuer"><span data-i18n="products.catPuer">Pu-erh Tea</span></a></li>
           <li><a href="products.html?cat=products.catOEM"><span data-i18n="common.oem">OEM/ODM</span></a></li>
-          <li><a href="products.html?cat=products.catMatcha"><span data-i18n="common.matcha">Matcha</span></a></li>
+          <a href="products.html?cat=products.catFlower"><span data-i18n="products.catFlower">Flower Tea</span></a></li>
         </ul>
       </div>
       <div>
@@ -448,7 +685,7 @@
         <ul class="footer-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html"><span data-i18n="common.about">About Us</span></a></li>
-          <li><a href="news.html"><span data-i18n="common.news">News</span></a></li>
+          <li><a href="news.html"><span data-i18n="common.latestUpdates">Latest Updates</span></a></li>
           <li><a href="certs.html"><span data-i18n="common.certsHonors">Certifications</span></a></li>
           <li><a href="contact.html"><span data-i18n="common.contact">Contact</span></a></li>
         </ul>
@@ -456,15 +693,15 @@
       <div>
         <h4 class="footer-title" data-i18n="footer.contactTitle">Contact Us</h4>
         <ul class="footer-contact">
-          <li><i class="fas fa-map-marker-alt"></i> <span>No.88 Tea Avenue, Changsha, Hunan, China 410000</span></li>
-          <li><i class="fas fa-phone-alt"></i> <span>+86 731 8800 0000</span></li>
-          <li><i class="fas fa-envelope"></i> <span>export@xiangfengtea.com</span></li>
-          <li><i class="fab fa-whatsapp"></i> <span>+86 138 0000 0000</span></li>
+          <li><i class="fas fa-map-marker-alt"></i> <span>Xiangfeng Tea Innovation Industrial Park, No.12 Dongshi'er Rd., Changsha County, Changsha, Hunan, China</span></li>
+                    <li><i class="fas fa-phone-alt"></i> <span>+86 8465 2476</span></li>
+                    <li><i class="fas fa-envelope"></i> <span>admin@xf-tea.com</span></li>
+          <li><i class="fas fa-phone"></i> <span>+86-731-84652476</span></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <div>&copy; 1996–2026 Xiangfeng Tea Group. <span data-i18n="footer.rights">All rights reserved.</span></div>
+      <div>&copy; 1998–2026 Xiangfeng Tea Group. <span data-i18n="footer.rights">All rights reserved.</span></div>
       <div>
         <a href="#" data-i18n="footer.privacy">Privacy Policy</a> ·
         <a href="#" data-i18n="footer.terms">Terms of Service</a>
@@ -500,7 +737,7 @@
             <input type="email" name="email" required>
           </div>
           <div class="form-group">
-            <label><span data-i18n="popup.phone">Phone / WhatsApp</span></label>
+            <label><span data-i18n="popup.phone">Phone</span></label>
             <input type="tel" name="phone">
           </div>
         </div>
@@ -515,6 +752,7 @@
             <option value="puer_tea" data-i18n="products.catPuer">Pu-erh Tea</option>
             <option value="oem" data-i18n="common.oem">OEM/ODM</option>
             <option value="matcha" data-i18n="common.matcha">Matcha</option>
+            <option value="flower_tea" data-i18n="products.catFlower">Flower Tea</option>
           </select>
         </div>
         <div class="form-group">
@@ -552,6 +790,20 @@
 </div>
 
 <!-- ============================================
+     9. IMAGE LIGHTBOX (dry tea + tea soup)
+     ============================================ -->
+<div class="lightbox-overlay" id="imageLightbox" onclick="closeLightbox(event)">
+  <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
+  <button class="lightbox-prev" onclick="lightboxPrev(event)" aria-label="Previous">‹</button>
+  <div class="lightbox-content" onclick="event.stopPropagation()">
+    <img id="lightboxImg" src="" alt="Enlarged image">
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+  <button class="lightbox-next" onclick="lightboxNext(event)" aria-label="Next">›</button>
+  <div class="lightbox-dots" id="lightboxDots"></div>
+</div>
+
+<!-- ============================================
      SCRIPTS
      ============================================ -->
 <script src="js/i18n.js"></script>
@@ -564,8 +816,8 @@
 /* ---------- State ---------- */
 var currentProductId = null;
 var currentProduct = null;
-var detailCurrentSlide = 0;
-var detailAutoRotateInterval = null;
+var currentStd = 'conventional';
+var lightboxCurrent = 0;
 
 /* ---------- i18n helper ---------- */
 function __(key) {
@@ -592,14 +844,15 @@ function escapeHtml(str) {
 
 /* ---------- Product Card Renderer (for related products) ---------- */
 function renderProductCard(p) {
-  var name = escapeHtml(__(p.nameKey));
+  var name = escapeHtml(XF_Products.getName(p));
   var cat = escapeHtml(__(p.catKey));
   var region = escapeHtml(__(p.region));
   var id = escapeHtml(p.id);
+  var imgSrc = XF_Products.getPrimaryImage(p) || 'images/placeholder-dry.svg';
   return '<div class="product-card" data-cat="' + p.catKey + '">'
     + '<div class="product-card-image">'
     +   '<span class="product-card-tag">' + (p.emoji || '🍃') + ' ' + cat + '</span>'
-    +   '<img src="' + (p.images[0] || 'https://video.aultras-tea.com/wulongcha.png') + '" alt="' + name + '" style="width:100%;height:100%;object-fit:cover;" onerror="this.src=\'https://video.aultras-tea.com/wulongcha.png\'">'
+    +   '<img src="' + imgSrc + '" alt="' + name + '" style="width:100%;height:100%;object-fit:cover;" onerror="this.src=\'images/placeholder-dry.svg\'">'
     +   '<div class="product-card-actions">'
     +     '<a href="product-detail.html?id=' + id + '" class="btn-view"><span data-i18n="products.viewDetails">View Details</span></a>'
     +     '<button class="btn-inquire" onclick="openInquiry(\'' + id + '\')"><span data-i18n="common.inquiry">Inquire</span></button>'
@@ -635,28 +888,25 @@ function loadProduct() {
     return;
   }
 
-  // Update page title
-  document.title = __(currentProduct.nameKey) + ' — Xiangfeng Tea Group';
-
-  // Hero title & breadcrumb
-  document.getElementById('heroTitle').textContent = __(currentProduct.nameKey);
-  document.getElementById('breadcrumbProduct').textContent = __(currentProduct.nameKey);
-
-  // Detail info
-  document.getElementById('detailName').textContent = __(currentProduct.nameKey);
+  var name = XF_Products.getName(currentProduct);
+  document.title = name + ' — Xiangfeng Tea Group';
+  document.getElementById('heroTitle').textContent = name;
+  document.getElementById('breadcrumbProduct').textContent = name;
+  document.getElementById('detailName').textContent = name;
   document.getElementById('detailCat').textContent = __(currentProduct.catKey);
 
-  // Description - resolve the descriptionKey via i18n
-  var descText = __(currentProduct.descriptionKey);
-  document.getElementById('detailDesc').textContent = descText;
+  var badgesEl = document.getElementById('detailCertBadges');
+  if (badgesEl) badgesEl.innerHTML = renderDetailCertBadges(currentProduct);
 
-  // Specs table
+  document.getElementById('detailDesc').textContent = XF_Products.getDesc(currentProduct);
   renderSpecsTable(currentProduct);
 
-  // Carousel
-  renderCarousel(currentProduct.images, currentProduct.emoji);
+  // Default standard = first available cert tag (every product has all 3 image sets)
+  var tags = (currentProduct.certTags && currentProduct.certTags.length) ? currentProduct.certTags : ['conventional'];
+  currentStd = tags[0] || 'conventional';
+  setStdActive();
+  renderDualFrames(currentProduct, currentStd);
 
-  // Related products
   renderRelatedProducts(currentProduct);
 }
 
@@ -671,78 +921,157 @@ function showNotFound() {
 /* ---------- Render Specs Table ---------- */
 function renderSpecsTable(product) {
   var table = document.getElementById('detailSpecsTable');
+  var standardLabel = __('detail.standard');
+  var specLabel = __('detail.spec');
   var originLabel = __('detail.origin');
   var packagingLabel = __('detail.packaging');
   var minOrderLabel = __('detail.minOrder');
   var certificationsLabel = __('detail.certifications');
+  var sp = product.specs || {};
 
   table.innerHTML =
-    '<tr><th>' + escapeHtml(originLabel) + '</th><td>' + escapeHtml(product.specs.origin) + '</td></tr>'
-    + '<tr><th>' + escapeHtml(packagingLabel) + '</th><td>' + escapeHtml(product.specs.packaging) + '</td></tr>'
-    + '<tr><th>' + escapeHtml(minOrderLabel) + '</th><td>' + escapeHtml(product.specs.minOrder) + '</td></tr>'
-    + '<tr><th>' + escapeHtml(certificationsLabel) + '</th><td>' + escapeHtml(product.specs.certifications) + '</td></tr>';
+    '<tr><th>' + escapeHtml(standardLabel) + '</th><td>' + escapeHtml(XF_Products.getStandard(product)) + '</td></tr>'
+    + '<tr><th>' + escapeHtml(specLabel) + '</th><td>' + escapeHtml(XF_Products.getSpec(product)) + '</td></tr>'
+    + '<tr><th>' + escapeHtml(originLabel) + '</th><td>' + escapeHtml(XF_Products.getOrigin(product)) + '</td></tr>'
+    + '<tr><th>' + escapeHtml(packagingLabel) + '</th><td>' + escapeHtml(sp.packaging || '') + '</td></tr>'
+    + '<tr><th>' + escapeHtml(minOrderLabel) + '</th><td>' + escapeHtml(sp.minOrder || '') + '</td></tr>'
+    + '<tr><th>' + escapeHtml(certificationsLabel) + '</th><td>' + escapeHtml(sp.certifications || '') + '</td></tr>';
 }
 
-/* ---------- Render Carousel ---------- */
-function renderCarousel(images, emoji) {
-  var track = document.getElementById('detailCarouselTrack');
-  var dotsContainer = document.getElementById('detailCarouselDots');
-
-  track.innerHTML = images.map(function(img, i) {
-    return '<div class="detail-carousel-slide' + (i === 0 ? ' active' : '') + '" data-index="' + i + '">'
-      + (emoji ? '<div class="slide-emoji">' + emoji + '</div>' : '')
-      + '<img src="' + img + '" alt="Product image ' + (i + 1) + '" loading="' + (i === 0 ? 'eager' : 'lazy') + '">'
-      + '</div>';
-  }).join('');
-
-  dotsContainer.innerHTML = images.map(function(_, i) {
-    return '<button class="detail-carousel-dot' + (i === 0 ? ' active' : '') + '" data-index="' + i + '" onclick="detailGoToSlide(' + i + ')" aria-label="Go to slide ' + (i + 1) + '"></button>';
-  }).join('');
-
-  detailCurrentSlide = 0;
-  startAutoRotate();
+/* ---------- Render Certification Badges (detail page) ---------- */
+function renderDetailCertBadges(p) {
+  if (!p.certTags || !p.certTags.length) return '';
+  var labels = {
+    'conventional': '国标',
+    'eu': 'EU',
+    'organic': 'Organic'
+  };
+  var html = '';
+  for (var i = 0; i < p.certTags.length; i++) {
+    var tag = p.certTags[i];
+    html += '<span class="cert-badge cert-badge-' + tag + '">' + (labels[tag] || tag) + '</span>';
+  }
+  return html;
 }
 
-/* ---------- Carousel Navigation ---------- */
-function detailGoToSlide(index) {
-  var slides = document.querySelectorAll('.detail-carousel-slide');
-  var dots = document.querySelectorAll('.detail-carousel-dot');
-  if (slides.length === 0) return;
-
-  detailCurrentSlide = ((index % slides.length) + slides.length) % slides.length;
-
-  slides.forEach(function(s, i) { s.classList.toggle('active', i === detailCurrentSlide); });
-  dots.forEach(function(d, i) { d.classList.toggle('active', i === detailCurrentSlide); });
+/* ---------- Dual-Frame Viewer (Dry Tea + Tea Soup) ---------- */
+function setStdActive() {
+  var sw = document.getElementById('xfStdSwitch');
+  if (!sw) return;
+  sw.querySelectorAll('.xf-std-btn').forEach(function(b) {
+    b.classList.toggle('active', b.getAttribute('data-std') === currentStd);
+  });
 }
 
-function detailPrev() {
-  detailGoToSlide(detailCurrentSlide - 1);
-  resetAutoRotate();
-}
-
-function detailNext() {
-  detailGoToSlide(detailCurrentSlide + 1);
-  resetAutoRotate();
-}
-
-/* ---------- Auto-rotate (3 seconds) ---------- */
-function startAutoRotate() {
-  stopAutoRotate();
-  detailAutoRotateInterval = setInterval(function() {
-    detailGoToSlide(detailCurrentSlide + 1);
-  }, 3000);
-}
-
-function stopAutoRotate() {
-  if (detailAutoRotateInterval) {
-    clearInterval(detailAutoRotateInterval);
-    detailAutoRotateInterval = null;
+function renderDualFrames(p, std) {
+  var dryImg = document.getElementById('xfDryImg');
+  var liquorImg = document.getElementById('xfLiquorImg');
+  var liquorFrame = document.getElementById('xfLiquorFrame');
+  var blk = XF_Products.getProductImages(p, std);
+  var hasLiq = XF_Products.hasLiquor(p);
+  if (dryImg) {
+    dryImg.src = blk.dry || 'images/placeholder-dry.svg';
+    dryImg.alt = XF_Products.getName(p) + ' — ' + __('detail.dryTea');
+  }
+  if (liquorFrame) liquorFrame.style.display = hasLiq ? '' : 'none';
+  if (liquorImg) {
+    liquorImg.src = hasLiq ? (blk.liquor || 'images/placeholder-liquor.svg') : '';
+    liquorImg.alt = XF_Products.getName(p) + ' — ' + __('detail.teaSoup');
   }
 }
 
-function resetAutoRotate() {
-  stopAutoRotate();
-  startAutoRotate();
+/* ---------- Standard switch + hover-zoom wiring (once) ---------- */
+function initViewer() {
+  var sw = document.getElementById('xfStdSwitch');
+  if (sw) {
+    sw.querySelectorAll('.xf-std-btn').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        currentStd = btn.getAttribute('data-std');
+        setStdActive();
+        if (currentProduct) renderDualFrames(currentProduct, currentStd);
+      });
+    });
+  }
+  initFrameZoom(document.getElementById('xfDryBody'), document.getElementById('xfDryImg'));
+  initFrameZoom(document.getElementById('xfLiquorBody'), document.getElementById('xfLiquorImg'));
+}
+
+/* ---------- Hover Zoom (in-place magnifier, no off-screen, no distortion) ---------- */
+function initFrameZoom(body, img) {
+  if (!body || !img) return;
+  var ZOOM = 2.2;
+  body.addEventListener('mouseenter', function() {
+    img.style.transition = 'transform .12s ease-out';
+  });
+  body.addEventListener('mousemove', function(e) {
+    var rect = body.getBoundingClientRect();
+    var x = e.clientX - rect.left;
+    var y = e.clientY - rect.top;
+    var cx = Math.max(0, Math.min(x, rect.width));
+    var cy = Math.max(0, Math.min(y, rect.height));
+    // Magnify the image in place, anchored at the cursor (overflow:hidden keeps it on-screen)
+    img.style.transformOrigin = (cx / rect.width * 100) + '% ' + (cy / rect.height * 100) + '%';
+    img.style.transform = 'scale(' + ZOOM + ')';
+    // Lens indicator (lives inside the frame, clamped, can never leave the frame)
+    var lens = body.querySelector('.xf-zoom-lens');
+    if (lens) {
+      var lw = rect.width / ZOOM;
+      var lh = rect.height / ZOOM;
+      var lx = Math.max(0, Math.min(cx - lw / 2, rect.width - lw));
+      var ly = Math.max(0, Math.min(cy - lh / 2, rect.height - lh));
+      lens.style.display = 'block';
+      lens.style.width = lw + 'px';
+      lens.style.height = lh + 'px';
+      lens.style.left = lx + 'px';
+      lens.style.top = ly + 'px';
+    }
+  });
+  body.addEventListener('mouseleave', function() {
+    img.style.transform = 'scale(1)';
+    img.style.transformOrigin = 'center center';
+    var lens = body.querySelector('.xf-zoom-lens');
+    if (lens) lens.style.display = 'none';
+  });
+}
+
+/* ---------- Fullscreen lightbox (click a frame) ---------- */
+function xfOpenFullscreen(which) {
+  if (!currentProduct) return;
+  var blk = XF_Products.getProductImages(currentProduct, currentStd);
+  var src = (which === 'liquor') ? blk.liquor : blk.dry;
+  if (!src) return;
+  var caption = XF_Products.getName(currentProduct) + ' · ' + ((which === 'liquor') ? __('detail.teaSoup') : __('detail.dryTea'));
+  openFullscreen(src, caption);
+}
+
+/* ---------- Image Lightbox (single fullscreen) ---------- */
+function openFullscreen(src, caption) {
+  var lb = document.getElementById('imageLightbox');
+  if (!lb) return;
+  var imgEl = document.getElementById('lightboxImg');
+  var capEl = document.getElementById('lightboxCaption');
+  if (imgEl) { imgEl.src = src; imgEl.alt = caption || ''; }
+  if (capEl) capEl.textContent = caption || '';
+  lb.classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox(event) {
+  // Only close when clicking the overlay itself (not inner content)
+  if (event && event.target !== event.currentTarget) return;
+  var lb = document.getElementById('imageLightbox');
+  if (lb) lb.classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+function lightboxPrev(event) {
+  if (event) event.stopPropagation();
+  xfOpenFullscreen('dry');
+}
+
+function lightboxNext(event) {
+  if (event) event.stopPropagation();
+  xfOpenFullscreen('liquor');
 }
 
 /* ---------- Render Related Products ---------- */
@@ -776,47 +1105,31 @@ function toggleMobileMenu() {
 
 /* ---------- Inquiry Popup ---------- */
 function openInquiry(productId) {
-  var overlay = document.getElementById('inquiryOverlay');
-  var successDiv = document.getElementById('inquirySuccess');
-  var form = document.getElementById('inquiryForm');
-
-  currentProductId = productId || currentProductId;
-
-  if (successDiv) successDiv.classList.remove('active');
-  if (form) form.reset();
-  if (form) form.style.display = '';
-
-  // Generate CSRF token
-  var token = generateToken();
-  var tokenInput = document.getElementById('csrfTokenPopup');
-  if (tokenInput) tokenInput.value = token;
-  try { sessionStorage.setItem('xf_csrf_token', token); } catch(e) {}
-
-  if (overlay) {
-    overlay.classList.add('active');
-    document.body.style.overflow = 'hidden';
-  }
-
-  if (productId) {
-    var product = XF_Products.getProductById(productId);
-    if (product) {
-      var select = document.getElementById('inquiryProductSelect');
-      if (select) {
-        var catMap = {
-          'products.catGreen': 'green_tea',
-          'products.catBlack': 'black_tea',
-          'products.catOolong': 'oolong_tea',
-          'products.catWhite': 'white_tea',
-          'products.catPuer': 'puer_tea',
-          'products.catOEM': 'oem',
-          'products.catMatcha': 'matcha'
-        };
-        var val = catMap[product.catKey];
-        if (val) select.value = val;
-      }
+  // Direct jump to the customer's email client (pre-filled inquiry).
+  var email = INQUIRY_EMAIL;
+  try {
+    if (typeof XF_DATA !== 'undefined' && XF_DATA && XF_DATA.inquiry && XF_DATA.inquiry.email) email = XF_DATA.inquiry.email;
+    else if (typeof DATA !== 'undefined' && DATA && DATA.inquiry && DATA.inquiry.email) email = DATA.inquiry.email;
+  } catch(e) {}
+  var pname = '';
+  try {
+    if (productId && typeof XF_Products !== 'undefined') {
+      var p = XF_Products.getProductById(productId);
+      if (p) pname = XF_Products.getName(p);
     }
-  }
+  } catch(e) {}
+  try {
+    if (!pname && typeof currentProduct !== 'undefined' && currentProduct && typeof XF_Products !== 'undefined') {
+      pname = XF_Products.getName(currentProduct);
+    }
+  } catch(e) {}
+  var subject = 'Tea Inquiry' + (pname ? ' - ' + pname : '');
+  var body = 'Dear Xiangfeng Tea Export Team,\n\nI would like to inquire about ' + (pname ? pname : 'your tea products') + '.\n\n';
+  body += 'My details:\nName: \nCompany: \nEmail: \nPhone: \n\nMessage:\n\nLooking forward to your reply.\n';
+  var mailtoUrl = 'mailto:' + email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  window.location.href = mailtoUrl;
 }
+
 
 function closeInquiry() {
   var overlay = document.getElementById('inquiryOverlay');
@@ -832,12 +1145,21 @@ function closeInquiryOverlay(event) {
   }
 }
 
-/* ---------- Inquiry Form Submission ---------- */
+/* ====== Email Configuration ====== */
+var INQUIRY_EMAIL = 'admin@xf-tea.com';
+var FORMSUBMIT_ENDPOINT = 'https://formsubmit.co/ajax/' + INQUIRY_EMAIL;
+var FORMSUBMIT_AJAX_HEADERS = { 'Accept': 'application/json' };
+
+function isStaticHosting() {
+  return window.location.hostname.includes('github.io') ||
+         !window.location.protocol.startsWith('http') ||
+         window.location.protocol === 'file:';
+}
+
 function submitInquiry(e) {
   e.preventDefault();
   var form = e.target;
 
-  // Collect form data
   var name = form.querySelector('[name="name"]').value || '';
   var company = form.querySelector('[name="company"]').value || '';
   var email = form.querySelector('[name="email"]').value || '';
@@ -846,36 +1168,58 @@ function submitInquiry(e) {
   var quantity = form.querySelector('[name="quantity"]').value || '';
   var message = form.querySelector('[name="message"]').value || '';
 
-  // Basic validation
   if (!name || !email || !message) {
     alert(__('popup.fillRequired') || 'Please fill in all required fields.');
     return;
   }
 
-  // Build mailto link
-  var toEmail = 'export@xiangfengtea.com';
+  var submitBtn = form.querySelector('.popup-submit');
+  if (submitBtn) {
+    submitBtn.classList.add('form-submitting');
+    var btnText = submitBtn.querySelector('.btn-text');
+    if (btnText) btnText.textContent = __('popup.submitting') || 'Submitting...';
+  }
+
+  var formData = new FormData(form);
+  formData.append('_subject', 'Tea Inquiry from ' + name + (company ? ' (' + company + ')' : ''));
+  formData.append('_template', 'table');
+  formData.append('_captcha', 'false');
+
+  fetch(FORMSUBMIT_ENDPOINT, {
+    method: 'POST',
+    headers: FORMSUBMIT_AJAX_HEADERS,
+    body: formData
+  })
+    .then(function(res) { return res.json(); })
+    .then(function(data) {
+      if (submitBtn) submitBtn.classList.remove('form-submitting');
+      if (data.success === 'true' || data.success === true) {
+        showInquirySuccess();
+      } else {
+        fallbackToMailto(name, company, email, phone, product, quantity, message);
+      }
+    })
+    .catch(function() {
+      if (submitBtn) submitBtn.classList.remove('form-submitting');
+      fallbackToMailto(name, company, email, phone, product, quantity, message);
+    });
+}
+
+function fallbackToMailto(name, company, email, phone, product, quantity, message) {
   var subject = 'Tea Inquiry from ' + name + (company ? ' (' + company + ')' : '');
   var body = 'Dear Xiangfeng Tea Export Team,\n\n';
   body += 'I would like to inquire about your tea products. Here are my details:\n\n';
   body += 'Name: ' + name + '\n';
   if (company) body += 'Company: ' + company + '\n';
   body += 'Email: ' + email + '\n';
-  if (phone) body += 'Phone/WhatsApp: ' + phone + '\n';
+  if (phone) body += 'Phone: ' + phone + '\n';
   if (product) body += 'Product Interest: ' + product + '\n';
   if (quantity) body += 'Estimated Quantity: ' + quantity + '\n';
   body += '\nMessage:\n' + message + '\n\n';
   body += 'Looking forward to your reply.\n\nBest regards,\n' + name;
 
-  // Encode and open mailto
-  var mailtoUrl = 'mailto:' + toEmail + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-  var link = document.createElement('a');
-  link.href = mailtoUrl;
-  link.style.display = 'none';
-  document.body.appendChild(link);
-  link.click();
-  document.body.removeChild(link);
-
-  // Show success message in popup
+  var mailtoUrl = 'mailto:' + INQUIRY_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  window.location.href = mailtoUrl;
   showInquirySuccess();
 }
 
@@ -919,22 +1263,18 @@ function initBackToTop() {
 /* ---------- Language Change Re-render ---------- */
 function reRenderOnLangChange() {
   if (currentProduct) {
-    // Re-render dynamic content with new language
+    var name = XF_Products.getName(currentProduct);
+    document.getElementById('heroTitle').textContent = name;
+    document.getElementById('breadcrumbProduct').textContent = name;
+    document.getElementById('detailName').textContent = name;
     document.getElementById('detailCat').textContent = __(currentProduct.catKey);
-    document.getElementById('detailDesc').textContent = __(currentProduct.descriptionKey);
+    document.getElementById('detailDesc').textContent = XF_Products.getDesc(currentProduct);
     renderSpecsTable(currentProduct);
     renderRelatedProducts(currentProduct);
   }
 
   if (typeof XF_i18n !== 'undefined' && XF_i18n.applyLang) {
     XF_i18n.applyLang(XF_i18n.getLang());
-    // Re-set dynamic text that would be overwritten by applyLang
-    if (currentProduct) {
-      document.getElementById('heroTitle').textContent = __(currentProduct.nameKey);
-      document.getElementById('detailName').textContent = __(currentProduct.nameKey);
-      document.getElementById('detailCat').textContent = __(currentProduct.catKey);
-      document.getElementById('detailDesc').textContent = __(currentProduct.descriptionKey);
-    }
   }
 }
 
@@ -952,14 +1292,8 @@ document.addEventListener('DOMContentLoaded', function() {
   setTimeout(function() {
     loadProduct();
     initBackToTop();
+    initViewer();
   }, 100);
-
-  // Pause auto-rotate on hover
-  var carousel = document.getElementById('detailCarousel');
-  if (carousel) {
-    carousel.addEventListener('mouseenter', stopAutoRotate);
-    carousel.addEventListener('mouseleave', startAutoRotate);
-  }
 });
 
 // Close mobile menu when clicking outside
@@ -974,15 +1308,22 @@ document.addEventListener('click', function(e) {
   }
 });
 
-// Close inquiry on Escape key
+// Close inquiry / lightbox on Escape key; arrow keys navigate lightbox
 document.addEventListener('keydown', function(e) {
+  var lb = document.getElementById('imageLightbox');
+  var lbActive = lb && lb.classList.contains('active');
   if (e.key === 'Escape') {
     closeInquiry();
+    closeLightbox();
+  }
+  if (lbActive) {
+    if (e.key === 'ArrowLeft') xfOpenFullscreen('dry');
+    if (e.key === 'ArrowRight') xfOpenFullscreen('liquor');
   }
 });
 
 // Cleanup on page unload
-window.addEventListener('beforeunload', stopAutoRotate);
+window.addEventListener('beforeunload', function() { /* no-op: viewer has no timers */ });
 </script>
 
 </body>
