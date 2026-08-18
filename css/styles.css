@@ -1454,53 +1454,6 @@ body.rtl .detail-info .specs-table td {
   z-index: 2;
 }
 
-/* Section 2: Global Sales Network */
-.about-global-map {
-  padding: 4rem 0;
-  background: var(--bg-light);
-}
-
-.global-map-container {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 3rem;
-  align-items: center;
-}
-
-.global-map-placeholder {
-  position: relative;
-  background: white;
-  border-radius: var(--radius-lg);
-  padding: 2rem;
-  box-shadow: var(--shadow-sm);
-  min-height: 350px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-}
-
-.global-map-placeholder img {
-  max-width: 100%;
-  opacity: 0.8;
-}
-
-.global-map-placeholder .map-pin {
-  position: absolute;
-  width: 12px;
-  height: 12px;
-  background: var(--primary);
-  border-radius: 50%;
-  border: 2px solid white;
-  box-shadow: 0 2px 8px rgba(48, 180, 168, 0.4);
-  animation: pinPulse 2s infinite;
-}
-
-@keyframes pinPulse {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.3); }
-}
-
 .global-stats {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1533,39 +1486,6 @@ body.rtl .detail-info .specs-table td {
 .global-stat-card .stat-label {
   font-size: 0.9rem;
   color: var(--text-light);
-}
-
-.global-countries {
-  margin-top: 2rem;
-}
-
-.global-countries h4 {
-  font-size: 1.1rem;
-  margin-bottom: 1rem;
-  color: var(--dark);
-}
-
-.country-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
-.country-tag {
-  display: inline-block;
-  padding: 6px 16px;
-  background: white;
-  border: 1px solid var(--border);
-  border-radius: 50px;
-  font-size: 0.85rem;
-  color: var(--text);
-  transition: var(--transition);
-}
-
-.country-tag:hover {
-  background: var(--primary);
-  color: white;
-  border-color: var(--primary);
 }
 
 /* Section 3: Quality Control & Certifications */
@@ -3145,4 +3065,59 @@ body.rtl .text-right { text-align: left; }
   .history-year { display: none; }
   .history-dot { margin: 0.6rem 0 0 7px; }
   .history-card { padding: 0.75rem 1rem; }
+}
+
+/* ==================== CORPORATE CULTURE ==================== */
+.about-culture { padding: 4.5rem 0; }
+.culture-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+.culture-card {
+  background: #fff;
+  border: 1px solid #eef2f4;
+  border-radius: 14px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.04);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.culture-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(45,107,73,0.12);
+  border-color: var(--primary);
+}
+.culture-icon {
+  width: 64px; height: 64px;
+  margin: 0 auto 1.1rem;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 50%;
+  background: rgba(45,107,73,0.10);
+  color: var(--primary);
+  font-size: 1.6rem;
+  transition: background .25s ease, color .25s ease;
+}
+.culture-card:hover .culture-icon {
+  background: var(--primary);
+  color: #fff;
+}
+.culture-card h4 {
+  font-size: 1.05rem;
+  color: var(--dark);
+  margin: 0 0 0.7rem;
+  font-weight: 600;
+}
+.culture-card p {
+  margin: 0;
+  color: var(--text-light);
+  font-size: 0.92rem;
+  line-height: 1.7;
+}
+@media (max-width: 1100px) {
+  .culture-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 640px) {
+  .culture-grid { grid-template-columns: 1fr; }
 }

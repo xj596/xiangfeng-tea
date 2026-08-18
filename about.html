@@ -18,13 +18,13 @@
   <div class="container">
     <div class="topbar-left">
       <a href="mailto:admin@xf-tea.com" title="Email"><i class="fas fa-envelope"></i> admin@xf-tea.com</a>
-      <a href="tel:+8684652476" title="Phone"><i class="fas fa-phone-alt"></i> +86 8465 2476</a>
+      <a href="tel:400-059-8108" title="Phone"><i class="fas fa-phone-alt"></i> 400-059-8108</a>
     </div>
     <div class="topbar-right">
       <a href="https://www.linkedin.com" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
       <a href="https://www.facebook.com" target="_blank" rel="noopener" title="Facebook"><i class="fab fa-facebook-f"></i></a>
       <a href="https://www.instagram.com" target="_blank" rel="noopener" title="Instagram"><i class="fab fa-instagram"></i></a>
-      <a href="tel:+8673184652476" target="_blank" rel="noopener" title="Phone"><i class="fas fa-phone"></i></a>
+      <a href="tel:400-059-8108" target="_blank" rel="noopener" title="Phone"><i class="fas fa-phone"></i></a>
       <span id="lang-selector"></span>
     </div>
   </div>
@@ -96,36 +96,70 @@
         <div class="container">
             <div class="section-title" style="text-align: center; max-width: 900px; margin: 0 auto 1.5rem;">
                 <p style="font-size: 1.05rem; line-height: 1.9; color: var(--text-light);" data-i18n="about.companyIntro">
-                    Founded in 1998 and headquartered in Changsha, Xiangfeng Tea Group is a national key leading enterprise in agricultural industrialization. As a comprehensive industrial group with a full industry chain, full product categories, and full-domain marketing in the tea industry, our products span green tea, black tea, white tea, dark tea, flower and fruit tea, and other major categories. We sell across more than 20 provinces and major third-party e-commerce platforms in China, and export to over 60 countries and regions worldwide. Recognized as a Chinese Export Brand and a National High-Quality Development Base for Agricultural International Trade, we hold ISO series, HACCP, EU Organic, USDA Organic, Rainforest Alliance, and other international certifications — a promise of quality, traceability, and reliable global supply.
+                    Founded in 1998 and headquartered in Changsha, Xiangfeng Tea Group is a national key leading enterprise in agricultural industrialization. As a comprehensive industrial group with a full industry chain, full product categories, and full-domain marketing in the tea industry, our products span green tea, black tea, white tea, dark tea, flower and fruit tea, and other major categories. We sell across more than 20 provinces and major third-party e-commerce platforms in China, and export to over 60 countries and regions worldwide. Recognized as a Chinese Export Brand and a National High-Quality Development Base for Agricultural International Trade, we hold ISO series, HACCP, EU Organic, US-Canada Organic, Japan Organic, German Naturland, Rainforest Alliance, Fair Trade, FSSC 22000, and other international authoritative certifications — a promise of quality, traceability, and reliable global supply.
                 </p>
             </div>
-            <div class="section-title" style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">
-                <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-light);" data-i18n-html="about.overview">
-                    Founded in 1999, Xiangfeng Tea Group has grown from a small family plantation in Hunan Province into one of China's largest B2B tea exporters. With <strong>53,000 mu</strong> of organic tea plantations across 6 provinces, <strong>3 state-of-the-art processing facilities</strong>, and partnerships with <strong>2,000+ family farms</strong>, we deliver premium Chinese teas to over <strong>50 countries</strong> worldwide. Our annual production capacity exceeds <strong>50,000 tons</strong>.
-                </p>
+            <div class="about-intro-video" style="max-width: 900px; margin: 2.5rem auto 0; text-align: center;">
+                <video controls playsinline preload="metadata" style="width: 100%; border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.12); background: #000;" src="https://video.aultras-tea.com/%E9%9B%86%E5%9B%A2%E5%AE%A3%E4%BC%A0%E7%89%87%E8%A3%81%E5%89%AA2.mov">
+                    您的浏览器不支持视频播放，请<a href="https://video.aultras-tea.com/%E9%9B%86%E5%9B%A2%E5%AE%A3%E4%BC%A0%E7%89%87%E8%A3%81%E5%89%AA2.mov" target="_blank" rel="noopener">点击此处查看宣传片</a>。
+                </video>
             </div>
-            <div class="global-stats" style="grid-template-columns: repeat(4, 1fr);">
-                <div class="global-stat-card">
-                    <div class="stat-number">53,000</div>
-                    <div class="stat-label" data-i18n="about.statPlantation">Mu Plantation</div>
+        </div>
+    </section>
+
+    
+
+    <!-- ==================== DEVELOPMENT HISTORY TIMELINE (动态从 data.json 渲染) ==================== -->
+    <section class="section" id="historyTimelineSection" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="about.historyTitle">Development History</h2>
+                <p data-i18n="about.historyDesc">Milestones from a small tea factory to a national leading enterprise</p>
+            </div>
+            <div class="history-timeline" id="historyTimeline">
+                <div style="text-align:center; color:var(--text-light);">Loading timeline...</div>
+            </div>
+        </div>
+    </section>
+
+        <!-- ==================== CORPORATE CULTURE ==================== -->
+    <section class="section about-culture" style="background: white;">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="about.cultureTitle">Corporate Culture</h2>
+                <p data-i18n="about.cultureDesc">The values, mission and vision behind every cup of Xiangfeng tea</p>
+            </div>
+            <div class="culture-grid">
+                <div class="culture-card">
+                    <div class="culture-icon"><i class="fas fa-bullseye"></i></div>
+                    <h4 data-i18n="about.cultureMissionTitle">Mission</h4>
+                    <p data-i18n="about.cultureMissionDesc">Empower rural revitalization; serve the people.</p>
                 </div>
-                <div class="global-stat-card">
-                    <div class="stat-number">60+</div>
-                    <div class="stat-label" data-i18n="common.countries">Countries</div>
+                <div class="culture-card">
+                    <div class="culture-icon"><i class="fas fa-eye"></i></div>
+                    <h4 data-i18n="about.cultureVisionTitle">Vision</h4>
+                    <p data-i18n="about.cultureVisionDesc">Win respect through strength; build a 108-year brand driven by industry + capital.</p>
                 </div>
-                <div class="global-stat-card">
-                    <div class="stat-number">28+</div>
-                    <div class="stat-label" data-i18n="common.years">Years</div>
+                <div class="culture-card">
+                    <div class="culture-icon"><i class="fas fa-star"></i></div>
+                    <h4 data-i18n="about.cultureValuesTitle">Core Values</h4>
+                    <p data-i18n="about.cultureValuesDesc">Passion, dedication, progress, loyalty.</p>
                 </div>
-                <div class="global-stat-card">
-                    <div class="stat-number">50,000</div>
-                    <div class="stat-label" data-i18n="about.statTons">Tons / Year</div>
+                <div class="culture-card">
+                    <div class="culture-icon"><i class="fas fa-lightbulb"></i></div>
+                    <h4 data-i18n="about.culturePhilosophyTitle">Philosophy</h4>
+                    <p data-i18n="about.culturePhilosophyDesc">Innovation drives growth; quality builds the brand.</p>
+                </div>
+                <div class="culture-card">
+                    <div class="culture-icon"><i class="fas fa-hands-helping"></i></div>
+                    <h4 data-i18n="about.cultureServiceTitle">Service</h4>
+                    <p data-i18n="about.cultureServiceDesc">The customer's requirements are our highest command; the customer's small matters are our big priorities.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ==================== SECTION 1: PRODUCTION & PROCESSING ==================== -->
+<!-- ==================== SECTION 1: PRODUCTION & PROCESSING ==================== -->
     <section class="about-production-flow" style="background: var(--bg-light);">
         <div class="container">
             <div class="section-title">
@@ -168,44 +202,6 @@
                     <h4 data-i18n="about.step5Ship">Global Shipping</h4>
                     <p data-i18n="about.step5Desc">Efficient logistics network reaching 60+ countries via sea freight, air cargo, and China-Europe Railway Express. Full customs documentation and certificate of origin provided.</p>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== DEVELOPMENT HISTORY TIMELINE (动态从 data.json 渲染) ==================== -->
-    <section class="section" id="historyTimelineSection" style="background: var(--bg-light);">
-        <div class="container">
-            <div class="section-title">
-                <h2 data-i18n="about.historyTitle">Development History</h2>
-                <p data-i18n="about.historyDesc">Milestones from a small tea factory to a national leading enterprise</p>
-            </div>
-            <div class="history-timeline" id="historyTimeline">
-                <div style="text-align:center; color:var(--text-light);">Loading timeline...</div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== SECTION 2: GLOBAL SALES NETWORK ==================== -->
-    <section class="about-global-map" style="background: white;">
-        <div class="container">
-            <div class="section-title">
-                <h2 data-i18n="about.globalTitle">Global Sales Network</h2>
-                <p data-i18n="about.globalDesc">Exporting premium Chinese tea to 60+ countries worldwide</p>
-            </div>
-            <div style="max-width: 900px; margin: 0 auto;">
-                    <div class="global-countries" style="text-align: center; margin-top: 2.5rem;">
-                        <h4 data-i18n="about.keyMarkets">Key Markets</h4>
-                        <div class="country-tags" style="justify-content: center;">
-                            <span class="country-tag" data-i18n="about.marketEurope">🇪🇺 Europe</span>
-                            <span class="country-tag" data-i18n="about.marketNA">🇺🇸 North America</span>
-                            <span class="country-tag" data-i18n="about.marketME">🇸🇦 Middle East</span>
-                            <span class="country-tag" data-i18n="about.marketEA">🇯🇵 East Asia</span>
-                            <span class="country-tag" data-i18n="about.marketOceania">🇦🇺 Oceania</span>
-                            <span class="country-tag" data-i18n="about.marketAfrica">🇦🇫 Africa</span>
-                            <span class="country-tag" data-i18n="about.marketRussia">🇷🇺 Russia &amp; CIS</span>
-                            <span class="country-tag" data-i18n="about.marketSA">🇧🇷 South America</span>
-                        </div>
-                    </div>
             </div>
         </div>
     </section>
@@ -255,7 +251,7 @@
                         <li><a href="products.html?cat=oolong"><span data-i18n="products.catOolong">Oolong Tea</span></a></li>
                         <li><a href="products.html?cat=white"><span data-i18n="products.catWhite">White Tea</span></a></li>
                         <li><a href="products.html?cat=puer"><span data-i18n="products.catPuer">Pu-erh Tea</span></a></li>
-                        <li><a href="products.html?cat=oem"><span data-i18n="common.oem">OEM / ODM</span></a></li>
+                        <li><a href="products.html?cat=products.catOEM"><span data-i18n="common.oem">OEM / ODM</span></a></li>
                         <li><a href="products.html?cat=matcha"><span data-i18n="common.matcha">Matcha</span></a></li>
                     </ul>
                 </div>
@@ -263,9 +259,9 @@
                     <h4 class="footer-title" data-i18n="footer.contactTitle">Contact Us</h4>
                     <ul class="footer-contact">
                         <li><i class="fas fa-map-marker-alt"></i> Xiangfeng Tea Innovation Industrial Park, No.12 Dongshi'er Rd., Changsha County, Changsha, Hunan, China</li>
-                        <li><i class="fas fa-phone"></i> +86 8465 2476</li>
+                        <li><i class="fas fa-phone"></i> 400-059-8108</li>
                         <li><i class="fas fa-envelope"></i> admin@xf-tea.com</li>
-                        <li><i class="fas fa-phone"></i> +86-731-84652476</li>
+                        <li><i class="fas fa-phone"></i> 400-059-8108</li>
                     </ul>
                 </div>
             </div>
@@ -592,13 +588,11 @@
       var html = '';
       items.forEach(function(it){
         var y = escAttr(it.year || '');
-        var title = escAttr(getTimelineField(it,'title'));
         var desc = escAttr(getTimelineField(it,'desc'));
         html += '<div class="history-timeline-item">'
               + '<div class="history-year">' + y + '</div>'
               + '<div class="history-dot"></div>'
               + '<div class="history-card">'
-              + '<h4>' + title + '</h4>'
               + '<p>' + desc + '</p>'
               + '</div></div>';
       });

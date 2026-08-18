@@ -41,8 +41,8 @@
   "contact_info": {
     "email_1": "info@xiangfengtea.com",
     "email_2": "export@xiangfengtea.com",
-    "phone_1": "+86 731 8465 2476",
-    "phone_2": "+86 731 8465 2208",
+    "phone_1": "400-059-8108",
+    "phone_2": "400-059-8108",
     "address_1": "Changsha, Hunan Province, China",
     "address_2": "Anshun, Guizhou Province, China"
   },
@@ -61,7 +61,7 @@
     },
     {
       "platform": "phone",
-      "url": "tel:+8673184652476"
+      "url": "tel:400-059-8108"
     },
     {
       "platform": "wechat",
@@ -283,272 +283,182 @@
   "timeline": [
     {
       "year": "1998",
-      "title": {
-        "en": "Founding",
-        "ru": "Основание",
-        "de": "Gründung",
-        "zh": "公司成立"
-      },
       "desc": {
-        "en": "Changsha Tuojiacha Tea Factory reorganized; Xiangfeng Tea Factory established in Jinjing Town, Changsha County.",
-        "ru": "Реорганизована чайная фабрика Туоцзяча уезда Чанша; основана Xiangfeng Tea Factory в посёлке Цзиньцзин уезда Чанша.",
-        "de": "Die Teefabrik Tuojiacha im Kreis Changsha wurde umorganisiert; die Xiangfeng-Teefabrik wurde in der Gemeinde Jinjing im Kreis Changsha gegründet.",
+        "en": "Changsha County Tuojia Tea Factory was restructured and Xiangfeng Tea Factory of Jinjing Town, Changsha County was established.",
+        "ru": "Чаншаньская уездная чайная фабрика Туоцзя была реорганизована, основана чайная фабрика Сянфэн посёлка Цзиньцзин уезда Чанша.",
+        "de": "Die Teefabrik Tuojia des Kreises Changsha wurde umstrukturiert und die Xiangfeng-Teefabrik des Stadtteils Jinjing, Kreis Changsha, gegründet.",
         "zh": "长沙县脱甲茶厂改制，长沙县金井镇湘丰茶厂成立。"
       }
     },
     {
       "year": "2002",
-      "title": {
-        "en": "Industry-Academia Partnership",
-        "ru": "Промышленно-академическое партнёрство",
-        "de": "Industrie-Akademie-Partnerschaft",
-        "zh": "产学研战略合作"
-      },
       "desc": {
-        "en": "Strategic cooperation with the Institute of Subtropical Agroecology, Chinese Academy of Sciences.",
-        "ru": "Стратегическое сотрудничество с Институтом субтропической агроэкологии Китайской академии наук.",
-        "de": "Strategische Zusammenarbeit mit dem Institut für subtropische Agrarökologie der Chinesischen Akademie der Wissenschaften.",
+        "en": "Established industry-academia-research strategic cooperation with the Institute of Subtropical Agriculture, Chinese Academy of Sciences.",
+        "ru": "Достигнуто стратегическое научно-производственное сотрудничество с Институтом субтропического сельского хозяйства КАН.",
+        "de": "Strategische Industrie-Akademie-Forschungskooperation mit dem Institut für subtropische Agrarökologie der Chinesischen Akademie der Wissenschaften geschlossen.",
         "zh": "与中国科学院亚热带农业生态研究所达成产学研战略合作。"
       }
     },
     {
       "year": "2005",
-      "title": {
-        "en": "Provincial Key Enterprise",
-        "ru": "Провинциальное ключевое предприятие",
-        "de": "Provinzielles Schlüsselunternehmen",
-        "zh": "省级龙头企业"
-      },
       "desc": {
-        "en": "Recognized as a Hunan Provincial Key Leading Enterprise in Agricultural Industrialization.",
-        "ru": "Признано ключевым ведущим предприятием сельскохозяйственной индустриализации провинции Хунань.",
-        "de": "Anerkennung als Schlüsselunternehmen der landwirtschaftlichen Industrialisierung der Provinz Hunan.",
-        "zh": "被评定为湖南省农业产业化龙头企业。"
+        "en": "Recognized as a leading enterprise in Hunan's agricultural industrialization; wholly established Changsha Xiangfeng Intelligent Equipment Co., Ltd.",
+        "ru": "Признана ведущим предприятием индустриализации сельского хозяйства провинции Хунань; на 100% учреждена компания Changsha Xiangfeng Intelligent Equipment Co., Ltd.",
+        "de": "Als führendes Unternehmen der landwirtschaftlichen Industrialisierung in Hunan anerkannt; vollständiger Aufbau der Changsha Xiangfeng Intelligent Equipment Co., Ltd.",
+        "zh": "被评定为湖南省农业产业化龙头企业；全资成立长沙湘丰智能装备股份有限公司。"
       }
     },
     {
       "year": "2007",
-      "title": {
-        "en": "Hundred-li Tea Gallery",
-        "ru": "Сотня чайных галерей",
-        "de": "Hundert-li-Tee-Galerie",
-        "zh": "百里茶廊"
-      },
       "desc": {
-        "en": "Holding established Hunan Baili Tea Gallery Co., Ltd., forming the initial Changsha Green Tea pattern.",
-        "ru": "Основана контролируемая компания Hunan Baili Tea Gallery; сформирована первоначальная схема Чанша Зелёный чай.",
-        "de": "Gründung der kontrollierten Hunan Baili Tea Gallery Co., Ltd.",
-        "zh": "控股成立湖南百里茶廊有限公司，长沙绿茶一廊三片的格局初步形成。"
+        "en": "Established Hunan Baili Tea Corridor Co., Ltd. as a holding company, initially shaping the \"one corridor, three zones\" pattern of Changsha green tea.",
+        "ru": "Учреждена холдинговая компания Hunan Baili Tea Corridor Co., Ltd., сформирована структура «один коридор, три зоны» чаншаньского зелёного чая.",
+        "de": "Gründung der Hunan Baili Tea Corridor Co., Ltd. als Holdinggesellschaft; erstmalige Formierung des \"ein Korridor, drei Zonen\"-Musters des Changsha-Grüntees.",
+        "zh": "控股成立湖南百里茶廊有限公司，长沙绿茶“一廊三片”的格局初步形成。"
       }
     },
     {
       "year": "2010",
-      "title": {
-        "en": "Automated Processing Breakthrough",
-        "ru": "Прорыв в автоматизации",
-        "de": "Durchbruch bei der Automatisierung",
-        "zh": "全国首条全自动生产线"
-      },
       "desc": {
-        "en": "First fully automated roasted green tea production line in China; Foreign Trade Division established; Changsha Green Tea Engineering Technology Research Center approved.",
-        "ru": "Первая в Китае полностью автоматизированная линия по производству жареного зелёного чая.",
-        "de": "Erste vollautomatisierte Linie für gerösteten grünen Tee in China.",
-        "zh": "长沙湘丰智能装备股份有限公司成功研制全国首条全自动炒青绿茶生产线；外贸事业部成立；获批长沙市绿茶工程技术研究中心。"
+        "en": "Changsha Xiangfeng Intelligent Equipment Co., Ltd. successfully developed China's first fully automated pan-fired green tea production line and won the Provincial Science and Technology Innovation Second Prize; the Foreign Trade Division was established; approved as Changsha Green Tea Engineering Technology Research Center.",
+        "ru": "Changsha Xiangfeng Intelligent Equipment Co., Ltd. успешно разработала первую в стране полностью автоматизированную линию прожарки зелёного чая и удостоена второй премии провинциальных научно-технических инноваций; создан отдел внешней торговли; утверждён Исследовательский центр инженерных технологий зелёного чая Чанши.",
+        "de": "Changsha Xiangfeng Intelligent Equipment Co., Ltd. entwickelte erfolgreich die erste vollautomatische Produktionslinie für Röst-Grüntee in China und gewann den zweiten Preis für provinzielle Wissenschafts- und Technologieinnovation; die Außenhandelsabteilung wurde gegründet; als Changsha-Forschungszentrum für Grüntee-Ingenieurtechnologie genehmigt.",
+        "zh": "长沙湘丰智能装备股份有限公司成功研制全国首条全自动炒青绿茶生产线，并荣获省科技创新二等奖；外贸事业部成立；获批长沙市绿茶工程技术研究中心。"
       }
     },
     {
       "year": "2011",
-      "title": {
-        "en": "China Famous Trademark",
-        "ru": "Известный китайский товарный знак",
-        "de": "Bekannte chinesische Marke",
-        "zh": "中国驰名商标"
-      },
       "desc": {
-        "en": "'Xiangfeng' trademark recognized as China Famous Trademark; Hunan Provincial Enterprise Technology Center approved.",
-        "ru": "Товарный знак Сянфэн признан известным китайским товарным знаком.",
-        "de": "Die Marke Xiangfeng wurde als bekannte chinesische Marke anerkannt.",
-        "zh": "湘丰商标被认定为中国驰名商标；获批湖南省企业技术中心。"
+        "en": "The \"Xiangfeng\" trademark was recognized as a China Well-Known Trademark; approved as Hunan Provincial Enterprise Technology Center.",
+        "ru": "Торговая марка «Сянфэн» признана общеизвестным товарным знаком Китая; утверждён Центр технологий предприятий провинции Хунань.",
+        "de": "Die Marke \"Xiangfeng\" wurde als bekannteste chinesische Marke anerkannt; als Unternehmenstechnologiezentrum der Provinz Hunan genehmigt.",
+        "zh": "“湘丰”商标被认定为中国驰名商标；获批湖南省企业技术中心。"
       }
     },
     {
       "year": "2013",
-      "title": {
-        "en": "Academician Workstation",
-        "ru": "Академическая рабочая станция",
-        "de": "Akademiker-Arbeitsstation",
-        "zh": "院士工作站"
-      },
       "desc": {
-        "en": "Changsha Academician Workstation approved.",
-        "ru": "Утверждена академическая рабочая станция Чанша.",
-        "de": "Die Changsha-Akademiker-Arbeitsstation wurde genehmigt.",
+        "en": "Approved as Changsha Academician Workstation.",
+        "ru": "Утверждена рабочая станция академиков Чанши.",
+        "de": "Als Changsha-Akademiker-Arbeitsstation genehmigt.",
         "zh": "获批长沙市院士工作站。"
       }
     },
     {
       "year": "2014",
-      "title": {
-        "en": "Diversified Subsidiaries",
-        "ru": "Диверсифицированные дочерние компании",
-        "de": "Diversifizierte Tochtergesellschaften",
-        "zh": "多元化子公司"
-      },
       "desc": {
-        "en": "Wholly-owned Hunan Xiangfeng Tea Tourism Development and Changsha Xiangfeng E-commerce established; Hunan Tea Processing Equipment Engineering Technology Research Center approved.",
-        "ru": "Созданы дочерние компании по туризму и электронной коммерции.",
-        "de": "Tochtergesellschaften für Teetourismus und E-Commerce gegründet.",
+        "en": "Wholly established Hunan Xiangfeng Tea Tourism Development Co., Ltd. and Changsha Xiangfeng E-commerce Co., Ltd.; approved as Hunan Tea Processing Equipment Engineering Technology Research Center.",
+        "ru": "На 100% учреждены Hunan Xiangfeng Tea Tourism Development Co., Ltd. и Changsha Xiangfeng E-commerce Co., Ltd.; утверждён Исследовательский центр инженерных технологий оборудования для переработки чая провинции Хунань.",
+        "de": "Vollständige Gründung der Hunan Xiangfeng Tea Tourism Development Co., Ltd. und der Changsha Xiangfeng E-commerce Co., Ltd.; als Forschungszentrum für Tee-Verarbeitungsausrüstungstechnik der Provinz Hunan genehmigt.",
         "zh": "全资成立湖南湘丰茶业旅游开发有限公司和长沙湘丰电子商务有限公司；获批湖南省茶叶加工装备工程技术研究中心。"
       }
     },
     {
       "year": "2015",
-      "title": {
-        "en": "Tea Culture Tourism Festival",
-        "ru": "Фестиваль чайного туризма",
-        "de": "Teekulturtourism-Festival",
-        "zh": "长沙国际茶文化旅游节"
-      },
       "desc": {
-        "en": "First Changsha International Tea Culture Tourism Festival held at Xiangfeng Tea Manor.",
-        "ru": "Первый Чаншаский международный фестиваль чайного культурного туризма прошёл в поместье Сянфэн.",
-        "de": "Das erste Changsha International Teekulturtourism-Festival fand im Xiangfeng-Teeanwesen statt.",
+        "en": "The first Changsha International Tea Culture Tourism Festival was held at Xiangfeng Tea Estate.",
+        "ru": "В чайном поместье Сянфэн прошёл первый Чаншаньский международный фестиваль чайной культуры и туризма.",
+        "de": "Das erste Changsha Internationale Teekultur-Tourismusfestival fand im Xiangfeng-Teegut statt.",
         "zh": "首届长沙国际茶文化旅游节在湘丰茶业庄园举办。"
       }
     },
     {
       "year": "2016",
-      "title": {
-        "en": "National Top-10 Tea Exporter",
-        "ru": "Топ-10 экспортёров чая",
-        "de": "Top-10 Teeexporteur",
-        "zh": "中国茶业十大领军企业"
-      },
       "desc": {
-        "en": "Tuojiacha Village renamed Xiangfeng Village; recognized as National High-tech Enterprise and Top-10 China Tea Industry Leader.",
-        "ru": "Деревня Туоцзяча переименована в деревню Сянфэн.",
-        "de": "Das Dorf Tuojiacha wurde in Xiangfeng-Dorf umbenannt.",
+        "en": "Tuojia Village was renamed Xiangfeng Village; awarded the title of High-Tech Enterprise; rated by the China Tea Marketing Association as one of China's Top Ten Leading Tea Enterprises.",
+        "ru": "Деревня Туоцзя переименована в деревню Сянфэн; удостоена звания высокотехнологичного предприятия; Китайской ассоциацией сбыта чая признана одним из десяти ведущих чайных предприятий Китая.",
+        "de": "Das Dorf Tuojia wurde in Xiangfeng-Dorf umbenannt; mit dem Titel eines High-Tech-Unternehmens ausgezeichnet; von der China Tea Marketing Association als eines der zehn führenden Teeunternehmen Chinas bewertet.",
         "zh": "脱甲村更名为湘丰村；荣获高新技术企业称号；被中国茶叶流通协会评定为中国茶业十大领军企业。"
       }
     },
     {
       "year": "2017",
-      "title": {
-        "en": "AAA Tourism Attraction",
-        "ru": "Туристическая достопримечательность AAA",
-        "de": "AAA-Tourismusattraktion",
-        "zh": "国家AAA旅游景区"
-      },
       "desc": {
-        "en": "Xiangfeng Tea Manor recognized as National AAA Tourism Attraction; Hunan Xiangfeng Sangzhi White Tea Co., Ltd. established.",
-        "ru": "Поместье Сянфэн признано национальной туристической достопримечательностью AAA.",
-        "de": "Das Xiangfeng-Teeanwesen wurde als nationale AAA-Tourismusattraktion anerkannt.",
-        "zh": "湘丰茶业庄园被评定为国家AAA旅游景区；控股成立湖南湘丰桑植白茶有限公司。"
+        "en": "Won the Hunan Product Innovation Award; Xiangfeng Tea Estate was rated as a National AAA Tourist Attraction; established Hunan Xiangfeng Sangzhi White Tea Co., Ltd. as a holding company.",
+        "ru": "Удостоена премии провинции Хунань за инновации продукции; чайное поместье Сянфэн признано национальной туристической достопримечательностью уровня AAA; учреждена холдинговая Hunan Xiangfeng Sangzhi White Tea Co., Ltd.",
+        "de": "Gewann den Innovationspreis für Produkte der Provinz Hunan; das Xiangfeng-Teegut wurde als staatliche AAA-Touristenattraktion eingestuft; Gründung der Hunan Xiangfeng Sangzhi White Tea Co., Ltd. als Holding.",
+        "zh": "荣获湖南省产品创新奖；湘丰茶业庄园被评定为国家AAA旅游景区；控股成立湖南湘丰桑植白茶有限公司。"
       }
     },
     {
       "year": "2018",
-      "title": {
-        "en": "National Green Factory",
-        "ru": "Национальная зелёная фабрика",
-        "de": "Nationale grüne Fabrik",
-        "zh": "国家绿色工厂"
-      },
       "desc": {
-        "en": "Renamed to Xiangfeng Tea Group Co., Ltd.; recognized as National Green Factory; Anhua Dark Tea and Zhangjiajie Tea subsidiaries established.",
-        "ru": "Переименовано в Xiangfeng Tea Group Co., Ltd.",
-        "de": "Umbenennung in Xiangfeng Tea Group Co., Ltd.",
+        "en": "Renamed Xiangfeng Tea Group Co., Ltd.; rated as a National Green Factory; Changsha Xiangfeng E-commerce Co., Ltd. established holding companies Anhua Xiangfeng Dark Tea Co., Ltd. and Zhangjiajie Xiangfeng Tea Co., Ltd.",
+        "ru": "Переименована в Xiangfeng Tea Group Co., Ltd.; признана национальным «зелёным» заводом; Changsha Xiangfeng E-commerce Co., Ltd. учредила холдинговые компании Anhua Xiangfeng Dark Tea Co., Ltd. и Zhangjiajie Xiangfeng Tea Co., Ltd.",
+        "de": "Umbenannt in Xiangfeng Tea Group Co., Ltd.; als nationale \"Grüne Fabrik\" eingestuft; Changsha Xiangfeng E-commerce Co., Ltd. gründete die Holdinggesellschaften Anhua Xiangfeng Dark Tea Co., Ltd. und Zhangjiajie Xiangfeng Tea Co., Ltd.",
         "zh": "更名为湘丰茶业集团有限公司；获评国家绿色工厂；长沙湘丰电子商务有限公司控股成立安化湘丰黑茶有限公司和张家界湘丰茶业有限公司。"
       }
     },
     {
       "year": "2019",
-      "title": {
-        "en": "National Key Leading Enterprise",
-        "ru": "Национальное ключевое ведущее предприятие",
-        "de": "Nationales Schlüsselunternehmen",
-        "zh": "国家重点龙头企业"
-      },
       "desc": {
-        "en": "Recognized as National Key Leading Enterprise in Agricultural Industrialization and China Forest Wellness Base.",
-        "ru": "Признание как национального ключевого ведущего предприятия.",
-        "de": "Anerkennung als nationales Schlüsselunternehmen.",
+        "en": "Xiangfeng Tea Group Co., Ltd. was rated as a National Key Leading Enterprise in Agricultural Industrialization and a China Forest Wellness Base.",
+        "ru": "Xiangfeng Tea Group Co., Ltd. признана национальным ключевым ведущим предприятием индустриализации сельского хозяйства и базой лесного оздоровления Китая.",
+        "de": "Xiangfeng Tea Group Co., Ltd. wurde als nationales Schlüssel-Leitunternehmen der landwirtschaftlichen Industrialisierung und als chinesische Waldgesundheitsbasis eingestuft.",
         "zh": "湘丰茶业集团有限公司获评农业产业化国家重点龙头企业和中国森林养生基地。"
       }
     },
     {
       "year": "2020",
-      "title": {
-        "en": "Top-30 Agricultural Industry",
-        "ru": "Топ-30 сельскохозяйственной отрасли",
-        "de": "Top-30 Agrarindustrie",
-        "zh": "湖南农业30强"
-      },
       "desc": {
-        "en": "Hunan Provincial Benchmark Enterprise; Top-30 Hunan Agricultural Advantage Industry; awarded China Green Cup Special Gold Award.",
-        "ru": "Признание как образцовое предприятие провинции Хунань.",
-        "de": "Anerkennung als Vorzeigeunternehmen der Provinz Hunan.",
-        "zh": "荣获湖南省标杆龙头企业、湖南农业优势特色产业30强；湘丰牌长沙绿茶湘波绿毛尖荣获第十届中绿杯特金奖。"
+        "en": "Won the titles of Hunan Benchmark Leading Enterprise and Top 30 Hunan Superior Specialty Agriculture Industries; products were included by the Ministry of Agriculture and Rural Affairs Product Quality and Safety Center among the first national model agricultural product packaging labels; Xiangfeng brand Changsha green tea · Xiangbolü Maojian won the Grand Gold Award at the 10th \"Zhonglü Cup\" Famous Tea Evaluation.",
+        "ru": "Удостоена званий образцового ведущего предприятия провинции Хунань и топ-30 преимущественных отраслей сельского хозяйства Хунань; продукция включена центром качества и безопасности продукции Министерства сельского хозяйства и сельских дел в первую партию образцовых этикеток упаковки сельхозпродукции страны; зелёный чай Чанши бренда Сянфэн · Сянболюй Маоцзянь удостоен гран-золотой награды 10-го конкурса «Чжунлюйбэй».",
+        "de": "Gewann die Titel Vorbildführendes Unternehmen der Provinz Hunan und Top 30 der überlegenen Spezialbranchen der Hunan-Landwirtschaft; Produkte wurden vom Zentrum für Produktqualität und -sicherheit des Landwirtschaftsministeriums in die erste nationale Modellreihe landwirtschaftlicher Verpackungskennzeichnungen aufgenommen; Xiangfeng-Marke Changsha-Grüntee · Xiangbolü Maojian gewann den Großen Goldpreis der 10. \"Zhonglü Cup\"-Auswahl.",
+        "zh": "荣获湖南省标杆龙头企业、湖南农业优势特色产业30强；产品被农业农村部产品质量安全中心收录为首批全国农产品包装标识典范；湘丰牌长沙绿茶•湘波绿毛尖荣获第十届“中绿杯”名优茶评选活动特金奖。"
       }
     },
     {
       "year": "2021",
-      "title": {
-        "en": "Mayor's Quality Award",
-        "ru": "Премия качества мэра",
-        "de": "Bürgermeister-Qualitätspreis",
-        "zh": "长沙市市长质量奖"
-      },
       "desc": {
-        "en": "Changsha Mayor Quality Award; flagship store in Xingsha officially opened.",
-        "ru": "Премия качества мэра Чанша.",
-        "de": "Bürgermeister-Qualitätspreis Changsha.",
-        "zh": "荣获长沙市市长质量奖；湘丰茶业星沙旗舰店天华北路旗舰店正式开业。"
+        "en": "Won the Changsha Mayor's Quality Award; Xiangfeng Tea's Xingsha flagship store (Tianhua North Road flagship) officially opened.",
+        "ru": "Удостоена премии мэра Чанши по качеству; официально открыт флагманский магазин Сянфэн в Синша (флагман на Северной ул. Тяньхуа).",
+        "de": "Gewann den Qualitätspreis des Bürgermeisters von Changsha; Xiangfeng Tees Xingsha-Flaggschiffstore (Flaggschiff Tianhua Nordstraße) eröffnete offiziell.",
+        "zh": "荣获长沙市市长质量奖；湘丰茶业星沙旗舰店（天华北路旗舰店）正式开业。"
       }
     },
     {
       "year": "2022",
-      "title": {
-        "en": "Dual Industrial Parks",
-        "ru": "Двойные промышленные парки",
-        "de": "Doppelte Industrieparks",
-        "zh": "双产业园投入运营"
-      },
       "desc": {
-        "en": "Zhangjiajie Sangzhi White Tea Industrial Park and Xiangfeng Innovation Industrial Park operational; National High-Quality Development Base for Agricultural International Trade.",
-        "ru": "Введены в эксплуатацию два промышленных парка.",
-        "de": "Zwei Industrieparks in Betrieb genommen.",
-        "zh": "张家界桑植白茶产业园投入运营；湘丰创新产业园投入运营；获认农业国际贸易高质量发展基地。"
+        "en": "Zhangjiajie Sangzhi White Tea Industrial Park put into operation; Xiangfeng Innovation Industrial Park put into operation; recognized as a High-Quality Development Base for Agricultural International Trade; won the China Tea Marketing Association 2022 Tea Industry Technology Innovation Benchmark Enterprise; won the Hunan Consumer Goods Industry \"Three Products\" Benchmark Enterprise; Hunan Xiangfeng Sangzhi White Tea Co., Ltd. won the China Tea Marketing Association 2022 White Tea Industry Leading Brand.",
+        "ru": "Введён в эксплуатацию индустриальный парк белого чая Санчжи Чжанцзяцзе; введён в эксплуатацию инновационный индустриальный парк Сянфэн; признана базой высококачественного развития международной сельскохозяйственной торговли; удостоена звания эталонного предприятия инноваций в чайной отрасли 2022 Китайской ассоциации сбыта чая; удостоена звания эталонного предприятия «трёх продуктов» потребительской промышленности провинции Хунань; Hunan Xiangfeng Sangzhi White Tea Co., Ltd. удостоена ведущей марки белого чая 2022 Китайской ассоциации сбыта чая.",
+        "de": "Der Industriepark für Weißen Tee Zhangjiajie Sangzhi ging in Betrieb; der Xiangfeng-Innovationsindustriepark ging in Betrieb; als Basis für die hochwertige Entwicklung des landwirtschaftlichen internationalen Handels anerkannt; gewann den Titel Benchmark-Unternehmen für Technologieinnovation in der Teebranche 2022 der China Tea Marketing Association; gewann den Titel Benchmark-Unternehmen der Konsumgüterindustrie \"Drei Produkte\" der Provinz Hunan; Hunan Xiangfeng Sangzhi White Tea Co., Ltd. gewann die führende Weißtee-Marke 2022 der China Tea Marketing Association.",
+        "zh": "张家界桑植白茶产业园投入运营；湘丰创新产业园投入运营；获认农业国际贸易高质量发展基地；荣获中国茶叶流通协会2022年度茶业科技创新标杆企业；荣获湖南省消费品工业“三品”标杆企业；湖南湘丰桑植白茶有限公司荣获中国茶叶流通协会2022白茶行业领军品牌。"
       }
     },
     {
       "year": "2023",
-      "title": {
-        "en": "Hunan Time-Honored Brand",
-        "ru": "Хунаньский старинный бренд",
-        "de": "Hunan altehrwürdige Marke",
-        "zh": "湖南老字号"
-      },
       "desc": {
-        "en": "Recognized as Ministry of Agriculture Informatization Demonstration Base and Hunan Time-Honored Brand.",
-        "ru": "Признание как демонстрационная база информатизации.",
-        "de": "Anerkennung als Informationsisierungs-Demonstrationsbasis.",
-        "zh": "农业农村部认定为2023年度农业农村信息化示范基地；荣认湖南老字号。"
+        "en": "Recognized by the Ministry of Agriculture and Rural Affairs as a 2023 Agricultural and Rural Informatization Demonstration Base; established the 2023 Changsha Expert Workstation; won the 2023 Social Responsibility Tea Enterprise and 2023 Key Tea Enterprise awards; recognized as a Hunan Time-Honored Brand.",
+        "ru": "Признана Министерством сельского хозяйства и сельских дел базой демонстрации информатизации сельского хозяйства 2023 года; создана рабочая станция экспертов Чанши 2023 года; удостоена наград «социально ответственное чайное предприятие 2023» и «ключевое чайное предприятие 2023»; признана старинным брендом Хунань.",
+        "de": "Vom Landwirtschaftsministerium als Demonstrationsbasis für Agrar- und Ländliche Informatisierung 2023 anerkannt; 2023 die Changsha-Expertenarbeitsstation eingerichtet; gewann die Auszeichnungen \"Sozial verantwortliches Teeunternehmen 2023\" und \"Schlüssel-Teeunternehmen 2023\"; als traditionsreiche Marke Hunan anerkannt.",
+        "zh": "农业农村部认定为2023年度农业农村信息化示范基地；获建2023年长沙市专家工作站；荣获2023年度社会责任茶企、2023年度重点茶企；荣认湖南老字号。"
       }
     },
     {
       "year": "2024",
-      "title": {
-        "en": "Tech Innovation Congress",
-        "ru": "Конгресс технологических инноваций",
-        "de": "Tech-Innovationskongress",
-        "zh": "首届科技创新大会"
-      },
       "desc": {
-        "en": "Xiangfeng Tea Germplasm Resource Innovation Team selected for Hunan Innovation Team; first Tech Innovation Congress successfully held.",
-        "ru": "Команда инноваций Сянфэн отобрана в инновационную команду Хунань.",
-        "de": "Das Xiangfeng-Teekeimplasma-Innovationsteam wurde für das Hunan-Innovationsteam ausgewählt.",
-        "zh": "湘丰茶种质资源开发创新团队入选湖南省企业科技创新创业团队；湘丰茶业集团首届科技创新大会胜利召开。"
+        "en": "The \"Xiangfeng Tea Germplasm Resource Development Innovation Team\" was selected for the Hunan Enterprise Technology Innovation and Entrepreneurship Team; the first Technology Innovation Conference of Xiangfeng Tea Group was successfully convened; participated in the National Quality Strong County Cultivation and Construction Exchange Promotion Meeting; completed the establishment of the joint venture Guizhou Xiangfeng Waterfall Tea Co., Ltd.; Xiangfeng Innovation Industrial Park was successfully built and put into use, fully building the Xiangfeng Global Tea Product R&D Application Center, and in cooperation with the MEE team of Hunan Agricultural University established the \"Tea Germplasm Resources and Resource Utilization Joint Research Center\"; in deep cooperation with Changsha Water Group, established Hunan Tingcha Culture Co., Ltd. to jointly develop a cold-brew tea series (including cold-brew tea bags, brewing water, etc.), fully entering the new-style tea drink — cold-brew tea market segment.",
+        "ru": "Команда разработки инноваций ресурсов чайного генофонда «Сянфэн» отобрана в команду технологических инноваций и предпринимательства предприятий провинции Хунань; успешно проведён первый съезд технологических инноваций группы Сянфэн; участие в общенациональном совещании по развитию «сильных уездов качества»; завершено создание совместного предприятия Guizhou Xiangfeng Waterfall Tea Co., Ltd.; инновационный индустриальный парк Сянфэн успешно построен и введён в эксплуатацию, формируется глобальный центр НИОКР и применения чайной продукции Сянфэн, совместно с командой MEE Хунаньского аграрного университета создан «Совместный исследовательский центр ресурсов чайного генофонда и их использования»; в глубоком сотрудничестве с Changsha Water Group учреждена Hunan Tingcha Culture Co., Ltd. для совместной разработки серии холодного заваривания чая (включая пакетики для холодного заваривания, воду для заваривания и т.д.), полный выход на рынок новых чайных напитков — холодного заваривания.",
+        "de": "Das \"Xiangfeng Tea Germplasm Resource Development Innovation Team\" wurde in das Hunan-Unternehmensteam für Technologieinnovation und Unternehmertum aufgenommen; der erste Technologieinnovationskongress der Xiangfeng Tea Group wurde erfolgreich abgehalten; Teilnahme an der landesweiten Konferenz zur Förderung \"qualitätsstarker Landkreise\"; Gründung des Joint Ventures Guizhou Xiangfeng Waterfall Tea Co., Ltd. abgeschlossen; der Xiangfeng-Innovationsindustriepark wurde erfolgreich fertiggestellt und in Betrieb genommen, Aufbau des globalen Xiangfeng-Forschungs- und Anwendungszentrums für Teeprodukte, und in Zusammenarbeit mit dem MEE-Team der Hunan Agricultural University wurde das \"Gemeinsame Forschungszentrum für Teegermplasm-Ressourcen und deren Nutzung\" gegründet; in tiefer Zusammenarbeit mit der Changsha Water Group wurde die Hunan Tingcha Culture Co., Ltd. gegründet, um gemeinsam eine Serie von Cold-Brew-Tee (einschließlich Cold-Brew-Teebeutel, Brühwasser usw.) zu entwickeln und vollständig in den Markt für neue Teegetränke — Cold-Brew-Tee — einzudringen.",
+        "zh": "“湘丰茶种质资源开发创新团队”入选湖南省企业科技创新创业团队；湘丰茶业集团首届科技创新大会胜利召开；参加全国质量强县培育建设交流推进会；完成合资公司——贵州湘丰瀑布茶业有限公司组建；湘丰创新产业园顺利建成并投入使用，全力打造湘丰全球茶品研发应用中心，并与湖南农业大学MEE团队合作组建《茶树种质资源与资源利用联合研究中心》；与长沙水业集团深度合作，组建湖南听茶文化有限公司，联合开发冷泡茶系列（包括冷泡茶包、泡茶水等），全面进军新式茶饮-冷泡茶市场领域。"
+      }
+    },
+    {
+      "year": "2025",
+      "desc": {
+        "en": "Xiangfeng Sangzhi White Tea became a designated supplier for the National Olympic Committee; Xiangfeng Global Tea Product R&D Application Center was rated as the \"2024 Changsha Enterprise R&D Center\"; won the \"2025 Tea Industry Transformation and Upgrade Backbone Enterprise\" and \"2025 Tea Industry Key Enterprise\" awards; the construction project of the Sangzhi White Tea High-Standard Smart Demonstration Tea Garden Base was officially launched; approved as the \"Changsha Green Tea Engineering Technology Innovation Center\".",
+        "ru": "Белый чай Санчжи Сянфэн стал отобранным поставщиком Национального олимпийского комитета; глобальный центр НИОКР и применения чайной продукции Сянфэн признан «Исследовательским центром предприятий Чанши 2024 года»; удостоен наград «ведущее предприятие трансформации и модернизации чайной отрасли 2025 года» и «ключевое предприятие чайной отрасли 2025 года»; официально запущен проект строительства базы высокостандартного умного демонстрационного чайного сада белого чая Санчжи; утверждён «Инновационный центр инженерных технологий зелёного чая Чанши».",
+        "de": "Xiangfeng Sangzhi White Tea wurde zum ausgewählten Lieferanten des Nationalen Olympischen Komitees; das globale Xiangfeng-Forschungs- und Anwendungszentrum für Teeprodukte wurde als \"Unternehmens-Forschungszentrum Changsha 2024\" eingestuft; gewann die Auszeichnungen \"Rückgratunternehmen für Transformation und Upgrade der Teebranche 2025\" und \"Schlüsselunternehmen der Teebranche 2025\"; das Bauprojekt der hochwertigen intelligenten Demonstrationsbasis für weiße Teegärten Sangzhi wurde offiziell gestartet; als \"Changsha-Innovationszentrum für Grüntee-Ingenieurtechnologie\" genehmigt.",
+        "zh": "湘丰桑植白茶成为国家奥林匹克选定供应商；湘丰全球茶品研发应用中心获评“2024年长沙市企业研发中心”；荣获“2025年度茶业转型升级骨干企业”，“2025年度茶业重点企业”；桑植白茶高标准智慧示范茶园基地建设项目正式启动；获批\"长沙市绿茶工程技术创新中心\"。"
+      }
+    },
+    {
+      "year": "2026",
+      "desc": {
+        "en": "Hunan Xiangfeng Sangzhi White Tea Co., Ltd. led the formation of the Sangzhi White Tea Industry Development Consortium; Professor Zhao Jian, the group's chief scientist, was rated as a Changsha Class B High-Level Talent.",
+        "ru": "Hunan Xiangfeng Sangzhi White Tea Co., Ltd. выступила инициатором создания объединения развития индустрии белого чая Санчжи; главный учёный группы профессор Чжао Цзянь признан талантом высокого уровня класса B города Чанша.",
+        "de": "Die Hunan Xiangfeng Sangzhi White Tea Co., Ltd. leitete die Bildung des Konsortiums zur Entwicklung der Weißteeindustrie Sangzhi; Professor Zhao Jian, leitender Wissenschaftler der Gruppe, wurde als Changsha High-Level-Talent der Klasse B eingestuft.",
+        "zh": "湘丰桑植白茶公司牵头组建桑植白茶产业发展联合体；​集团首席科学家赵剑教授获评长沙市B类高层次人才。"
       }
     }
   ],
@@ -595,7 +505,7 @@
     }
   ],
   "inquiry": {
-    "phone": "+86-731-84652476",
+    "phone": "400-059-8108",
     "email": "admin@xf-tea.com"
   },
   "certificates": [
@@ -767,5 +677,2088 @@
         "zh": "自 2018 年获得认证"
       }
     }
-  ]
+  ],
+  "products": {
+    "items": [
+      {
+        "category": "green",
+        "name": "Gunpowder 3505 A05",
+        "nameCN": "珠茶 3505 A05",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Gunpowder 3505 A05",
+        "nameDE": "Gunpowder 3505 A05"
+      },
+      {
+        "category": "green",
+        "name": "Gunpowder 3505AAA",
+        "nameCN": "珠茶 3505AAA",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Gunpowder 3505AAA",
+        "nameDE": "Gunpowder 3505AAA"
+      },
+      {
+        "category": "green",
+        "name": "Gunpowder 3505AA",
+        "nameCN": "珠茶 3505AA",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Gunpowder 3505AA",
+        "nameDE": "Gunpowder 3505AA"
+      },
+      {
+        "category": "green",
+        "name": "Gunpowder 3505A",
+        "nameCN": "珠茶 3505A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Gunpowder 3505A",
+        "nameDE": "Gunpowder 3505A"
+      },
+      {
+        "category": "green",
+        "name": "Gunpowder 3505B",
+        "nameCN": "珠茶 3505B",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Gunpowder 3505B",
+        "nameDE": "Gunpowder 3505B"
+      },
+      {
+        "category": "green",
+        "name": "Gunpowder 9372",
+        "nameCN": "珠茶 9372",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Gunpowder 9372",
+        "nameDE": "Gunpowder 9372"
+      },
+      {
+        "category": "green",
+        "name": "Gunpowder 9373",
+        "nameCN": "珠茶 9373",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/7-9373/6-9373-1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Gunpowder 9373",
+        "nameDE": "Gunpowder 9373"
+      },
+      {
+        "category": "green",
+        "name": "Gunpowder 9374",
+        "nameCN": "珠茶 9374",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/8-9374/7-9374-1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Gunpowder 9374",
+        "nameDE": "Gunpowder 9374"
+      },
+      {
+        "category": "green",
+        "name": "Gunpowder 9375",
+        "nameCN": "珠茶 9375",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/9-9375/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E4%BD%8E%E6%A1%A3%E7%8F%A0%E8%8C%B6-1_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Gunpowder 9375",
+        "nameDE": "Gunpowder 9375"
+      },
+      {
+        "category": "green",
+        "name": "Gunpowder 9501",
+        "nameCN": "珠茶 9501",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/10-9501/8-9501-1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Gunpowder 9501",
+        "nameDE": "Gunpowder 9501"
+      },
+      {
+        "category": "green",
+        "name": "Gunpowder 9502",
+        "nameCN": "珠茶 9502",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/11-9502/9-9502-1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Gunpowder 9502",
+        "nameDE": "Gunpowder 9502"
+      },
+      {
+        "category": "green",
+        "name": "Chummee 41022AAA",
+        "nameCN": "眉茶 41022AAA",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-41022-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Chummee 41022AAA",
+        "nameDE": "Chummee 41022AAA"
+      },
+      {
+        "category": "green",
+        "name": "Chummee 41022AA",
+        "nameCN": "眉茶 41022AA",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-41022-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Chummee 41022AA",
+        "nameDE": "Chummee 41022AA"
+      },
+      {
+        "category": "green",
+        "name": "Chummee 41022A",
+        "nameCN": "眉茶 41022A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-41022-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Chummee 41022A",
+        "nameDE": "Chummee 41022A"
+      },
+      {
+        "category": "green",
+        "name": "Chummee 9371AA",
+        "nameCN": "眉茶 9371AA",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea/2%E7%9C%89%E8%8C%B6Chummee/4-9371AA/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-9371-2_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Chummee 9371AA",
+        "nameDE": "Chummee 9371AA"
+      },
+      {
+        "category": "green",
+        "name": "Chummee 9371A",
+        "nameCN": "眉茶 9371A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea/2%E7%9C%89%E8%8C%B6Chummee/5-9371A/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-9371-4_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Chummee 9371A",
+        "nameDE": "Chummee 9371A"
+      },
+      {
+        "category": "green",
+        "name": "Chummee 9370",
+        "nameCN": "眉茶 9370",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea/2%E7%9C%89%E8%8C%B6Chummee/6-9370/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-9371-9_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Chummee 9370",
+        "nameDE": "Chummee 9370"
+      },
+      {
+        "category": "green",
+        "name": "Chummee 9369",
+        "nameCN": "眉茶 9369",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea/2%E7%9C%89%E8%8C%B6Chummee/7-9369/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-9369-1_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Chummee 9369",
+        "nameDE": "Chummee 9369"
+      },
+      {
+        "category": "green",
+        "name": "Chummee 9368",
+        "nameCN": "眉茶 9368",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea/2%E7%9C%89%E8%8C%B6Chummee/8-9368/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-9369-2_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Chummee 9368",
+        "nameDE": "Chummee 9368"
+      },
+      {
+        "category": "green",
+        "name": "Chummee 9367",
+        "nameCN": "眉茶 9367",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea/2%E7%9C%89%E8%8C%B6Chummee/9-9367/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E4%BD%8E%E6%A1%A3%E7%9C%89%E8%8C%B6-2_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Chummee 9367",
+        "nameDE": "Chummee 9367"
+      },
+      {
+        "category": "green",
+        "name": "Chummee 9366",
+        "nameCN": "眉茶 9366",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea/2%E7%9C%89%E8%8C%B6Chummee/10-9366/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E4%BD%8E%E6%A1%A3%E7%9C%89%E8%8C%B6-9_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Chummee 9366",
+        "nameDE": "Chummee 9366"
+      },
+      {
+        "category": "green",
+        "name": "Chummee 3010",
+        "nameCN": "眉茶 3010",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea/2%E7%9C%89%E8%8C%B6Chummee/11-3010/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E4%BD%8E%E6%A1%A3%E7%9C%89%E8%8C%B6-10_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Chummee 3010",
+        "nameDE": "Chummee 3010"
+      },
+      {
+        "category": "green",
+        "name": "Chummee 3008",
+        "nameCN": "眉茶 3008",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea/2%E7%9C%89%E8%8C%B6Chummee/12-3008/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E4%BD%8E%E6%A1%A3%E7%9C%89%E8%8C%B6-1_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Chummee 3008",
+        "nameDE": "Chummee 3008"
+      },
+      {
+        "category": "green",
+        "name": "XIU MEI A",
+        "nameCN": "秀眉A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea/3%E7%A7%80%E7%9C%89XIU-MEI/1-XIU-MEI-A/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E7%A7%80%E7%9C%89-1_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "XIU MEI A",
+        "nameDE": "XIU MEI A"
+      },
+      {
+        "category": "green",
+        "name": "XIU MEI",
+        "nameCN": "秀眉",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea/3%E7%A7%80%E7%9C%89XIU-MEI/2-XIU-MEI/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E7%A7%80%E7%9C%89-2_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "XIU MEI",
+        "nameDE": "XIU MEI"
+      },
+      {
+        "category": "green",
+        "name": "Green Snail 3A",
+        "nameCN": "绿螺3A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea/4%E7%BB%BF%E8%9E%BAGreen-Snail/1-Green-Snail-3A/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E7%BB%BF%E8%9E%BA-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU"
+        ],
+        "nameRU": "Green Snail 3A",
+        "nameDE": "Green Snail 3A"
+      },
+      {
+        "category": "green",
+        "name": "Green Snail 2A",
+        "nameCN": "绿螺2A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea/4%E7%BB%BF%E8%9E%BAGreen-Snail/2-Green-Snail-2A/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E7%BB%BF%E8%9E%BA-2_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU"
+        ],
+        "nameRU": "Green Snail 2A",
+        "nameDE": "Green Snail 2A"
+      },
+      {
+        "category": "green",
+        "name": "Green Snail A",
+        "nameCN": "绿螺A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea/4%E7%BB%BF%E8%9E%BAGreen-Snail/3-Green-Snail-A/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E7%BB%BF%E8%9E%BA-3_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU"
+        ],
+        "nameRU": "Green Snail A",
+        "nameDE": "Green Snail A"
+      },
+      {
+        "category": "green",
+        "name": "Green Tea Fannings 3A",
+        "nameCN": "绿碎3A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/5%E7%BB%BF%E7%A2%8EGreen-Tea-Fannings/1Green-Tea-Fannings-3A/10-Green-Tea-Fannings-3A-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Green Tea Fannings 3A",
+        "nameDE": "Green Tea Fannings 3A"
+      },
+      {
+        "category": "green",
+        "name": "Green Tea Fannings 2A",
+        "nameCN": "绿碎2A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/5%E7%BB%BF%E7%A2%8EGreen-Tea-Fannings/2-Green-Tea-Fannings-2A/11-Green-Tea-Fannings-2A-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Green Tea Fannings 2A",
+        "nameDE": "Green Tea Fannings 2A"
+      },
+      {
+        "category": "green",
+        "name": "Green Tea Fannings 2A",
+        "nameCN": "绿碎2A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/5%E7%BB%BF%E7%A2%8EGreen-Tea-Fannings/3-Green-Tea-Fannings-2A/12-Green-Tea-Fannings-2A-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Green Tea Fannings 2A",
+        "nameDE": "Green Tea Fannings 2A"
+      },
+      {
+        "category": "green",
+        "name": "Green Tea Fannings",
+        "nameCN": "绿碎",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/5%E7%BB%BF%E7%A2%8EGreen-Tea-Fannings/4-Green-Tea-Fannings/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E7%BB%BF%E7%A2%8E-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Green Tea Fannings",
+        "nameDE": "Green Tea Fannings"
+      },
+      {
+        "category": "green",
+        "name": "Green Tea Fannings",
+        "nameCN": "绿碎",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/5%E7%BB%BF%E7%A2%8EGreen-Tea-Fannings/5-Green-Tea-Fannings/13-Green-Tea-Fannings-2-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Green Tea Fannings",
+        "nameDE": "Green Tea Fannings"
+      },
+      {
+        "category": "green",
+        "name": "WULU AAA",
+        "nameCN": "香茶AAA",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/6%E9%A6%99%E8%8C%B6WULU/1-WULU-AAA/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E9%A6%99%E8%8C%B6-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU"
+        ],
+        "nameRU": "WULU AAA",
+        "nameDE": "WULU AAA"
+      },
+      {
+        "category": "green",
+        "name": "WULU AA",
+        "nameCN": "香茶AA",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/6%E9%A6%99%E8%8C%B6WULU/2-WULU-AA/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E9%A6%99%E8%8C%B6-2_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU"
+        ],
+        "nameRU": "WULU AA",
+        "nameDE": "WULU AA"
+      },
+      {
+        "category": "green",
+        "name": "WULU",
+        "nameCN": "香茶",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/6%E9%A6%99%E8%8C%B6WULU/3-WULU/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E9%A6%99%E8%8C%B6-3_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU"
+        ],
+        "nameRU": "WULU",
+        "nameDE": "WULU"
+      },
+      {
+        "category": "green",
+        "name": "Sencha 3A",
+        "nameCN": "蒸青3A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/7%E8%92%B8%E9%9D%92Sencha/1Sencha-3A/14-Sencha-3A-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Sencha 3A",
+        "nameDE": "Sencha 3A"
+      },
+      {
+        "category": "green",
+        "name": "Sencha 3A",
+        "nameCN": "蒸青3A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/7%E8%92%B8%E9%9D%92Sencha/2-Sencha-3A/15-Sencha-3A-1-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Sencha 3A",
+        "nameDE": "Sencha 3A"
+      },
+      {
+        "category": "green",
+        "name": "Sencha 2A",
+        "nameCN": "蒸青2A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/7%E8%92%B8%E9%9D%92Sencha/3-Sencha-2A/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E8%92%B8%E9%9D%92-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Sencha 2A",
+        "nameDE": "Sencha 2A"
+      },
+      {
+        "category": "green",
+        "name": "Sencha 2A",
+        "nameCN": "蒸青2A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/7%E8%92%B8%E9%9D%92Sencha/4-Sencha-2A/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E8%92%B8%E9%9D%92-4_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Sencha 2A",
+        "nameDE": "Sencha 2A"
+      },
+      {
+        "category": "green",
+        "name": "Sencha A",
+        "nameCN": "蒸青A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/7%E8%92%B8%E9%9D%92Sencha/5-Sencha-A/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E8%92%B8%E9%9D%92-2_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Sencha A",
+        "nameDE": "Sencha A"
+      },
+      {
+        "category": "green",
+        "name": "Sencha",
+        "nameCN": "蒸青",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/7%E8%92%B8%E9%9D%92Sencha/6-Sencha/15-Sencha-3A-2-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Sencha",
+        "nameDE": "Sencha"
+      },
+      {
+        "category": "green",
+        "name": "Premium Famous Green Teas Maofeng No.1",
+        "nameCN": "名优绿茶 毛峰1号",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/8%E5%90%8D%E4%BC%98%E7%BB%BF%E8%8C%B6Premium-Famous-Green-Teas/1-Maofeng-No.1/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E5%90%8D%E4%BC%98%E7%BB%BF%E8%8C%B6-1_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Premium Famous Green Teas Maofeng No.1",
+        "nameDE": "Premium Famous Green Teas Maofeng No.1"
+      },
+      {
+        "category": "green",
+        "name": "Premium Famous Green Teas Xiangxi Maojian A",
+        "nameCN": "名优绿茶 湘西毛尖单芽",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/8%E5%90%8D%E4%BC%98%E7%BB%BF%E8%8C%B6Premium-Famous-Green-Teas/2-Xiangxi-Maojian-A/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E5%90%8D%E4%BC%98%E7%BB%BF%E8%8C%B6-3_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Premium Famous Green Teas Xiangxi Maojian A",
+        "nameDE": "Premium Famous Green Teas Xiangxi Maojian A"
+      },
+      {
+        "category": "green",
+        "name": "Premium Famous Green Teas Xiangxi Maojian",
+        "nameCN": "名优绿茶 湘西毛尖一芽一叶",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/8%E5%90%8D%E4%BC%98%E7%BB%BF%E8%8C%B6Premium-Famous-Green-Teas/3-Xiangxi-Maojian/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E5%90%8D%E4%BC%98%E7%BB%BF%E8%8C%B6-2_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Premium Famous Green Teas Xiangxi Maojian",
+        "nameDE": "Premium Famous Green Teas Xiangxi Maojian"
+      },
+      {
+        "category": "green",
+        "name": "Premium Famous Green Teas Luosi Maojian",
+        "nameCN": "名优绿茶 螺丝毛尖",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/8%E5%90%8D%E4%BC%98%E7%BB%BF%E8%8C%B6Premium-Famous-Green-Teas/4-Luosi-Maojian/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E5%90%8D%E4%BC%98%E7%BB%BF%E8%8C%B6-4_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Premium Famous Green Teas Luosi Maojian",
+        "nameDE": "Premium Famous Green Teas Luosi Maojian"
+      },
+      {
+        "category": "green",
+        "name": "Premium Famous Green Teas Maojian",
+        "nameCN": "名优绿茶 毛尖",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/8%E5%90%8D%E4%BC%98%E7%BB%BF%E8%8C%B6Premium-Famous-Green-Teas/5-Maojian/16-Maojian-1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Premium Famous Green Teas Maojian",
+        "nameDE": "Premium Famous Green Teas Maojian"
+      },
+      {
+        "category": "green",
+        "name": "Premium Famous Green Teas Anji White Tea",
+        "nameCN": "名优绿茶 安吉白茶",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/8%E5%90%8D%E4%BC%98%E7%BB%BF%E8%8C%B6Premium-Famous-Green-Teas/6-Anji-White-Tea/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E5%90%8D%E4%BC%98%E7%BB%BF%E8%8C%B6-7_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Premium Famous Green Teas Anji White Tea",
+        "nameDE": "Premium Famous Green Teas Anji White Tea"
+      },
+      {
+        "category": "green",
+        "name": "Premium Famous Green Teas Golden Tea",
+        "nameCN": "名优绿茶 黄金茶",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/8%E5%90%8D%E4%BC%98%E7%BB%BF%E8%8C%B6Premium-Famous-Green-Teas/7-Golden-Tea/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E5%90%8D%E4%BC%98%E7%BB%BF%E8%8C%B6-6_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Premium Famous Green Teas Golden Tea",
+        "nameDE": "Premium Famous Green Teas Golden Tea"
+      },
+      {
+        "category": "green",
+        "name": "Premium Famous Green Teas Longjing AA",
+        "nameCN": "名优绿茶 龙井特级",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/8%E5%90%8D%E4%BC%98%E7%BB%BF%E8%8C%B6Premium-Famous-Green-Teas/8-Longjing-AA/17-Longjing-AA-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU"
+        ],
+        "nameRU": "Premium Famous Green Teas Longjing AA",
+        "nameDE": "Premium Famous Green Teas Longjing AA"
+      },
+      {
+        "category": "green",
+        "name": "Premium Famous Green Teas Longjing A",
+        "nameCN": "名优绿茶 龙井一级",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/8%E5%90%8D%E4%BC%98%E7%BB%BF%E8%8C%B6Premium-Famous-Green-Teas/9-Longjing-A/18-Longjing-A-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU"
+        ],
+        "nameRU": "Premium Famous Green Teas Longjing A",
+        "nameDE": "Premium Famous Green Teas Longjing A"
+      },
+      {
+        "category": "green",
+        "name": "Premium Famous Green Teas Longjing",
+        "nameCN": "名优绿茶 龙井",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/8%E5%90%8D%E4%BC%98%E7%BB%BF%E8%8C%B6Premium-Famous-Green-Teas/10-Longjing/19-Longjing-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU"
+        ],
+        "nameRU": "Premium Famous Green Teas Longjing",
+        "nameDE": "Premium Famous Green Teas Longjing"
+      },
+      {
+        "category": "green",
+        "name": "others Xiao Maojian No.1",
+        "nameCN": "其他 小毛尖1号",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/9%E5%85%B6%E4%BB%96others/1-Xiao-Maojian-No.1/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E8%8C%B6%E5%9D%AF-%E5%A4%A7%E5%8F%B6%E7%A7%8D-1_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "others Xiao Maojian No.1",
+        "nameDE": "others Xiao Maojian No.1"
+      },
+      {
+        "category": "green",
+        "name": "others Stir-fried Green Tea Super Premium",
+        "nameCN": "其他 炒绿特优级",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/9%E5%85%B6%E4%BB%96others/2-Stir-fried-Green-Tea-Super-Premium/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E8%8C%B6%E5%9D%AF-%E5%A4%A7%E5%8F%B6%E7%A7%8D-2_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "others Stir-fried Green Tea Super Premium",
+        "nameDE": "others Stir-fried Green Tea Super Premium"
+      },
+      {
+        "category": "green",
+        "name": "others Stir-fried Green Tea A",
+        "nameCN": "其他 炒绿A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/9%E5%85%B6%E4%BB%96others/3-Stir-fried-Green-Tea-A/20-Stir-fried-Green-Tea-A-1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "others Stir-fried Green Tea A",
+        "nameDE": "others Stir-fried Green Tea A"
+      },
+      {
+        "category": "green",
+        "name": "others Yunnan Baked Xiao Maojian",
+        "nameCN": "其他 云南烘青小毛尖",
+        "origin": "云南",
+        "originCN": "云南",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/9%E5%85%B6%E4%BB%96others/4-Yunnan-Baked-Xiao-Maojian/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E8%8C%B6%E5%9D%AF-%E5%A4%A7%E5%8F%B6%E7%A7%8D-4_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "others Yunnan Baked Xiao Maojian",
+        "nameDE": "others Yunnan Baked Xiao Maojian"
+      },
+      {
+        "category": "green",
+        "name": "others Yunnan Straight-Leaf Green Tea",
+        "nameCN": "其他 云南直条",
+        "origin": "云南",
+        "originCN": "云南",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/9%E5%85%B6%E4%BB%96others/5-Yunnan-Straight-Leaf-Green-Tea/21-Yunnan-Straight-Leaf-Green-Tea-1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "others Yunnan Straight-Leaf Green Tea",
+        "nameDE": "others Yunnan Straight-Leaf Green Tea"
+      },
+      {
+        "category": "green",
+        "name": "others Yunnan Straight-Leaf Green Tea Grade 1",
+        "nameCN": "其他 云南直条一级",
+        "origin": "云南",
+        "originCN": "云南",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/9%E5%85%B6%E4%BB%96others/6-Yunnan-Straight-Leaf-Green-Tea-Grade-1/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E8%8C%B6%E5%9D%AF-%E5%A4%A7%E5%8F%B6%E7%A7%8D-7_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "others Yunnan Straight-Leaf Green Tea Grade 1",
+        "nameDE": "others Yunnan Straight-Leaf Green Tea Grade 1"
+      },
+      {
+        "category": "green",
+        "name": "others 8810",
+        "nameCN": "其他 8810",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/9%E5%85%B6%E4%BB%96others/7-8810/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E8%8C%B6%E5%9D%AF-%E5%A4%A7%E5%8F%B6%E7%A7%8D-6_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "others 8810",
+        "nameDE": "others 8810"
+      },
+      {
+        "category": "green",
+        "name": "others 4011",
+        "nameCN": "其他 4011",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/9%E5%85%B6%E4%BB%96others/1-Xiao-Maojian-No.1/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-%E8%8C%B6%E5%9D%AF-%E5%A4%A7%E5%8F%B6%E7%A7%8D-1_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "others 4011",
+        "nameDE": "others 4011"
+      },
+      {
+        "category": "green",
+        "name": "Matcha 5A",
+        "nameCN": "抹茶5A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/10%E6%8A%B9%E8%8C%B6Matcha/39-Matcha-5A-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Matcha 5A",
+        "nameDE": "Matcha 5A"
+      },
+      {
+        "category": "green",
+        "name": "Matcha 4A",
+        "nameCN": "抹茶4A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/10%E6%8A%B9%E8%8C%B6Matcha/40-Matcha-4A-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Matcha 4A",
+        "nameDE": "Matcha 4A"
+      },
+      {
+        "category": "green",
+        "name": "Matcha 3A",
+        "nameCN": "抹茶3A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/10%E6%8A%B9%E8%8C%B6Matcha/41-Matcha-3A-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Matcha 3A",
+        "nameDE": "Matcha 3A"
+      },
+      {
+        "category": "green",
+        "name": "Matcha A",
+        "nameCN": "抹茶A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Green%20tea%202/10%E6%8A%B9%E8%8C%B6Matcha/42-Matcha-A-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Matcha A",
+        "nameDE": "Matcha A"
+      },
+      {
+        "category": "black",
+        "name": "Black Tea Fannings 2A",
+        "nameCN": "红碎2A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BA%A2%E8%8C%B6-%E5%A4%A7%E5%8F%B6%E7%BA%A2%E7%A2%8E1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Black Tea Fannings 2A",
+        "nameDE": "Black Tea Fannings 2A"
+      },
+      {
+        "category": "black",
+        "name": "Black Tea Fannings A",
+        "nameCN": "红碎A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BA%A2%E8%8C%B6-%E5%A4%A7%E5%8F%B6%E7%BA%A2%E7%A2%8E1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Black Tea Fannings A",
+        "nameDE": "Black Tea Fannings A"
+      },
+      {
+        "category": "black",
+        "name": "Black Tea Fannings A",
+        "nameCN": "红碎A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BA%A2%E8%8C%B6-%E5%A4%A7%E5%8F%B6%E7%BA%A2%E7%A2%8E1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Black Tea Fannings A",
+        "nameDE": "Black Tea Fannings A"
+      },
+      {
+        "category": "black",
+        "name": "Black Tea Fannings",
+        "nameCN": "红碎",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BA%A2%E8%8C%B6-%E5%A4%A7%E5%8F%B6%E7%BA%A2%E7%A2%8E1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Black Tea Fannings",
+        "nameDE": "Black Tea Fannings"
+      },
+      {
+        "category": "black",
+        "name": "Black Tea Fannings",
+        "nameCN": "红碎",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BA%A2%E8%8C%B6-%E5%A4%A7%E5%8F%B6%E7%BA%A2%E7%A2%8E1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Black Tea Fannings",
+        "nameDE": "Black Tea Fannings"
+      },
+      {
+        "category": "black",
+        "name": "Black Tea Fannings Black Tea CTC",
+        "nameCN": "红碎 红CTC",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Black%20tea/1%E7%BA%A2%E7%A2%8EBlack-Tea-Fannings/6-Black-Tea-CTC/26-Black-Tea-CTC-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Black Tea Fannings Black Tea CTC",
+        "nameDE": "Black Tea Fannings Black Tea CTC"
+      },
+      {
+        "category": "black",
+        "name": "Black Tea Fannings Black Tea CTC",
+        "nameCN": "红碎 红CTC",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Black%20tea/1%E7%BA%A2%E7%A2%8EBlack-Tea-Fannings/7-Black-Tea-CTC/27-Black-Tea-CTC-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Black Tea Fannings Black Tea CTC",
+        "nameDE": "Black Tea Fannings Black Tea CTC"
+      },
+      {
+        "category": "black",
+        "name": "Black Tea Premium Dian Hong Black Tea",
+        "nameCN": "红条茶 滇红特级",
+        "origin": "云南",
+        "originCN": "云南",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Black%20tea/2%E7%BA%A2%E6%9D%A1%E8%8C%B6Black-Tea/1-Premium-Dian-Hong-Black-Tea/%E5%A4%96%E8%B4%B8-%E7%BA%A2%E8%8C%B6-%E5%A4%A7%E5%8F%B6%E7%BA%A2%E6%9D%A11_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Black Tea Premium Dian Hong Black Tea",
+        "nameDE": "Black Tea Premium Dian Hong Black Tea"
+      },
+      {
+        "category": "black",
+        "name": "Black Tea OP",
+        "nameCN": "红条茶 红OP",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Black%20tea/2%E7%BA%A2%E6%9D%A1%E8%8C%B6Black-Tea/1-Premium-Dian-Hong-Black-Tea/%E5%A4%96%E8%B4%B8-%E7%BA%A2%E8%8C%B6-%E5%A4%A7%E5%8F%B6%E7%BA%A2%E6%9D%A11_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Black Tea OP",
+        "nameDE": "Black Tea OP"
+      },
+      {
+        "category": "black",
+        "name": "Black Tea Grade 5",
+        "nameCN": "红条茶 红茶五级",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Black%20tea/2%E7%BA%A2%E6%9D%A1%E8%8C%B6Black-Tea/3-Black-Tea-Grade-5/29-Black-Tea-Grade-5-1-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Black Tea Grade 5",
+        "nameDE": "Black Tea Grade 5"
+      },
+      {
+        "category": "black",
+        "name": "Black Tea Grade 4",
+        "nameCN": "红条茶 红茶四级",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Black%20tea/2%E7%BA%A2%E6%9D%A1%E8%8C%B6Black-Tea/4-Black-Tea-Grade-4/%E5%A4%96%E8%B4%B8-%E7%BA%A2%E8%8C%B6-%E5%A4%A7%E5%8F%B6%E7%BA%A2%E6%9D%A13_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Black Tea Grade 4",
+        "nameDE": "Black Tea Grade 4"
+      },
+      {
+        "category": "black",
+        "name": "Black Tea Grade 3",
+        "nameCN": "红条茶 红茶三级",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Black%20tea/2%E7%BA%A2%E6%9D%A1%E8%8C%B6Black-Tea/5-Black-Tea-Grade-3/%E5%A4%96%E8%B4%B8-%E7%BA%A2%E8%8C%B6-%E5%A4%A7%E5%8F%B6%E7%BA%A2%E6%9D%A14_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Black Tea Grade 3",
+        "nameDE": "Black Tea Grade 3"
+      },
+      {
+        "category": "black",
+        "name": "Black Tea Grade 2",
+        "nameCN": "红条茶 红茶二级",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Black%20tea/2%E7%BA%A2%E6%9D%A1%E8%8C%B6Black-Tea/6-Black-Tea-Grade-2/29-Black-Tea-Grade-5-2-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Black Tea Grade 2",
+        "nameDE": "Black Tea Grade 2"
+      },
+      {
+        "category": "black",
+        "name": "Black Tea Grade 1",
+        "nameCN": "红条茶 红茶一级",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Black%20tea/2%E7%BA%A2%E6%9D%A1%E8%8C%B6Black-Tea/7-Black-Tea-Grade-1/%E5%A4%96%E8%B4%B8-%E7%BA%A2%E8%8C%B6-%E5%A4%A7%E5%8F%B6%E7%BA%A2%E6%9D%A15_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Black Tea Grade 1",
+        "nameDE": "Black Tea Grade 1"
+      },
+      {
+        "category": "black",
+        "name": "Black Tea Grade 1",
+        "nameCN": "红条茶 红茶一级",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Black%20tea/2%E7%BA%A2%E6%9D%A1%E8%8C%B6Black-Tea/8-Black-Tea-Grade-1/%E5%A4%96%E8%B4%B8-%E7%BA%A2%E8%8C%B6-%E5%A4%A7%E5%8F%B6%E7%BA%A2%E6%9D%A12_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Black Tea Grade 1",
+        "nameDE": "Black Tea Grade 1"
+      },
+      {
+        "category": "black",
+        "name": "Premium Famous Black Teas Red Maofeng",
+        "nameCN": "名优红茶 红毛峰",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Black%20tea/3%E5%90%8D%E4%BC%98%E7%BA%A2%E8%8C%B6Premium-Famous-Black-Teas/1-Red-Maofeng/%E5%A4%96%E8%B4%B8-%E7%BA%A2%E8%8C%B6-%E5%90%8D%E4%BC%98%E8%8C%B61_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU"
+        ],
+        "nameRU": "Premium Famous Black Teas Red Maofeng",
+        "nameDE": "Premium Famous Black Teas Red Maofeng"
+      },
+      {
+        "category": "black",
+        "name": "Premium Famous Black Teas Golden Needle Black Tea",
+        "nameCN": "名优红茶 松针",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Black%20tea/3%E5%90%8D%E4%BC%98%E7%BA%A2%E8%8C%B6Premium-Famous-Black-Teas/2-Golden-Needle-Black-Tea/%E5%A4%96%E8%B4%B8-%E7%BA%A2%E8%8C%B6-%E5%90%8D%E4%BC%98%E8%8C%B62_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Premium Famous Black Teas Golden Needle Black Tea",
+        "nameDE": "Premium Famous Black Teas Golden Needle Black Tea"
+      },
+      {
+        "category": "black",
+        "name": "Premium Famous Black Teas Floral Souchong",
+        "nameCN": "名优红茶 花香小种",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Black%20tea/3%E5%90%8D%E4%BC%98%E7%BA%A2%E8%8C%B6Premium-Famous-Black-Teas/3-Floral-Souchong/%E5%A4%96%E8%B4%B8-%E7%BA%A2%E8%8C%B6-%E5%90%8D%E4%BC%98%E8%8C%B63_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Premium Famous Black Teas Floral Souchong",
+        "nameDE": "Premium Famous Black Teas Floral Souchong"
+      },
+      {
+        "category": "black",
+        "name": "Premium Famous Black Teas Golden Peony No.1",
+        "nameCN": "名优红茶 金牡丹1号",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Black%20tea/3%E5%90%8D%E4%BC%98%E7%BA%A2%E8%8C%B6Premium-Famous-Black-Teas/4-Golden-Peony-No.1/%E5%A4%96%E8%B4%B8-%E7%BA%A2%E8%8C%B6-%E5%90%8D%E4%BC%98%E8%8C%B64_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Premium Famous Black Teas Golden Peony No.1",
+        "nameDE": "Premium Famous Black Teas Golden Peony No.1"
+      },
+      {
+        "category": "dark",
+        "name": "Pu'er Tea Fannings",
+        "nameCN": "普洱碎",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Dark%20tea/1-%E7%86%9F%E7%A2%8E%E7%9B%AE%E8%8C%B6(%E6%99%AE%E6%B4%B1%E7%A2%8E)%EF%BC%9APu%E2%80%99er-Tea-Fannings/%E5%A4%96%E8%B4%B8-%E5%9B%BD%E6%A0%87-%E9%BB%91%E8%8C%B6-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Pu'er Tea Fannings",
+        "nameDE": "Pu'er Tea Fannings"
+      },
+      {
+        "category": "dark",
+        "name": "Fermented Pu'er",
+        "nameCN": "熟普",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Dark%20tea/2-%E7%86%9F%E6%99%AE-Fermented-Pu%E2%80%99er/%E5%A4%96%E8%B4%B8-%E5%9B%BD%E6%A0%87-%E9%BB%91%E8%8C%B6-3_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Fermented Pu'er",
+        "nameDE": "Fermented Pu'er"
+      },
+      {
+        "category": "dark",
+        "name": "Tea Fossil",
+        "nameCN": "茶化石",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Dark%20tea/3-%E8%8C%B6%E5%8C%96%E7%9F%B3Tea-Fossil/%E5%A4%96%E8%B4%B8-%E5%9B%BD%E6%A0%87-%E9%BB%91%E8%8C%B6-4_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Tea Fossil",
+        "nameDE": "Tea Fossil"
+      },
+      {
+        "category": "dark",
+        "name": "Pu'er Tea Cakes Pu'er Cake 1",
+        "nameCN": "普洱饼1号",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Dark%20tea/4-%E6%99%AE%E6%B4%B1%E9%A5%BC%EF%BC%9APu%E2%80%99er-Tea-Cakes/%E6%99%AE%E6%B4%B1%E9%A5%BC-1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Pu'er Tea Cakes Pu'er Cake 1",
+        "nameDE": "Pu'er Tea Cakes Pu'er Cake 1"
+      },
+      {
+        "category": "dark",
+        "name": "Pu'er Tea Cakes Pu'er Cake 2",
+        "nameCN": "普洱饼2号",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Dark%20tea/4-%E6%99%AE%E6%B4%B1%E9%A5%BC%EF%BC%9APu%E2%80%99er-Tea-Cakes/%E6%99%AE%E6%B4%B1%E9%A5%BC-2.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Pu'er Tea Cakes Pu'er Cake 2",
+        "nameDE": "Pu'er Tea Cakes Pu'er Cake 2"
+      },
+      {
+        "category": "dark",
+        "name": "Pu'er Tea Cakes Pu'er Cake 3",
+        "nameCN": "普洱饼3号",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Dark%20tea/4-%E6%99%AE%E6%B4%B1%E9%A5%BC%EF%BC%9APu%E2%80%99er-Tea-Cakes/%E6%99%AE%E6%B4%B1%E9%A5%BC-3.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Pu'er Tea Cakes Pu'er Cake 3",
+        "nameDE": "Pu'er Tea Cakes Pu'er Cake 3"
+      },
+      {
+        "category": "white",
+        "name": "Silver Needle AA",
+        "nameCN": "白毫银针AA",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E5%9B%BD%E6%A0%87-%E7%99%BD%E6%AF%AB%E9%93%B6%E9%92%88-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Silver Needle AA",
+        "nameDE": "Silver Needle AA"
+      },
+      {
+        "category": "white",
+        "name": "Silver Needle A",
+        "nameCN": "白毫银针A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E5%9B%BD%E6%A0%87-%E7%99%BD%E6%AF%AB%E9%93%B6%E9%92%88-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Silver Needle A",
+        "nameDE": "Silver Needle A"
+      },
+      {
+        "category": "white",
+        "name": "Silver Needle",
+        "nameCN": "白毫银针",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E5%9B%BD%E6%A0%87-%E7%99%BD%E6%AF%AB%E9%93%B6%E9%92%88-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Silver Needle",
+        "nameDE": "Silver Needle"
+      },
+      {
+        "category": "white",
+        "name": "White Peony AA",
+        "nameCN": "白牡丹AA",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E5%9B%BD%E6%A0%87-%E7%99%BD%E7%89%A1%E4%B8%B9-3_1.jpg",
+        "certifications": [
+          "Organic"
+        ],
+        "nameRU": "White Peony AA",
+        "nameDE": "White Peony AA"
+      },
+      {
+        "category": "white",
+        "name": "White Peony A",
+        "nameCN": "白牡丹A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E5%9B%BD%E6%A0%87-%E7%99%BD%E7%89%A1%E4%B8%B9-3_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU"
+        ],
+        "nameRU": "White Peony A",
+        "nameDE": "White Peony A"
+      },
+      {
+        "category": "white",
+        "name": "White Peony",
+        "nameCN": "白牡丹",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E5%9B%BD%E6%A0%87-%E7%99%BD%E7%89%A1%E4%B8%B9-3_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU"
+        ],
+        "nameRU": "White Peony",
+        "nameDE": "White Peony"
+      },
+      {
+        "category": "white",
+        "name": "White Dragon Pearl",
+        "nameCN": "白龙珠",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/White%20tea/3-%E7%99%BD%E9%BE%99%E7%8F%A0White-Dragon-Pearl/White-Dragon-Pearl/32-White-Dragon-Pearl-2.jpg",
+        "certifications": [
+          "Conventional",
+          "Organic"
+        ],
+        "nameRU": "White Dragon Pearl",
+        "nameDE": "White Dragon Pearl"
+      },
+      {
+        "category": "white",
+        "name": "White tea Fannings A",
+        "nameCN": "白茶碎A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/White%20tea/4-%E7%99%BD%E8%8C%B6%E7%A2%8EWhite-tea-Fannings/1-White-tea-Fannings-A/33-White-tea-Fannings-A-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "White tea Fannings A",
+        "nameDE": "White tea Fannings A"
+      },
+      {
+        "category": "white",
+        "name": "White tea Fannings",
+        "nameCN": "白茶碎",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/White%20tea/4-%E7%99%BD%E8%8C%B6%E7%A2%8EWhite-tea-Fannings/2-White-tea-Fannings/34-White-tea-Fannings-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "White tea Fannings",
+        "nameDE": "White tea Fannings"
+      },
+      {
+        "category": "flower",
+        "name": "Large-leaf Scented Tea",
+        "nameCN": "大叶种花茶",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E5%B7%A5%E8%89%BA%E8%8C%B6-1_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Large-leaf Scented Tea",
+        "nameDE": "Large-leaf Scented Tea"
+      },
+      {
+        "category": "flower",
+        "name": "Jasmine Tea No.1",
+        "nameCN": "茉莉花茶1号",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E5%B7%A5%E8%89%BA%E8%8C%B6-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Jasmine Tea No.1",
+        "nameDE": "Jasmine Tea No.1"
+      },
+      {
+        "category": "flower",
+        "name": "Jasmine Tea No.3",
+        "nameCN": "茉莉花茶3号",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E5%B7%A5%E8%89%BA%E8%8C%B6-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Jasmine Tea No.3",
+        "nameDE": "Jasmine Tea No.3"
+      },
+      {
+        "category": "flower",
+        "name": "Jasmine Dragon Pearl",
+        "nameCN": "茉莉龙珠",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Flower%20tea/4-Jasmine-Dragon-Pearl/36-Jasmine-Dragon-Pearl-1.jpg",
+        "certifications": [
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Jasmine Dragon Pearl",
+        "nameDE": "Jasmine Dragon Pearl"
+      },
+      {
+        "category": "flower",
+        "name": "Blooming Tea Daqian Rihong Lychee",
+        "nameCN": "工艺花茶 大千日红荔枝",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Flower%20tea/5-Daqian-Rihong-Lychee/%E5%A4%96%E8%B4%B8-%E5%B7%A5%E8%89%BA%E8%8C%B6-1_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Blooming Tea Daqian Rihong Lychee",
+        "nameDE": "Blooming Tea Daqian Rihong Lychee"
+      },
+      {
+        "category": "flower",
+        "name": "Blooming Tea Golden Altar",
+        "nameCN": "工艺花茶 金盏银坛",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Flower%20tea/6-Golden-Altar/%E5%A4%96%E8%B4%B8-%E5%B7%A5%E8%89%BA%E8%8C%B6-2_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Blooming Tea Golden Altar",
+        "nameDE": "Blooming Tea Golden Altar"
+      },
+      {
+        "category": "flower",
+        "name": "Blooming Tea Dragon Pearl",
+        "nameCN": "工艺花茶 双龙戏珠",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Flower%20tea/7-Dragon-Pearl/%E5%A4%96%E8%B4%B8-%E5%B7%A5%E8%89%BA%E8%8C%B6-3_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Blooming Tea Dragon Pearl",
+        "nameDE": "Blooming Tea Dragon Pearl"
+      },
+      {
+        "category": "flower",
+        "name": "Blooming Tea Lily Fairy (Jasmine & Lily)",
+        "nameCN": "工艺花茶 百合仙子(茉莉百合)",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Flower%20tea/8-Lily-Fairy-(Jasmine-/%E5%A4%96%E8%B4%B8-%E5%B7%A5%E8%89%BA%E8%8C%B6-4_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Blooming Tea Lily Fairy (Jasmine & Lily)",
+        "nameDE": "Blooming Tea Lily Fairy (Jasmine & Lily)"
+      },
+      {
+        "category": "oolong",
+        "name": "Minbei Oolong Floral Da Hong Pao A",
+        "nameCN": "闵北乌龙 花香大红袍A级",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Oolong%20tea/1-%E9%97%B5%E5%8C%97%E4%B9%8C%E9%BE%99Minbei-Oolong/1-Floral-Da-Hong-Pao-A/%E5%A4%96%E8%B4%B8-%E4%B9%8C%E9%BE%99%E8%8C%B6-%E9%97%BD%E5%8C%97%E4%B9%8C%E9%BE%99-3_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Minbei Oolong Floral Da Hong Pao A",
+        "nameDE": "Minbei Oolong Floral Da Hong Pao A"
+      },
+      {
+        "category": "oolong",
+        "name": "Minbei Oolong Floral Da Hong Pao",
+        "nameCN": "闵北乌龙 花香大红袍",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Oolong%20tea/1-%E9%97%B5%E5%8C%97%E4%B9%8C%E9%BE%99Minbei-Oolong/2-Floral-Da-Hong-Pao/%E5%A4%96%E8%B4%B8-%E4%B9%8C%E9%BE%99%E8%8C%B6-%E9%97%BD%E5%8C%97%E4%B9%8C%E9%BE%99-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Minbei Oolong Floral Da Hong Pao",
+        "nameDE": "Minbei Oolong Floral Da Hong Pao"
+      },
+      {
+        "category": "oolong",
+        "name": "Minbei Oolong Da Hong Pao No.2",
+        "nameCN": "闵北乌龙 大红袍2号",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Oolong%20tea/1-%E9%97%B5%E5%8C%97%E4%B9%8C%E9%BE%99Minbei-Oolong/3-Da-Hong-Pao-No.2/37-Da-Hong-Pao-No.2-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Minbei Oolong Da Hong Pao No.2",
+        "nameDE": "Minbei Oolong Da Hong Pao No.2"
+      },
+      {
+        "category": "oolong",
+        "name": "Minbei Oolong Da Hong Pao No.1",
+        "nameCN": "闵北乌龙 大红袍1号",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Oolong%20tea/1-%E9%97%B5%E5%8C%97%E4%B9%8C%E9%BE%99Minbei-Oolong/4-Da-Hong-Pao-No.1/%E5%A4%96%E8%B4%B8-%E4%B9%8C%E9%BE%99%E8%8C%B6-%E9%97%BD%E5%8C%97%E4%B9%8C%E9%BE%99-2_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Minbei Oolong Da Hong Pao No.1",
+        "nameDE": "Minbei Oolong Da Hong Pao No.1"
+      },
+      {
+        "category": "oolong",
+        "name": "Minnan Oolong Dongding Oolong",
+        "nameCN": "闵南乌龙 冻顶乌龙",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Oolong%20tea/2-%E9%97%B5%E5%8D%97%E4%B9%8C%E9%BE%99Minnan-Oolong/1-Dongding-Oolong/%E5%A4%96%E8%B4%B8-%E4%B9%8C%E9%BE%99%E8%8C%B6-%E9%97%BD%E5%8D%97%E4%B9%8C%E9%BE%99-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU"
+        ],
+        "nameRU": "Minnan Oolong Dongding Oolong",
+        "nameDE": "Minnan Oolong Dongding Oolong"
+      },
+      {
+        "category": "oolong",
+        "name": "Minnan Oolong Floral Tieguanyin A",
+        "nameCN": "闵南乌龙 花香铁观音A级",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Oolong%20tea/2-%E9%97%B5%E5%8D%97%E4%B9%8C%E9%BE%99Minnan-Oolong/2-Floral-Tieguanyin-A/%E5%A4%96%E8%B4%B8-%E4%B9%8C%E9%BE%99%E8%8C%B6-%E9%97%BD%E5%8D%97%E4%B9%8C%E9%BE%99-8_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Minnan Oolong Floral Tieguanyin A",
+        "nameDE": "Minnan Oolong Floral Tieguanyin A"
+      },
+      {
+        "category": "oolong",
+        "name": "Minnan Oolong Floral Tieguanyin",
+        "nameCN": "闵南乌龙 花香铁观音",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Oolong%20tea/2-%E9%97%B5%E5%8D%97%E4%B9%8C%E9%BE%99Minnan-Oolong/3-Floral-Tieguanyin/%E5%A4%96%E8%B4%B8-%E4%B9%8C%E9%BE%99%E8%8C%B6-%E9%97%BD%E5%8D%97%E4%B9%8C%E9%BE%99-2_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Minnan Oolong Floral Tieguanyin",
+        "nameDE": "Minnan Oolong Floral Tieguanyin"
+      },
+      {
+        "category": "oolong",
+        "name": "Minnan Oolong Green Oolong AA",
+        "nameCN": "闵南乌龙 绿乌龙AA",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Oolong%20tea/2-%E9%97%B5%E5%8D%97%E4%B9%8C%E9%BE%99Minnan-Oolong/4-Green-Oolong-AA/%E5%A4%96%E8%B4%B8-%E4%B9%8C%E9%BE%99%E8%8C%B6-%E9%97%BD%E5%8D%97%E4%B9%8C%E9%BE%99-5_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Minnan Oolong Green Oolong AA",
+        "nameDE": "Minnan Oolong Green Oolong AA"
+      },
+      {
+        "category": "oolong",
+        "name": "Minnan Oolong Green Oolong",
+        "nameCN": "闵南乌龙 绿乌龙",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Oolong%20tea/2-%E9%97%B5%E5%8D%97%E4%B9%8C%E9%BE%99Minnan-Oolong/5-Green-Oolong/%E5%A4%96%E8%B4%B8-%E4%B9%8C%E9%BE%99%E8%8C%B6-%E9%97%BD%E5%8D%97%E4%B9%8C%E9%BE%99-6_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Minnan Oolong Green Oolong",
+        "nameDE": "Minnan Oolong Green Oolong"
+      },
+      {
+        "category": "oolong",
+        "name": "Minnan Oolong Rich Aroma Oolong",
+        "nameCN": "闵南乌龙 浓香乌龙",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Oolong%20tea/2-%E9%97%B5%E5%8D%97%E4%B9%8C%E9%BE%99Minnan-Oolong/6-Rich-Aroma-Oolong/%E5%A4%96%E8%B4%B8-%E4%B9%8C%E9%BE%99%E8%8C%B6-%E9%97%BD%E5%8D%97%E4%B9%8C%E9%BE%99-14_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Minnan Oolong Rich Aroma Oolong",
+        "nameDE": "Minnan Oolong Rich Aroma Oolong"
+      },
+      {
+        "category": "oolong",
+        "name": "Milk Oolong",
+        "nameCN": "奶香乌龙",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Oolong%20tea/3-%E5%A5%B6%E9%A6%99%E4%B9%8C%E9%BE%99/%E5%A4%96%E8%B4%B8-%E4%B9%8C%E9%BE%99%E8%8C%B6-%E5%A5%B6%E9%A6%99%E4%B9%8C%E9%BE%99-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Milk Oolong",
+        "nameDE": "Milk Oolong"
+      },
+      {
+        "category": "oolong",
+        "name": "Ginseng Oolong",
+        "nameCN": "人参乌龙",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Oolong%20tea/4-%E4%BA%BA%E5%8F%82%E4%B9%8C%E9%BE%99/%E5%A4%96%E8%B4%B8-%E4%B9%8C%E9%BE%99%E8%8C%B6-%E4%BA%BA%E5%8F%82%E4%B9%8C%E9%BE%99-1_1.jpg",
+        "certifications": [
+          "Conventional"
+        ],
+        "nameRU": "Ginseng Oolong",
+        "nameDE": "Ginseng Oolong"
+      },
+      {
+        "category": "oolong",
+        "name": "Oolong tea Fannings A",
+        "nameCN": "乌龙碎A",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Oolong%20tea/5-%E4%B9%8C%E9%BE%99%E7%A2%8E/1-Oolong-tea-Fannings-A/38-Oolong-tea-Fannings-A-1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Oolong tea Fannings A",
+        "nameDE": "Oolong tea Fannings A"
+      },
+      {
+        "category": "oolong",
+        "name": "Oolong tea Fannings",
+        "nameCN": "乌龙碎",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "https://video.aultras-tea.com/Oolong%20tea/5-%E4%B9%8C%E9%BE%99%E7%A2%8E/2-Oolong-tea-Fannings/%E5%A4%96%E8%B4%B8-%E4%B9%8C%E9%BE%99%E8%8C%B6-%E4%B9%8C%E9%BE%99%E7%A2%8E-1_1.jpg",
+        "certifications": [
+          "Conventional",
+          "EU",
+          "Organic"
+        ],
+        "nameRU": "Oolong tea Fannings",
+        "nameDE": "Oolong tea Fannings"
+      },
+      {
+        "category": "oem",
+        "name": "OEM Custom Tea Blending",
+        "nameCN": "OEM 定制拼配",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "images/oem-blank-1.svg",
+        "certifications": [
+          "Custom"
+        ]
+      },
+      {
+        "category": "oem",
+        "name": "ODM Private Label Service",
+        "nameCN": "ODM 贴牌代工",
+        "origin": "China",
+        "originCN": "中国",
+        "grade": "",
+        "gradeCN": "",
+        "altitude": "",
+        "image": "images/oem-blank-2.svg",
+        "certifications": [
+          "Custom"
+        ]
+      }
+    ]
+  }
 }

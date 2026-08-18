@@ -429,24 +429,7 @@
 
     /* ===== Dual-Frame Product Viewer + Hover Zoom (26081201) ===== */
     .xf-viewer { display: flex; flex-direction: column; gap: 1rem; }
-    .xf-std-switch { display: flex; gap: 8px; flex-wrap: wrap; }
-    .xf-std-btn {
-      flex: 1; min-width: 92px;
-      padding: 10px 12px;
-      border: 1px solid var(--border, #e2e8f0);
-      background: #fff; color: var(--text, #334155);
-      border-radius: var(--radius-md, 10px);
-      font-size: 0.85rem; font-weight: 600;
-      cursor: pointer; transition: all 0.25s ease;
-      display: flex; align-items: center; justify-content: center; gap: 6px;
-    }
-    .xf-std-btn i { font-size: 0.8rem; opacity: 0.85; }
-    .xf-std-btn:hover { border-color: var(--primary, #30B4A8); }
-    .xf-std-btn.active {
-      background: var(--primary, #30B4A8); color: #fff;
-      border-color: var(--primary, #30B4A8);
-      box-shadow: 0 4px 14px rgba(48,180,168,0.30);
-    }
+    /* standard switch removed: each product shows its backend-set standard */
     .xf-frames { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
     .xf-frame {
       background: var(--bg-light, #f6faf9);
@@ -496,13 +479,13 @@
   <div class="container">
     <div class="topbar-left">
       <a href="mailto:admin@xf-tea.com" title="Email"><i class="fas fa-envelope"></i> admin@xf-tea.com</a>
-      <a href="tel:+8684652476" title="Phone"><i class="fas fa-phone-alt"></i> +86 8465 2476</a>
+      <a href="tel:400-059-8108" title="Phone"><i class="fas fa-phone-alt"></i> 400-059-8108</a>
     </div>
     <div class="topbar-right">
       <a href="https://www.linkedin.com" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
       <a href="https://www.facebook.com" target="_blank" rel="noopener" title="Facebook"><i class="fab fa-facebook-f"></i></a>
       <a href="https://www.instagram.com" target="_blank" rel="noopener" title="Instagram"><i class="fab fa-instagram"></i></a>
-      <a href="tel:+8673184652476" target="_blank" rel="noopener" title="Phone"><i class="fas fa-phone"></i></a>
+      <a href="tel:400-059-8108" target="_blank" rel="noopener" title="Phone"><i class="fas fa-phone"></i></a>
       <span id="lang-selector"></span>
     </div>
   </div>
@@ -582,13 +565,8 @@
 <section class="product-detail-section">
   <div class="container">
     <div class="product-detail-layout" id="detailLayout">
-      <!-- Left: Dual-Frame Viewer (Dry Tea + Tea Soup) with standard switch + hover zoom -->
+      <!-- Left: Dual-Frame Viewer (Dry Tea + Tea Soup) with hover zoom -->
       <div class="xf-viewer">
-        <div class="xf-std-switch" id="xfStdSwitch">
-          <button class="xf-std-btn active" data-std="conventional"><i class="fas fa-flag"></i><span data-i18n="std.conventional">国标 Conventional</span></button>
-          <button class="xf-std-btn" data-std="eu"><i class="fas fa-leaf"></i><span data-i18n="std.eu">欧标 EU</span></button>
-          <button class="xf-std-btn" data-std="organic"><i class="fas fa-seedling"></i><span data-i18n="std.organic">有机 Organic</span></button>
-        </div>
         <div class="xf-frames">
           <div class="xf-frame">
             <div class="xf-frame-head"><i class="fas fa-leaf"></i><span data-i18n="detail.dryTea">干茶 Dry Tea</span></div>
@@ -630,8 +608,8 @@
     <!-- Not Found State -->
     <div class="product-not-found" id="notFound" style="display:none;">
       <i class="fas fa-box-open"></i>
-      <h2>Product Not Found</h2>
-      <p>The product you're looking for doesn't exist or has been removed.</p>
+      <h2 data-i18n="detail.notFoundTitle">Product Not Found</h2>
+      <p data-i18n="detail.notFoundDesc">The product you're looking for doesn't exist or has been removed.</p>
       <a href="products.html" class="btn btn-primary" data-i18n="detail.backToProducts">← Back to Products</a>
     </div>
   </div>
@@ -665,7 +643,7 @@
           <a href="https://www.linkedin.com" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
           <a href="https://www.facebook.com" target="_blank" rel="noopener" title="Facebook"><i class="fab fa-facebook-f"></i></a>
           <a href="https://www.instagram.com" target="_blank" rel="noopener" title="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="tel:+8673184652476" target="_blank" rel="noopener" title="Phone"><i class="fas fa-phone"></i></a>
+          <a href="tel:400-059-8108" target="_blank" rel="noopener" title="Phone"><i class="fas fa-phone"></i></a>
         </div>
       </div>
       <div>
@@ -694,9 +672,9 @@
         <h4 class="footer-title" data-i18n="footer.contactTitle">Contact Us</h4>
         <ul class="footer-contact">
           <li><i class="fas fa-map-marker-alt"></i> <span>Xiangfeng Tea Innovation Industrial Park, No.12 Dongshi'er Rd., Changsha County, Changsha, Hunan, China</span></li>
-                    <li><i class="fas fa-phone-alt"></i> <span>+86 8465 2476</span></li>
+                    <li><i class="fas fa-phone-alt"></i> <span>400-059-8108</span></li>
                     <li><i class="fas fa-envelope"></i> <span>admin@xf-tea.com</span></li>
-          <li><i class="fas fa-phone"></i> <span>+86-731-84652476</span></li>
+          <li><i class="fas fa-phone"></i> <span>400-059-8108</span></li>
         </ul>
       </div>
     </div>
@@ -827,6 +805,18 @@ function __(key) {
   return key;
 }
 
+/* ---------- Product standard display labels (backend-set) ---------- */
+var STD_LABELS = {
+  conventional: { en: 'Conventional (国标)', zh: '国标', ru: 'ГОСТ (нац. стандарт)', de: 'Nationaler Standard (国标)' },
+  eu: { en: 'EU Standard (欧标)', zh: '欧标', ru: 'ЕС стандарт', de: 'EU-Standard (欧标)' },
+  organic: { en: 'Organic (有机)', zh: '有机', ru: 'Органик', de: 'Bio / Organic (有机)' }
+};
+function stdLabel(key) {
+  var l = (typeof XF_i18n !== 'undefined' && XF_i18n.getLang) ? XF_i18n.getLang() : 'en';
+  var m = STD_LABELS[key];
+  return (m && m[l]) || (m && m.en) || key;
+}
+
 /* ---------- CSRF Token Generator ---------- */
 function generateToken() {
   var timestamp = Date.now();
@@ -901,10 +891,8 @@ function loadProduct() {
   document.getElementById('detailDesc').textContent = XF_Products.getDesc(currentProduct);
   renderSpecsTable(currentProduct);
 
-  // Default standard = first available cert tag (every product has all 3 image sets)
-  var tags = (currentProduct.certTags && currentProduct.certTags.length) ? currentProduct.certTags : ['conventional'];
-  currentStd = tags[0] || 'conventional';
-  setStdActive();
+  // Standard is fixed per product (backend-set); not user-selectable
+  currentStd = XF_Products.getStandard(currentProduct) || 'conventional';
   renderDualFrames(currentProduct, currentStd);
 
   renderRelatedProducts(currentProduct);
@@ -915,7 +903,7 @@ function showNotFound() {
   document.getElementById('detailLayout').style.display = 'none';
   document.getElementById('notFound').style.display = 'block';
   document.getElementById('relatedSection').style.display = 'none';
-  document.getElementById('heroTitle').textContent = 'Product Not Found';
+  document.getElementById('heroTitle').textContent = XF_i18n.t('detail.notFoundTitle');
 }
 
 /* ---------- Render Specs Table ---------- */
@@ -930,7 +918,7 @@ function renderSpecsTable(product) {
   var sp = product.specs || {};
 
   table.innerHTML =
-    '<tr><th>' + escapeHtml(standardLabel) + '</th><td>' + escapeHtml(XF_Products.getStandard(product)) + '</td></tr>'
+    '<tr><th>' + escapeHtml(standardLabel) + '</th><td>' + escapeHtml(stdLabel(XF_Products.getStandard(product) || 'conventional')) + '</td></tr>'
     + '<tr><th>' + escapeHtml(specLabel) + '</th><td>' + escapeHtml(XF_Products.getSpec(product)) + '</td></tr>'
     + '<tr><th>' + escapeHtml(originLabel) + '</th><td>' + escapeHtml(XF_Products.getOrigin(product)) + '</td></tr>'
     + '<tr><th>' + escapeHtml(packagingLabel) + '</th><td>' + escapeHtml(sp.packaging || '') + '</td></tr>'
@@ -955,14 +943,6 @@ function renderDetailCertBadges(p) {
 }
 
 /* ---------- Dual-Frame Viewer (Dry Tea + Tea Soup) ---------- */
-function setStdActive() {
-  var sw = document.getElementById('xfStdSwitch');
-  if (!sw) return;
-  sw.querySelectorAll('.xf-std-btn').forEach(function(b) {
-    b.classList.toggle('active', b.getAttribute('data-std') === currentStd);
-  });
-}
-
 function renderDualFrames(p, std) {
   var dryImg = document.getElementById('xfDryImg');
   var liquorImg = document.getElementById('xfLiquorImg');
@@ -980,18 +960,8 @@ function renderDualFrames(p, std) {
   }
 }
 
-/* ---------- Standard switch + hover-zoom wiring (once) ---------- */
+/* ---------- Hover-zoom wiring (once) ---------- */
 function initViewer() {
-  var sw = document.getElementById('xfStdSwitch');
-  if (sw) {
-    sw.querySelectorAll('.xf-std-btn').forEach(function(btn) {
-      btn.addEventListener('click', function() {
-        currentStd = btn.getAttribute('data-std');
-        setStdActive();
-        if (currentProduct) renderDualFrames(currentProduct, currentStd);
-      });
-    });
-  }
   initFrameZoom(document.getElementById('xfDryBody'), document.getElementById('xfDryImg'));
   initFrameZoom(document.getElementById('xfLiquorBody'), document.getElementById('xfLiquorImg'));
 }

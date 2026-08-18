@@ -1101,13 +1101,12 @@ function renderTabTimeline() {
   list.forEach((item, idx) => {
     h += `<div class="list-item" data-tlidx="${idx}">
       <div class="flex items-center justify-between mb-3">
-        <span class="text-sm font-semibold text-tea-700">${escHtml(item.year || '????')} - ${escHtml((item.title&&item.title.en)||(typeof item.title==='string'?item.title:'')||'Untitled')}</span>
+        <span class="text-sm font-semibold text-tea-700">${escHtml(item.year || '????')} - ${escHtml((item.desc && (item.desc.zh || item.desc.en)) || 'No description')}</span>
         <button onclick="deleteTimelineItem(${idx})" class="btn-danger btn-sm"><i class="fas fa-trash mr-1"></i>Delete</button>
       </div>
       <div class="grid-3 mb-2">
         <div><label>Year</label><input type="text" id="tl_year_${idx}" value="${escHtml(item.year||'')}" placeholder="e.g. 2016"></div>
       </div>
-      ${langInput('tl_title_'+idx, '里程碑标题', (typeof item.title==='string'?{en:item.title}:item.title), 'text')}
       ${langInput('tl_desc_'+idx, '里程碑描述', (typeof item.desc==='string'?{en:item.desc}:item.desc), 'textarea')}
     </div>`;
   });
@@ -1118,7 +1117,7 @@ function renderTabTimeline() {
 }
 function addTimelineItem() {
   if (!SERVER_DATA.timeline) SERVER_DATA.timeline = [];
-  SERVER_DATA.timeline.push({year:'',title:{en:'',ru:'',de:'',zh:''},desc:{en:'',ru:'',de:'',zh:''}});
+  SERVER_DATA.timeline.push({year:'',desc:{en:'',ru:'',de:'',zh:''}});
   renderTab(10);
 }
 function deleteTimelineItem(idx) {
@@ -1133,7 +1132,6 @@ function getTabTimelineData() {
     const idx = parseInt(el.getAttribute('data-tlidx'));
     result.push({
       year: document.getElementById(`tl_year_${idx}`)?.value || '',
-      title: collectLang('tl_title_'+idx),
       desc: collectLang('tl_desc_'+idx)
     });
   });
@@ -1323,7 +1321,10 @@ function renderTabProducts() {
         ${langInput('prod_name_'+idx, '产品名称 / Product Name', (typeof item.name==='string'?{en:item.name,ru:'',de:'',zh:''}:(item.name||{en:'',ru:'',de:'',zh:''})), 'text')}
       </div>
       <div class="mb-2">
-        ${langInput('prod_standard_'+idx, '产品标准 / Standard', (item.standard||{en:'',ru:'',de:'',zh:''}), 'text')}
+        <label>产品标准 / Standard</label>
+        <select id="prod_standard_${idx}" class="form-input">
+          ${standards.map(s => `<option value="${s.key}" ${((typeof item.standard==='string'?item.standard:(item.standard&&item.standard.en))||'conventional')===s.key?'selected':''}>${escHtml(s.label)}</option>`).join('')}
+        </select>
       </div>
       <div class="mb-2">
         ${langInput('prod_spec_'+idx, '产品规格 / Specification', (item.spec||{en:'',ru:'',de:'',zh:''}), 'text')}
@@ -1335,12 +1336,7 @@ function renderTabProducts() {
       h += `<div><label>Tea Soup Image URL</label><input type="url" id="prod_img_${std.key}_liquor_${idx}" value="${escHtml(pfImg(item, std.key, 'liquor'))}" placeholder="https://...">${getImgPreview(pfImg(item, std.key, 'liquor'))}</div>`;
       h += `</div></div>`;
     });
-    h += `<div class="mb-2"><label>Certification Tags</label><div class="flex gap-2 flex-wrap">`;
-    certOptions.forEach(co => {
-      const active = tags.indexOf(co.key) !== -1;
-      h += `<button type="button" onclick="toggleCertTag(${idx},'${co.key}')" id="prod_cert_${idx}_${co.key}" data-active="${active}" data-label="${escHtml(co.label)}" class="btn-sm ${active?'btn-primary':'btn-secondary'}">${active?'<i class="fas fa-check mr-1"></i>':''}${escHtml(co.label)}</button>`;
-    });
-    h += `</div></div>`;
+    h += `<div class="mb-2"><label>Certification Tags</label><div class="text-xs text-gray-500">由「产品标准」自动决定（国标 / 欧标 / 有机），无需单独设置。</div></div>`;
     h += `<div class="mb-2">
         ${langInput('prod_desc_'+idx, '产品描述 / Description', (typeof item.description==='string'?{en:item.description,ru:'',de:'',zh:''}:(item.description||{en: pfDesc(item,'en'), ru:'', de:'', zh: pfDesc(item,'zh')})), 'textarea')}
       </div>`;
@@ -1416,7 +1412,7 @@ function getTabProductsData() {
     const idx = parseInt(el.getAttribute('data-pidx'));
     const nameObj = collectLang('prod_name_' + idx);
     const descObj = collectLang('prod_desc_' + idx);
-    const standardObj = collectLang('prod_standard_' + idx);
+    const standardVal = document.getElementById('prod_standard_' + idx)?.value || 'conventional';
     const specObj = collectLang('prod_spec_' + idx);
     const originObj = collectLang('prod_origin_' + idx);
     const images = {};
@@ -1426,11 +1422,7 @@ function getTabProductsData() {
         liquor: document.getElementById(`prod_img_${std}_liquor_${idx}`)?.value || ''
       };
     });
-    const certTags = [];
-    certKeys.forEach(k => {
-      const btn = document.getElementById(`prod_cert_${idx}_${k}`);
-      if (btn && btn.getAttribute('data-active') === 'true') certTags.push(k);
-    });
+    const certTags = [standardVal];
     result.push({
       id: document.getElementById(`prod_id_${idx}`)?.value || ('product-' + (idx+1)),
       name: nameObj,
@@ -1439,7 +1431,7 @@ function getTabProductsData() {
       has_liquor: document.getElementById(`prod_hasliquor_${idx}`)?.checked !== false,
       certTags: certTags,
       description: descObj,
-      standard: standardObj,
+      standard: standardVal,
       spec: specObj,
       origin: originObj,
       specs: {

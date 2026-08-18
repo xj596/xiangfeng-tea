@@ -113,7 +113,7 @@
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8" id="products-grid"></div>
       <div id="no-products" class="hidden text-center py-16 text-gray-400">
         <i class="fa-solid fa-leaf text-4xl mb-3 opacity-30"></i>
-        <p>No products in this category yet. Contact us for custom sourcing.</p>
+        <p data-i18n="home.emptyCategory">No products in this category yet. Contact us for custom sourcing.</p>
       </div>
       <div class="text-center mt-16">
         <a href="index.html#contact" class="inline-block px-8 py-3 bg-[var(--primary)] text-white font-semibold rounded-full text-sm uppercase tracking-wider hover:bg-[var(--primary-light)] transition-all duration-300 shadow-md hover:shadow-lg">
@@ -136,7 +136,7 @@
 
   <!-- FLOATING INQUIRY -->
   <div class="fixed bottom-6 right-6 z-40 flex flex-col gap-2">
-    <a id="float-wa" href="tel:+8673184652476" class="w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform" style="background:#30b4a8;" title="Phone">
+    <a id="float-wa" href="tel:400-059-8108" class="w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform" style="background:#30b4a8;" title="Phone">
       <i class="fas fa-phone text-white text-xl"></i>
     </a>
     <a id="float-email" href="#" class="w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform" style="background:var(--primary);" title="Email">
@@ -167,7 +167,7 @@
       document.title = (currentLang === 'zh' ? getCategoryNameCN() : getCategoryName()) + ' | Xiangfeng Tea';
 
       if (DATA.inquiry) {
-        document.getElementById('float-wa').href = 'tel:+8673184652476';
+        document.getElementById('float-wa').href = 'tel:400-059-8108';
         document.getElementById('float-email').href = 'mailto:' + DATA.inquiry.email;
       }
 
@@ -182,7 +182,7 @@
 
       document.getElementById('no-products').classList.add('hidden');
       grid.innerHTML = items.map(item => {
-        const name = currentLang === 'zh' ? (item.nameCN || item.name) : item.name;
+        const name = currentLang === 'zh' ? (item.nameCN || item.name) : currentLang === 'ru' ? (item.nameRU || item.name) : currentLang === 'de' ? (item.nameDE || item.name) : item.name;
         const origin = currentLang === 'zh' ? (item.originCN || item.origin) : item.origin;
         const grade = currentLang === 'zh' ? (item.gradeCN || item.grade) : item.grade;
         return `

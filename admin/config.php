@@ -284,8 +284,8 @@ function get_default_config(): array
 
         /* --- 联系信息 --- */
         'contact_email'     => 'export@xiangfengtea.com',
-        'contact_phone'     => '+86 731 8800 0000',
-        'contact_phone'  => '+86-731-84652476',
+        'contact_phone'     => '400-059-8108',
+        'contact_phone'  => '400-059-8108',
         'social_linkedin'   => 'https://www.linkedin.com',
         'social_facebook'   => 'https://www.facebook.com',
         'social_instagram'  => 'https://www.instagram.com',
