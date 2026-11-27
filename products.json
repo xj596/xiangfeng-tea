@@ -11,8 +11,8 @@
       "category": "products.catGreen",
       "images": {
         "conventional": {
-          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
-          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+          "dry": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/1-3505-A05/1-3505-A05-1-1_1.jpg",
+          "liquor": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/1-3505-A05/1-3505-A05-1-1_2.jpg"
         },
         "eu": {
           "dry": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/1-3505-A05/1-3505-A05-1-1_1.jpg",
@@ -39,7 +39,28 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Gunpowder 3505 A05",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-gunpowder-3505aaa",
+        "green-gunpowder-3505aa",
+        "green-gunpowder-3505a",
+        "green-gunpowder-3505b",
+        "green-gunpowder-9372",
+        "green-gunpowder-9373",
+        "green-gunpowder-9374",
+        "green-gunpowder-9375",
+        "green-gunpowder-9501",
+        "green-gunpowder-9502"
+      ],
+      "descriptionKey": "Gunpowder 3505 A05 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-gunpowder-3505aaa",
@@ -52,16 +73,16 @@
       "category": "products.catGreen",
       "images": {
         "conventional": {
-          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
-          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+          "dry": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/2-3505AAA/2-3505AAA-1.jpg",
+          "liquor": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/2-3505AAA/2-3505AAA-2.jpg"
         },
         "eu": {
-          "dry": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/3-3505AA/3-3505AA-1.jpg",
-          "liquor": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/3-3505AA/3-3505AA-2.jpg"
+          "dry": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/2-3505AAA/2-3505AAA-1.jpg",
+          "liquor": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/2-3505AAA/2-3505AAA-2.jpg"
         },
         "organic": {
-          "dry": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/3-3505AA/3-3505AA-1.jpg",
-          "liquor": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/3-3505AA/3-3505AA-2.jpg"
+          "dry": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/2-3505AAA/2-3505AAA-1.jpg",
+          "liquor": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/2-3505AAA/2-3505AAA-2.jpg"
         }
       },
       "has_liquor": true,
@@ -80,7 +101,28 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Gunpowder 3505AAA",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-gunpowder-3505-a05",
+        "green-gunpowder-3505aa",
+        "green-gunpowder-3505a",
+        "green-gunpowder-3505b",
+        "green-gunpowder-9372",
+        "green-gunpowder-9373",
+        "green-gunpowder-9374",
+        "green-gunpowder-9375",
+        "green-gunpowder-9501",
+        "green-gunpowder-9502"
+      ],
+      "descriptionKey": "Gunpowder 3505AAA — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-gunpowder-3505aa",
@@ -93,16 +135,16 @@
       "category": "products.catGreen",
       "images": {
         "conventional": {
-          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
-          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+          "dry": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/3-3505AA/3-3505AA-1.jpg",
+          "liquor": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/3-3505AA/3-3505AA-2.jpg"
         },
         "eu": {
-          "dry": "",
-          "liquor": ""
+          "dry": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/3-3505AA/3-3505AA-1.jpg",
+          "liquor": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/3-3505AA/3-3505AA-2.jpg"
         },
         "organic": {
-          "dry": "",
-          "liquor": ""
+          "dry": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/3-3505AA/3-3505AA-1.jpg",
+          "liquor": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/3-3505AA/3-3505AA-2.jpg"
         }
       },
       "has_liquor": true,
@@ -121,7 +163,28 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Gunpowder 3505AA",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-gunpowder-3505-a05",
+        "green-gunpowder-3505aaa",
+        "green-gunpowder-3505a",
+        "green-gunpowder-3505b",
+        "green-gunpowder-9372",
+        "green-gunpowder-9373",
+        "green-gunpowder-9374",
+        "green-gunpowder-9375",
+        "green-gunpowder-9501",
+        "green-gunpowder-9502"
+      ],
+      "descriptionKey": "Gunpowder 3505AA — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-gunpowder-3505a",
@@ -134,8 +197,8 @@
       "category": "products.catGreen",
       "images": {
         "conventional": {
-          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
-          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+          "dry": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/4-3505A/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
+          "liquor": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/4-3505A/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
         },
         "eu": {
           "dry": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/4-3505A/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
@@ -162,7 +225,28 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Gunpowder 3505A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-gunpowder-3505-a05",
+        "green-gunpowder-3505aaa",
+        "green-gunpowder-3505aa",
+        "green-gunpowder-3505b",
+        "green-gunpowder-9372",
+        "green-gunpowder-9373",
+        "green-gunpowder-9374",
+        "green-gunpowder-9375",
+        "green-gunpowder-9501",
+        "green-gunpowder-9502"
+      ],
+      "descriptionKey": "Gunpowder 3505A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-gunpowder-3505b",
@@ -175,8 +259,8 @@
       "category": "products.catGreen",
       "images": {
         "conventional": {
-          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
-          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+          "dry": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/5-3505B/4-3505A-1.jpg",
+          "liquor": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/5-3505B/4-3505A-2.jpg"
         },
         "eu": {
           "dry": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/5-3505B/4-3505A-1.jpg",
@@ -203,7 +287,28 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Gunpowder 3505B",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-gunpowder-3505-a05",
+        "green-gunpowder-3505aaa",
+        "green-gunpowder-3505aa",
+        "green-gunpowder-3505a",
+        "green-gunpowder-9372",
+        "green-gunpowder-9373",
+        "green-gunpowder-9374",
+        "green-gunpowder-9375",
+        "green-gunpowder-9501",
+        "green-gunpowder-9502"
+      ],
+      "descriptionKey": "Gunpowder 3505B — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-gunpowder-9372",
@@ -216,16 +321,16 @@
       "category": "products.catGreen",
       "images": {
         "conventional": {
-          "dry": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_1.jpg",
-          "liquor": "https://ik.imagekit.io/Lemon/%E5%A4%96%E8%B4%B8-%E7%BB%BF%E8%8C%B6-3505-1_2.jpg"
+          "dry": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/11-9502/9-9502-1.jpg",
+          "liquor": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/11-9502/9-9502-2.jpg"
         },
         "eu": {
-          "dry": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/1-3505-A05/1-3505-A05-1-1_1.jpg",
-          "liquor": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/1-3505-A05/1-3505-A05-1-1_2.jpg"
+          "dry": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/11-9502/9-9502-1.jpg",
+          "liquor": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/11-9502/9-9502-2.jpg"
         },
         "organic": {
-          "dry": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/1-3505-A05/1-3505-A05-1-1_1.jpg",
-          "liquor": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/1-3505-A05/1-3505-A05-1-1_2.jpg"
+          "dry": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/11-9502/9-9502-1.jpg",
+          "liquor": "https://video.aultras-tea.com/Green%20tea/1%E7%8F%A0%E8%8C%B6Gunpowder/11-9502/9-9502-2.jpg"
         }
       },
       "has_liquor": true,
@@ -242,7 +347,28 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Gunpowder 9372",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-gunpowder-3505-a05",
+        "green-gunpowder-3505aaa",
+        "green-gunpowder-3505aa",
+        "green-gunpowder-3505a",
+        "green-gunpowder-3505b",
+        "green-gunpowder-9373",
+        "green-gunpowder-9374",
+        "green-gunpowder-9375",
+        "green-gunpowder-9501",
+        "green-gunpowder-9502"
+      ],
+      "descriptionKey": "Gunpowder 9372 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-gunpowder-9373",
@@ -281,7 +407,28 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Gunpowder 9373",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-gunpowder-3505-a05",
+        "green-gunpowder-3505aaa",
+        "green-gunpowder-3505aa",
+        "green-gunpowder-3505a",
+        "green-gunpowder-3505b",
+        "green-gunpowder-9372",
+        "green-gunpowder-9374",
+        "green-gunpowder-9375",
+        "green-gunpowder-9501",
+        "green-gunpowder-9502"
+      ],
+      "descriptionKey": "Gunpowder 9373 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-gunpowder-9374",
@@ -320,7 +467,28 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Gunpowder 9374",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-gunpowder-3505-a05",
+        "green-gunpowder-3505aaa",
+        "green-gunpowder-3505aa",
+        "green-gunpowder-3505a",
+        "green-gunpowder-3505b",
+        "green-gunpowder-9372",
+        "green-gunpowder-9373",
+        "green-gunpowder-9375",
+        "green-gunpowder-9501",
+        "green-gunpowder-9502"
+      ],
+      "descriptionKey": "Gunpowder 9374 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-gunpowder-9375",
@@ -359,7 +527,28 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Gunpowder 9375",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-gunpowder-3505-a05",
+        "green-gunpowder-3505aaa",
+        "green-gunpowder-3505aa",
+        "green-gunpowder-3505a",
+        "green-gunpowder-3505b",
+        "green-gunpowder-9372",
+        "green-gunpowder-9373",
+        "green-gunpowder-9374",
+        "green-gunpowder-9501",
+        "green-gunpowder-9502"
+      ],
+      "descriptionKey": "Gunpowder 9375 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-gunpowder-9501",
@@ -398,7 +587,28 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Gunpowder 9501",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-gunpowder-3505-a05",
+        "green-gunpowder-3505aaa",
+        "green-gunpowder-3505aa",
+        "green-gunpowder-3505a",
+        "green-gunpowder-3505b",
+        "green-gunpowder-9372",
+        "green-gunpowder-9373",
+        "green-gunpowder-9374",
+        "green-gunpowder-9375",
+        "green-gunpowder-9502"
+      ],
+      "descriptionKey": "Gunpowder 9501 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-gunpowder-9502",
@@ -437,7 +647,28 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Gunpowder 9502",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-gunpowder-3505-a05",
+        "green-gunpowder-3505aaa",
+        "green-gunpowder-3505aa",
+        "green-gunpowder-3505a",
+        "green-gunpowder-3505b",
+        "green-gunpowder-9372",
+        "green-gunpowder-9373",
+        "green-gunpowder-9374",
+        "green-gunpowder-9375",
+        "green-gunpowder-9501"
+      ],
+      "descriptionKey": "Gunpowder 9502 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-chummee-41022aaa",
@@ -478,7 +709,29 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Chummee 41022AAA",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-chummee-41022aa",
+        "green-chummee-41022a",
+        "green-chummee-9371aa",
+        "green-chummee-9371a",
+        "green-chummee-9370",
+        "green-chummee-9369",
+        "green-chummee-9368",
+        "green-chummee-9367",
+        "green-chummee-9366",
+        "green-chummee-3010",
+        "green-chummee-3008"
+      ],
+      "descriptionKey": "Chummee 41022AAA — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-chummee-41022aa",
@@ -519,7 +772,29 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Chummee 41022AA",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-chummee-41022aaa",
+        "green-chummee-41022a",
+        "green-chummee-9371aa",
+        "green-chummee-9371a",
+        "green-chummee-9370",
+        "green-chummee-9369",
+        "green-chummee-9368",
+        "green-chummee-9367",
+        "green-chummee-9366",
+        "green-chummee-3010",
+        "green-chummee-3008"
+      ],
+      "descriptionKey": "Chummee 41022AA — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-chummee-41022a",
@@ -560,7 +835,29 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Chummee 41022A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-chummee-41022aaa",
+        "green-chummee-41022aa",
+        "green-chummee-9371aa",
+        "green-chummee-9371a",
+        "green-chummee-9370",
+        "green-chummee-9369",
+        "green-chummee-9368",
+        "green-chummee-9367",
+        "green-chummee-9366",
+        "green-chummee-3010",
+        "green-chummee-3008"
+      ],
+      "descriptionKey": "Chummee 41022A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-chummee-9371aa",
@@ -599,7 +896,29 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Chummee 9371AA",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-chummee-41022aaa",
+        "green-chummee-41022aa",
+        "green-chummee-41022a",
+        "green-chummee-9371a",
+        "green-chummee-9370",
+        "green-chummee-9369",
+        "green-chummee-9368",
+        "green-chummee-9367",
+        "green-chummee-9366",
+        "green-chummee-3010",
+        "green-chummee-3008"
+      ],
+      "descriptionKey": "Chummee 9371AA — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-chummee-9371a",
@@ -638,7 +957,29 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Chummee 9371A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-chummee-41022aaa",
+        "green-chummee-41022aa",
+        "green-chummee-41022a",
+        "green-chummee-9371aa",
+        "green-chummee-9370",
+        "green-chummee-9369",
+        "green-chummee-9368",
+        "green-chummee-9367",
+        "green-chummee-9366",
+        "green-chummee-3010",
+        "green-chummee-3008"
+      ],
+      "descriptionKey": "Chummee 9371A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-chummee-9370",
@@ -677,7 +1018,29 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Chummee 9370",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-chummee-41022aaa",
+        "green-chummee-41022aa",
+        "green-chummee-41022a",
+        "green-chummee-9371aa",
+        "green-chummee-9371a",
+        "green-chummee-9369",
+        "green-chummee-9368",
+        "green-chummee-9367",
+        "green-chummee-9366",
+        "green-chummee-3010",
+        "green-chummee-3008"
+      ],
+      "descriptionKey": "Chummee 9370 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-chummee-9369",
@@ -716,7 +1079,29 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Chummee 9369",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-chummee-41022aaa",
+        "green-chummee-41022aa",
+        "green-chummee-41022a",
+        "green-chummee-9371aa",
+        "green-chummee-9371a",
+        "green-chummee-9370",
+        "green-chummee-9368",
+        "green-chummee-9367",
+        "green-chummee-9366",
+        "green-chummee-3010",
+        "green-chummee-3008"
+      ],
+      "descriptionKey": "Chummee 9369 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-chummee-9368",
@@ -755,7 +1140,29 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Chummee 9368",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-chummee-41022aaa",
+        "green-chummee-41022aa",
+        "green-chummee-41022a",
+        "green-chummee-9371aa",
+        "green-chummee-9371a",
+        "green-chummee-9370",
+        "green-chummee-9369",
+        "green-chummee-9367",
+        "green-chummee-9366",
+        "green-chummee-3010",
+        "green-chummee-3008"
+      ],
+      "descriptionKey": "Chummee 9368 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-chummee-9367",
@@ -794,7 +1201,29 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Chummee 9367",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-chummee-41022aaa",
+        "green-chummee-41022aa",
+        "green-chummee-41022a",
+        "green-chummee-9371aa",
+        "green-chummee-9371a",
+        "green-chummee-9370",
+        "green-chummee-9369",
+        "green-chummee-9368",
+        "green-chummee-9366",
+        "green-chummee-3010",
+        "green-chummee-3008"
+      ],
+      "descriptionKey": "Chummee 9367 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-chummee-9366",
@@ -833,7 +1262,29 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Chummee 9366",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-chummee-41022aaa",
+        "green-chummee-41022aa",
+        "green-chummee-41022a",
+        "green-chummee-9371aa",
+        "green-chummee-9371a",
+        "green-chummee-9370",
+        "green-chummee-9369",
+        "green-chummee-9368",
+        "green-chummee-9367",
+        "green-chummee-3010",
+        "green-chummee-3008"
+      ],
+      "descriptionKey": "Chummee 9366 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-chummee-3010",
@@ -872,7 +1323,29 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Chummee 3010",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-chummee-41022aaa",
+        "green-chummee-41022aa",
+        "green-chummee-41022a",
+        "green-chummee-9371aa",
+        "green-chummee-9371a",
+        "green-chummee-9370",
+        "green-chummee-9369",
+        "green-chummee-9368",
+        "green-chummee-9367",
+        "green-chummee-9366",
+        "green-chummee-3008"
+      ],
+      "descriptionKey": "Chummee 3010 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-chummee-3008",
@@ -911,7 +1384,29 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Chummee 3008",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-chummee-41022aaa",
+        "green-chummee-41022aa",
+        "green-chummee-41022a",
+        "green-chummee-9371aa",
+        "green-chummee-9371a",
+        "green-chummee-9370",
+        "green-chummee-9369",
+        "green-chummee-9368",
+        "green-chummee-9367",
+        "green-chummee-9366",
+        "green-chummee-3010"
+      ],
+      "descriptionKey": "Chummee 3008 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-xiu-mei-a",
@@ -950,7 +1445,19 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "XIU MEI A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-xiu-mei"
+      ],
+      "descriptionKey": "XIU MEI A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-xiu-mei",
@@ -989,7 +1496,19 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "XIU MEI",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-xiu-mei-a"
+      ],
+      "descriptionKey": "XIU MEI — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-green-snail-3a",
@@ -1029,7 +1548,20 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU"
-      }
+      },
+      "nameKey": "Green Snail 3A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-green-snail-2a",
+        "green-green-snail-a"
+      ],
+      "descriptionKey": "Green Snail 3A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-green-snail-2a",
@@ -1069,7 +1601,20 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU"
-      }
+      },
+      "nameKey": "Green Snail 2A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-green-snail-3a",
+        "green-green-snail-a"
+      ],
+      "descriptionKey": "Green Snail 2A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-green-snail-a",
@@ -1109,7 +1654,20 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU"
-      }
+      },
+      "nameKey": "Green Snail A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-green-snail-3a",
+        "green-green-snail-2a"
+      ],
+      "descriptionKey": "Green Snail A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-green-tea-fannings-3a",
@@ -1150,7 +1708,22 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Green Tea Fannings 3A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-green-tea-fannings-2a",
+        "green-green-tea-fannings-2a-2",
+        "green-green-tea-fannings",
+        "green-green-tea-fannings-2"
+      ],
+      "descriptionKey": "Green Tea Fannings 3A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-green-tea-fannings-2a",
@@ -1191,7 +1764,22 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Green Tea Fannings 2A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-green-tea-fannings-3a",
+        "green-green-tea-fannings-2a-2",
+        "green-green-tea-fannings",
+        "green-green-tea-fannings-2"
+      ],
+      "descriptionKey": "Green Tea Fannings 2A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-green-tea-fannings-2a-2",
@@ -1232,7 +1820,22 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Green Tea Fannings 2A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-green-tea-fannings-3a",
+        "green-green-tea-fannings-2a",
+        "green-green-tea-fannings",
+        "green-green-tea-fannings-2"
+      ],
+      "descriptionKey": "Green Tea Fannings 2A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-green-tea-fannings",
@@ -1273,7 +1876,22 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Green Tea Fannings",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-green-tea-fannings-3a",
+        "green-green-tea-fannings-2a",
+        "green-green-tea-fannings-2a-2",
+        "green-green-tea-fannings-2"
+      ],
+      "descriptionKey": "Green Tea Fannings — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-green-tea-fannings-2",
@@ -1314,7 +1932,22 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Green Tea Fannings",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-green-tea-fannings-3a",
+        "green-green-tea-fannings-2a",
+        "green-green-tea-fannings-2a-2",
+        "green-green-tea-fannings"
+      ],
+      "descriptionKey": "Green Tea Fannings — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-wulu-aaa",
@@ -1354,7 +1987,20 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU"
-      }
+      },
+      "nameKey": "WULU AAA",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-wulu-aa",
+        "green-wulu"
+      ],
+      "descriptionKey": "WULU AAA — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-wulu-aa",
@@ -1394,7 +2040,20 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU"
-      }
+      },
+      "nameKey": "WULU AA",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-wulu-aaa",
+        "green-wulu"
+      ],
+      "descriptionKey": "WULU AA — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-wulu",
@@ -1434,7 +2093,20 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU"
-      }
+      },
+      "nameKey": "WULU",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-wulu-aaa",
+        "green-wulu-aa"
+      ],
+      "descriptionKey": "WULU — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-sencha-3a",
@@ -1475,7 +2147,23 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Sencha 3A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-sencha-3a-2",
+        "green-sencha-2a",
+        "green-sencha-2a-2",
+        "green-sencha-a",
+        "green-sencha"
+      ],
+      "descriptionKey": "Sencha 3A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-sencha-3a-2",
@@ -1516,7 +2204,23 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Sencha 3A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-sencha-3a",
+        "green-sencha-2a",
+        "green-sencha-2a-2",
+        "green-sencha-a",
+        "green-sencha"
+      ],
+      "descriptionKey": "Sencha 3A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-sencha-2a",
@@ -1557,7 +2261,23 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Sencha 2A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-sencha-3a",
+        "green-sencha-3a-2",
+        "green-sencha-2a-2",
+        "green-sencha-a",
+        "green-sencha"
+      ],
+      "descriptionKey": "Sencha 2A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-sencha-2a-2",
@@ -1598,7 +2318,23 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Sencha 2A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-sencha-3a",
+        "green-sencha-3a-2",
+        "green-sencha-2a",
+        "green-sencha-a",
+        "green-sencha"
+      ],
+      "descriptionKey": "Sencha 2A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-sencha-a",
@@ -1639,7 +2375,23 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Sencha A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-sencha-3a",
+        "green-sencha-3a-2",
+        "green-sencha-2a",
+        "green-sencha-2a-2",
+        "green-sencha"
+      ],
+      "descriptionKey": "Sencha A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-sencha",
@@ -1680,7 +2432,23 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Sencha",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-sencha-3a",
+        "green-sencha-3a-2",
+        "green-sencha-2a",
+        "green-sencha-2a-2",
+        "green-sencha-a"
+      ],
+      "descriptionKey": "Sencha — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-premium-famous-green-teas-maofeng-no-1",
@@ -1719,7 +2487,27 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Premium Famous Green Teas Maofeng No.1",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-premium-famous-green-teas-xiangxi-maojian-a",
+        "green-premium-famous-green-teas-xiangxi-maojian",
+        "green-premium-famous-green-teas-luosi-maojian",
+        "green-premium-famous-green-teas-maojian",
+        "green-premium-famous-green-teas-anji-white-tea",
+        "green-premium-famous-green-teas-golden-tea",
+        "green-premium-famous-green-teas-longjing-aa",
+        "green-premium-famous-green-teas-longjing-a",
+        "green-premium-famous-green-teas-longjing"
+      ],
+      "descriptionKey": "Premium Famous Green Teas Maofeng No.1 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-premium-famous-green-teas-xiangxi-maojian-a",
@@ -1758,7 +2546,27 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Premium Famous Green Teas Xiangxi Maojian A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-premium-famous-green-teas-maofeng-no-1",
+        "green-premium-famous-green-teas-xiangxi-maojian",
+        "green-premium-famous-green-teas-luosi-maojian",
+        "green-premium-famous-green-teas-maojian",
+        "green-premium-famous-green-teas-anji-white-tea",
+        "green-premium-famous-green-teas-golden-tea",
+        "green-premium-famous-green-teas-longjing-aa",
+        "green-premium-famous-green-teas-longjing-a",
+        "green-premium-famous-green-teas-longjing"
+      ],
+      "descriptionKey": "Premium Famous Green Teas Xiangxi Maojian A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-premium-famous-green-teas-xiangxi-maojian",
@@ -1797,7 +2605,27 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Premium Famous Green Teas Xiangxi Maojian",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-premium-famous-green-teas-maofeng-no-1",
+        "green-premium-famous-green-teas-xiangxi-maojian-a",
+        "green-premium-famous-green-teas-luosi-maojian",
+        "green-premium-famous-green-teas-maojian",
+        "green-premium-famous-green-teas-anji-white-tea",
+        "green-premium-famous-green-teas-golden-tea",
+        "green-premium-famous-green-teas-longjing-aa",
+        "green-premium-famous-green-teas-longjing-a",
+        "green-premium-famous-green-teas-longjing"
+      ],
+      "descriptionKey": "Premium Famous Green Teas Xiangxi Maojian — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-premium-famous-green-teas-luosi-maojian",
@@ -1836,7 +2664,27 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Premium Famous Green Teas Luosi Maojian",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-premium-famous-green-teas-maofeng-no-1",
+        "green-premium-famous-green-teas-xiangxi-maojian-a",
+        "green-premium-famous-green-teas-xiangxi-maojian",
+        "green-premium-famous-green-teas-maojian",
+        "green-premium-famous-green-teas-anji-white-tea",
+        "green-premium-famous-green-teas-golden-tea",
+        "green-premium-famous-green-teas-longjing-aa",
+        "green-premium-famous-green-teas-longjing-a",
+        "green-premium-famous-green-teas-longjing"
+      ],
+      "descriptionKey": "Premium Famous Green Teas Luosi Maojian — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-premium-famous-green-teas-maojian",
@@ -1875,7 +2723,27 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Premium Famous Green Teas Maojian",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-premium-famous-green-teas-maofeng-no-1",
+        "green-premium-famous-green-teas-xiangxi-maojian-a",
+        "green-premium-famous-green-teas-xiangxi-maojian",
+        "green-premium-famous-green-teas-luosi-maojian",
+        "green-premium-famous-green-teas-anji-white-tea",
+        "green-premium-famous-green-teas-golden-tea",
+        "green-premium-famous-green-teas-longjing-aa",
+        "green-premium-famous-green-teas-longjing-a",
+        "green-premium-famous-green-teas-longjing"
+      ],
+      "descriptionKey": "Premium Famous Green Teas Maojian — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-premium-famous-green-teas-anji-white-tea",
@@ -1914,7 +2782,27 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Premium Famous Green Teas Anji White Tea",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-premium-famous-green-teas-maofeng-no-1",
+        "green-premium-famous-green-teas-xiangxi-maojian-a",
+        "green-premium-famous-green-teas-xiangxi-maojian",
+        "green-premium-famous-green-teas-luosi-maojian",
+        "green-premium-famous-green-teas-maojian",
+        "green-premium-famous-green-teas-golden-tea",
+        "green-premium-famous-green-teas-longjing-aa",
+        "green-premium-famous-green-teas-longjing-a",
+        "green-premium-famous-green-teas-longjing"
+      ],
+      "descriptionKey": "Premium Famous Green Teas Anji White Tea — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-premium-famous-green-teas-golden-tea",
@@ -1953,7 +2841,27 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Premium Famous Green Teas Golden Tea",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-premium-famous-green-teas-maofeng-no-1",
+        "green-premium-famous-green-teas-xiangxi-maojian-a",
+        "green-premium-famous-green-teas-xiangxi-maojian",
+        "green-premium-famous-green-teas-luosi-maojian",
+        "green-premium-famous-green-teas-maojian",
+        "green-premium-famous-green-teas-anji-white-tea",
+        "green-premium-famous-green-teas-longjing-aa",
+        "green-premium-famous-green-teas-longjing-a",
+        "green-premium-famous-green-teas-longjing"
+      ],
+      "descriptionKey": "Premium Famous Green Teas Golden Tea — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-premium-famous-green-teas-longjing-aa",
@@ -1993,7 +2901,27 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU"
-      }
+      },
+      "nameKey": "Premium Famous Green Teas Longjing AA",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-premium-famous-green-teas-maofeng-no-1",
+        "green-premium-famous-green-teas-xiangxi-maojian-a",
+        "green-premium-famous-green-teas-xiangxi-maojian",
+        "green-premium-famous-green-teas-luosi-maojian",
+        "green-premium-famous-green-teas-maojian",
+        "green-premium-famous-green-teas-anji-white-tea",
+        "green-premium-famous-green-teas-golden-tea",
+        "green-premium-famous-green-teas-longjing-a",
+        "green-premium-famous-green-teas-longjing"
+      ],
+      "descriptionKey": "Premium Famous Green Teas Longjing AA — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-premium-famous-green-teas-longjing-a",
@@ -2033,7 +2961,27 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU"
-      }
+      },
+      "nameKey": "Premium Famous Green Teas Longjing A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-premium-famous-green-teas-maofeng-no-1",
+        "green-premium-famous-green-teas-xiangxi-maojian-a",
+        "green-premium-famous-green-teas-xiangxi-maojian",
+        "green-premium-famous-green-teas-luosi-maojian",
+        "green-premium-famous-green-teas-maojian",
+        "green-premium-famous-green-teas-anji-white-tea",
+        "green-premium-famous-green-teas-golden-tea",
+        "green-premium-famous-green-teas-longjing-aa",
+        "green-premium-famous-green-teas-longjing"
+      ],
+      "descriptionKey": "Premium Famous Green Teas Longjing A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-premium-famous-green-teas-longjing",
@@ -2073,7 +3021,27 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU"
-      }
+      },
+      "nameKey": "Premium Famous Green Teas Longjing",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-premium-famous-green-teas-maofeng-no-1",
+        "green-premium-famous-green-teas-xiangxi-maojian-a",
+        "green-premium-famous-green-teas-xiangxi-maojian",
+        "green-premium-famous-green-teas-luosi-maojian",
+        "green-premium-famous-green-teas-maojian",
+        "green-premium-famous-green-teas-anji-white-tea",
+        "green-premium-famous-green-teas-golden-tea",
+        "green-premium-famous-green-teas-longjing-aa",
+        "green-premium-famous-green-teas-longjing-a"
+      ],
+      "descriptionKey": "Premium Famous Green Teas Longjing — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-others-xiao-maojian-no-1",
@@ -2112,7 +3080,25 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "others Xiao Maojian No.1",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-others-stir-fried-green-tea-super-premium",
+        "green-others-stir-fried-green-tea-a",
+        "green-others-yunnan-baked-xiao-maojian",
+        "green-others-yunnan-straight-leaf-green-tea",
+        "green-others-yunnan-straight-leaf-green-tea-grade-1",
+        "green-others-8810",
+        "green-others-4011"
+      ],
+      "descriptionKey": "others Xiao Maojian No.1 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-others-stir-fried-green-tea-super-premium",
@@ -2151,7 +3137,25 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "others Stir-fried Green Tea Super Premium",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-others-xiao-maojian-no-1",
+        "green-others-stir-fried-green-tea-a",
+        "green-others-yunnan-baked-xiao-maojian",
+        "green-others-yunnan-straight-leaf-green-tea",
+        "green-others-yunnan-straight-leaf-green-tea-grade-1",
+        "green-others-8810",
+        "green-others-4011"
+      ],
+      "descriptionKey": "others Stir-fried Green Tea Super Premium — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-others-stir-fried-green-tea-a",
@@ -2190,7 +3194,25 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "others Stir-fried Green Tea A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-others-xiao-maojian-no-1",
+        "green-others-stir-fried-green-tea-super-premium",
+        "green-others-yunnan-baked-xiao-maojian",
+        "green-others-yunnan-straight-leaf-green-tea",
+        "green-others-yunnan-straight-leaf-green-tea-grade-1",
+        "green-others-8810",
+        "green-others-4011"
+      ],
+      "descriptionKey": "others Stir-fried Green Tea A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-others-yunnan-baked-xiao-maojian",
@@ -2229,7 +3251,25 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "others Yunnan Baked Xiao Maojian",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-others-xiao-maojian-no-1",
+        "green-others-stir-fried-green-tea-super-premium",
+        "green-others-stir-fried-green-tea-a",
+        "green-others-yunnan-straight-leaf-green-tea",
+        "green-others-yunnan-straight-leaf-green-tea-grade-1",
+        "green-others-8810",
+        "green-others-4011"
+      ],
+      "descriptionKey": "others Yunnan Baked Xiao Maojian — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-others-yunnan-straight-leaf-green-tea",
@@ -2268,7 +3308,25 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "others Yunnan Straight-Leaf Green Tea",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-others-xiao-maojian-no-1",
+        "green-others-stir-fried-green-tea-super-premium",
+        "green-others-stir-fried-green-tea-a",
+        "green-others-yunnan-baked-xiao-maojian",
+        "green-others-yunnan-straight-leaf-green-tea-grade-1",
+        "green-others-8810",
+        "green-others-4011"
+      ],
+      "descriptionKey": "others Yunnan Straight-Leaf Green Tea — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-others-yunnan-straight-leaf-green-tea-grade-1",
@@ -2307,7 +3365,25 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "others Yunnan Straight-Leaf Green Tea Grade 1",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-others-xiao-maojian-no-1",
+        "green-others-stir-fried-green-tea-super-premium",
+        "green-others-stir-fried-green-tea-a",
+        "green-others-yunnan-baked-xiao-maojian",
+        "green-others-yunnan-straight-leaf-green-tea",
+        "green-others-8810",
+        "green-others-4011"
+      ],
+      "descriptionKey": "others Yunnan Straight-Leaf Green Tea Grade 1 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-others-8810",
@@ -2346,7 +3422,25 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "others 8810",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-others-xiao-maojian-no-1",
+        "green-others-stir-fried-green-tea-super-premium",
+        "green-others-stir-fried-green-tea-a",
+        "green-others-yunnan-baked-xiao-maojian",
+        "green-others-yunnan-straight-leaf-green-tea",
+        "green-others-yunnan-straight-leaf-green-tea-grade-1",
+        "green-others-4011"
+      ],
+      "descriptionKey": "others 8810 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-others-4011",
@@ -2385,7 +3479,25 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "others 4011",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-others-xiao-maojian-no-1",
+        "green-others-stir-fried-green-tea-super-premium",
+        "green-others-stir-fried-green-tea-a",
+        "green-others-yunnan-baked-xiao-maojian",
+        "green-others-yunnan-straight-leaf-green-tea",
+        "green-others-yunnan-straight-leaf-green-tea-grade-1",
+        "green-others-8810"
+      ],
+      "descriptionKey": "others 4011 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-matcha-5a",
@@ -2426,7 +3538,21 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Matcha 5A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-matcha-4a",
+        "green-matcha-3a",
+        "green-matcha-a"
+      ],
+      "descriptionKey": "Matcha 5A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-matcha-4a",
@@ -2467,7 +3593,21 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Matcha 4A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-matcha-5a",
+        "green-matcha-3a",
+        "green-matcha-a"
+      ],
+      "descriptionKey": "Matcha 4A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-matcha-3a",
@@ -2508,7 +3648,21 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Matcha 3A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-matcha-5a",
+        "green-matcha-4a",
+        "green-matcha-a"
+      ],
+      "descriptionKey": "Matcha 3A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "green-matcha-a",
@@ -2549,7 +3703,21 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Matcha A",
+      "catKey": "products.catGreen",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "green-matcha-5a",
+        "green-matcha-4a",
+        "green-matcha-3a"
+      ],
+      "descriptionKey": "Matcha A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "black-black-tea-fannings-2a",
@@ -2590,7 +3758,24 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Black Tea Fannings 2A",
+      "catKey": "products.catBlack",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "black-black-tea-fannings-a",
+        "black-black-tea-fannings-a-2",
+        "black-black-tea-fannings",
+        "black-black-tea-fannings-2",
+        "black-black-tea-fannings-black-tea-ctc",
+        "black-black-tea-fannings-black-tea-ctc-2"
+      ],
+      "descriptionKey": "Black Tea Fannings 2A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "black-black-tea-fannings-a",
@@ -2631,7 +3816,24 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Black Tea Fannings A",
+      "catKey": "products.catBlack",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "black-black-tea-fannings-2a",
+        "black-black-tea-fannings-a-2",
+        "black-black-tea-fannings",
+        "black-black-tea-fannings-2",
+        "black-black-tea-fannings-black-tea-ctc",
+        "black-black-tea-fannings-black-tea-ctc-2"
+      ],
+      "descriptionKey": "Black Tea Fannings A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "black-black-tea-fannings-a-2",
@@ -2672,7 +3874,24 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Black Tea Fannings A",
+      "catKey": "products.catBlack",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "black-black-tea-fannings-2a",
+        "black-black-tea-fannings-a",
+        "black-black-tea-fannings",
+        "black-black-tea-fannings-2",
+        "black-black-tea-fannings-black-tea-ctc",
+        "black-black-tea-fannings-black-tea-ctc-2"
+      ],
+      "descriptionKey": "Black Tea Fannings A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "black-black-tea-fannings",
@@ -2713,7 +3932,24 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Black Tea Fannings",
+      "catKey": "products.catBlack",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "black-black-tea-fannings-2a",
+        "black-black-tea-fannings-a",
+        "black-black-tea-fannings-a-2",
+        "black-black-tea-fannings-2",
+        "black-black-tea-fannings-black-tea-ctc",
+        "black-black-tea-fannings-black-tea-ctc-2"
+      ],
+      "descriptionKey": "Black Tea Fannings — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "black-black-tea-fannings-2",
@@ -2754,7 +3990,24 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Black Tea Fannings",
+      "catKey": "products.catBlack",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "black-black-tea-fannings-2a",
+        "black-black-tea-fannings-a",
+        "black-black-tea-fannings-a-2",
+        "black-black-tea-fannings",
+        "black-black-tea-fannings-black-tea-ctc",
+        "black-black-tea-fannings-black-tea-ctc-2"
+      ],
+      "descriptionKey": "Black Tea Fannings — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "black-black-tea-fannings-black-tea-ctc",
@@ -2795,7 +4048,24 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Black Tea Fannings Black Tea CTC",
+      "catKey": "products.catBlack",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "black-black-tea-fannings-2a",
+        "black-black-tea-fannings-a",
+        "black-black-tea-fannings-a-2",
+        "black-black-tea-fannings",
+        "black-black-tea-fannings-2",
+        "black-black-tea-fannings-black-tea-ctc-2"
+      ],
+      "descriptionKey": "Black Tea Fannings Black Tea CTC — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "black-black-tea-fannings-black-tea-ctc-2",
@@ -2836,7 +4106,24 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Black Tea Fannings Black Tea CTC",
+      "catKey": "products.catBlack",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "black-black-tea-fannings-2a",
+        "black-black-tea-fannings-a",
+        "black-black-tea-fannings-a-2",
+        "black-black-tea-fannings",
+        "black-black-tea-fannings-2",
+        "black-black-tea-fannings-black-tea-ctc"
+      ],
+      "descriptionKey": "Black Tea Fannings Black Tea CTC — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "black-black-tea-premium-dian-hong-black-tea",
@@ -2877,7 +4164,25 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Premium Dian Hong Black Tea",
+      "catKey": "products.catBlack",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "black-black-tea-op",
+        "black-black-tea-grade-5",
+        "black-black-tea-grade-4",
+        "black-black-tea-grade-3",
+        "black-black-tea-grade-2",
+        "black-black-tea-grade-1",
+        "black-black-tea-grade-1-2"
+      ],
+      "descriptionKey": "Premium Dian Hong Black Tea — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "black-black-tea-op",
@@ -2916,7 +4221,25 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Black Tea OP",
+      "catKey": "products.catBlack",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "black-black-tea-premium-dian-hong-black-tea",
+        "black-black-tea-grade-5",
+        "black-black-tea-grade-4",
+        "black-black-tea-grade-3",
+        "black-black-tea-grade-2",
+        "black-black-tea-grade-1",
+        "black-black-tea-grade-1-2"
+      ],
+      "descriptionKey": "Black Tea OP — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "black-black-tea-grade-5",
@@ -2957,7 +4280,25 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Black Tea Grade 5",
+      "catKey": "products.catBlack",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "black-black-tea-premium-dian-hong-black-tea",
+        "black-black-tea-op",
+        "black-black-tea-grade-4",
+        "black-black-tea-grade-3",
+        "black-black-tea-grade-2",
+        "black-black-tea-grade-1",
+        "black-black-tea-grade-1-2"
+      ],
+      "descriptionKey": "Black Tea Grade 5 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "black-black-tea-grade-4",
@@ -2998,7 +4339,25 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Black Tea Grade 4",
+      "catKey": "products.catBlack",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "black-black-tea-premium-dian-hong-black-tea",
+        "black-black-tea-op",
+        "black-black-tea-grade-5",
+        "black-black-tea-grade-3",
+        "black-black-tea-grade-2",
+        "black-black-tea-grade-1",
+        "black-black-tea-grade-1-2"
+      ],
+      "descriptionKey": "Black Tea Grade 4 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "black-black-tea-grade-3",
@@ -3039,7 +4398,25 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Black Tea Grade 3",
+      "catKey": "products.catBlack",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "black-black-tea-premium-dian-hong-black-tea",
+        "black-black-tea-op",
+        "black-black-tea-grade-5",
+        "black-black-tea-grade-4",
+        "black-black-tea-grade-2",
+        "black-black-tea-grade-1",
+        "black-black-tea-grade-1-2"
+      ],
+      "descriptionKey": "Black Tea Grade 3 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "black-black-tea-grade-2",
@@ -3080,7 +4457,25 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Black Tea Grade 2",
+      "catKey": "products.catBlack",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "black-black-tea-premium-dian-hong-black-tea",
+        "black-black-tea-op",
+        "black-black-tea-grade-5",
+        "black-black-tea-grade-4",
+        "black-black-tea-grade-3",
+        "black-black-tea-grade-1",
+        "black-black-tea-grade-1-2"
+      ],
+      "descriptionKey": "Black Tea Grade 2 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "black-black-tea-grade-1",
@@ -3121,7 +4516,25 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Black Tea Grade 1",
+      "catKey": "products.catBlack",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "black-black-tea-premium-dian-hong-black-tea",
+        "black-black-tea-op",
+        "black-black-tea-grade-5",
+        "black-black-tea-grade-4",
+        "black-black-tea-grade-3",
+        "black-black-tea-grade-2",
+        "black-black-tea-grade-1-2"
+      ],
+      "descriptionKey": "Black Tea Grade 1 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "black-black-tea-grade-1-2",
@@ -3162,7 +4575,25 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Black Tea Grade 1",
+      "catKey": "products.catBlack",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "black-black-tea-premium-dian-hong-black-tea",
+        "black-black-tea-op",
+        "black-black-tea-grade-5",
+        "black-black-tea-grade-4",
+        "black-black-tea-grade-3",
+        "black-black-tea-grade-2",
+        "black-black-tea-grade-1"
+      ],
+      "descriptionKey": "Black Tea Grade 1 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "black-premium-famous-black-teas-red-maofeng",
@@ -3202,7 +4633,21 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU"
-      }
+      },
+      "nameKey": "Premium Famous Black Teas Red Maofeng",
+      "catKey": "products.catBlack",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "black-premium-famous-black-teas-golden-needle-black-tea",
+        "black-premium-famous-black-teas-floral-souchong",
+        "black-premium-famous-black-teas-golden-peony-no-1"
+      ],
+      "descriptionKey": "Premium Famous Black Teas Red Maofeng — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "black-premium-famous-black-teas-golden-needle-black-tea",
@@ -3241,7 +4686,21 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Premium Famous Black Teas Golden Needle Black Tea",
+      "catKey": "products.catBlack",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "black-premium-famous-black-teas-red-maofeng",
+        "black-premium-famous-black-teas-floral-souchong",
+        "black-premium-famous-black-teas-golden-peony-no-1"
+      ],
+      "descriptionKey": "Premium Famous Black Teas Golden Needle Black Tea — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "black-premium-famous-black-teas-floral-souchong",
@@ -3280,7 +4739,21 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Premium Famous Black Teas Floral Souchong",
+      "catKey": "products.catBlack",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "black-premium-famous-black-teas-red-maofeng",
+        "black-premium-famous-black-teas-golden-needle-black-tea",
+        "black-premium-famous-black-teas-golden-peony-no-1"
+      ],
+      "descriptionKey": "Premium Famous Black Teas Floral Souchong — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "black-premium-famous-black-teas-golden-peony-no-1",
@@ -3319,7 +4792,21 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Premium Famous Black Teas Golden Peony No.1",
+      "catKey": "products.catBlack",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "black-premium-famous-black-teas-red-maofeng",
+        "black-premium-famous-black-teas-golden-needle-black-tea",
+        "black-premium-famous-black-teas-floral-souchong"
+      ],
+      "descriptionKey": "Premium Famous Black Teas Golden Peony No.1 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "dark-pu-er-tea-fannings",
@@ -3360,7 +4847,17 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Pu'er Tea Fannings",
+      "catKey": "products.catPuer",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [],
+      "descriptionKey": "Pu'er Tea Fannings — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "dark-fermented-pu-er",
@@ -3401,7 +4898,17 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Fermented Pu'er",
+      "catKey": "products.catPuer",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [],
+      "descriptionKey": "Fermented Pu'er — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "dark-tea-fossil",
@@ -3440,7 +4947,17 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Tea Fossil",
+      "catKey": "products.catPuer",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [],
+      "descriptionKey": "Tea Fossil — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "dark-pu-er-tea-cakes-pu-er-cake-1",
@@ -3479,7 +4996,20 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Pu'er Tea Cakes Pu'er Cake 1",
+      "catKey": "products.catPuer",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "dark-pu-er-tea-cakes-pu-er-cake-2",
+        "dark-pu-er-tea-cakes-pu-er-cake-3"
+      ],
+      "descriptionKey": "Pu'er Tea Cakes Pu'er Cake 1 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "dark-pu-er-tea-cakes-pu-er-cake-2",
@@ -3518,7 +5048,20 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Pu'er Tea Cakes Pu'er Cake 2",
+      "catKey": "products.catPuer",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "dark-pu-er-tea-cakes-pu-er-cake-1",
+        "dark-pu-er-tea-cakes-pu-er-cake-3"
+      ],
+      "descriptionKey": "Pu'er Tea Cakes Pu'er Cake 2 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "dark-pu-er-tea-cakes-pu-er-cake-3",
@@ -3557,7 +5100,20 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Pu'er Tea Cakes Pu'er Cake 3",
+      "catKey": "products.catPuer",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "dark-pu-er-tea-cakes-pu-er-cake-1",
+        "dark-pu-er-tea-cakes-pu-er-cake-2"
+      ],
+      "descriptionKey": "Pu'er Tea Cakes Pu'er Cake 3 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "white-silver-needle-aa",
@@ -3598,7 +5154,20 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Silver Needle AA",
+      "catKey": "products.catWhite",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "white-silver-needle-a",
+        "white-silver-needle"
+      ],
+      "descriptionKey": "Silver Needle AA — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "white-silver-needle-a",
@@ -3639,7 +5208,20 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Silver Needle A",
+      "catKey": "products.catWhite",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "white-silver-needle-aa",
+        "white-silver-needle"
+      ],
+      "descriptionKey": "Silver Needle A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "white-silver-needle",
@@ -3680,7 +5262,20 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Silver Needle",
+      "catKey": "products.catWhite",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "white-silver-needle-aa",
+        "white-silver-needle-a"
+      ],
+      "descriptionKey": "Silver Needle — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "white-white-peony-aa",
@@ -3719,7 +5314,20 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Organic"
-      }
+      },
+      "nameKey": "White Peony AA",
+      "catKey": "products.catWhite",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "white-white-peony-a",
+        "white-white-peony"
+      ],
+      "descriptionKey": "White Peony AA — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "white-white-peony-a",
@@ -3759,7 +5367,20 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU"
-      }
+      },
+      "nameKey": "White Peony A",
+      "catKey": "products.catWhite",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "white-white-peony-aa",
+        "white-white-peony"
+      ],
+      "descriptionKey": "White Peony A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "white-white-peony",
@@ -3799,7 +5420,20 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU"
-      }
+      },
+      "nameKey": "White Peony",
+      "catKey": "products.catWhite",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "white-white-peony-aa",
+        "white-white-peony-a"
+      ],
+      "descriptionKey": "White Peony — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "white-white-dragon-pearl",
@@ -3839,7 +5473,17 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, Organic"
-      }
+      },
+      "nameKey": "White Dragon Pearl",
+      "catKey": "products.catWhite",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [],
+      "descriptionKey": "White Dragon Pearl — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "white-white-tea-fannings-a",
@@ -3880,7 +5524,19 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "White tea Fannings A",
+      "catKey": "products.catWhite",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "white-white-tea-fannings"
+      ],
+      "descriptionKey": "White tea Fannings A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "white-white-tea-fannings",
@@ -3921,7 +5577,19 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "White tea Fannings",
+      "catKey": "products.catWhite",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "white-white-tea-fannings-a"
+      ],
+      "descriptionKey": "White tea Fannings — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "flower-large-leaf-scented-tea",
@@ -3960,7 +5628,17 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Large-leaf Scented Tea",
+      "catKey": "products.catFlower",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🌸",
+      "relatedIds": [],
+      "descriptionKey": "Large-leaf Scented Tea — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "flower-jasmine-tea-no-1",
@@ -4001,7 +5679,19 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Jasmine Tea No.1",
+      "catKey": "products.catFlower",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🌸",
+      "relatedIds": [
+        "flower-jasmine-tea-no-3"
+      ],
+      "descriptionKey": "Jasmine Tea No.1 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "flower-jasmine-tea-no-3",
@@ -4042,7 +5732,19 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Jasmine Tea No.3",
+      "catKey": "products.catFlower",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🌸",
+      "relatedIds": [
+        "flower-jasmine-tea-no-1"
+      ],
+      "descriptionKey": "Jasmine Tea No.3 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "flower-jasmine-dragon-pearl",
@@ -4082,7 +5784,17 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "EU, Organic"
-      }
+      },
+      "nameKey": "Jasmine Dragon Pearl",
+      "catKey": "products.catFlower",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🌸",
+      "relatedIds": [],
+      "descriptionKey": "Jasmine Dragon Pearl — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "flower-blooming-tea-daqian-rihong-lychee",
@@ -4121,7 +5833,21 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Blooming Tea Daqian Rihong Lychee",
+      "catKey": "products.catFlower",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🌸",
+      "relatedIds": [
+        "flower-blooming-tea-golden-altar",
+        "flower-blooming-tea-dragon-pearl",
+        "flower-blooming-tea-lily-fairy-jasmine-lily"
+      ],
+      "descriptionKey": "Blooming Tea Daqian Rihong Lychee — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "flower-blooming-tea-golden-altar",
@@ -4160,7 +5886,21 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Blooming Tea Golden Altar",
+      "catKey": "products.catFlower",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🌸",
+      "relatedIds": [
+        "flower-blooming-tea-daqian-rihong-lychee",
+        "flower-blooming-tea-dragon-pearl",
+        "flower-blooming-tea-lily-fairy-jasmine-lily"
+      ],
+      "descriptionKey": "Blooming Tea Golden Altar — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "flower-blooming-tea-dragon-pearl",
@@ -4199,7 +5939,21 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Blooming Tea Dragon Pearl",
+      "catKey": "products.catFlower",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🌸",
+      "relatedIds": [
+        "flower-blooming-tea-daqian-rihong-lychee",
+        "flower-blooming-tea-golden-altar",
+        "flower-blooming-tea-lily-fairy-jasmine-lily"
+      ],
+      "descriptionKey": "Blooming Tea Dragon Pearl — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "flower-blooming-tea-lily-fairy-jasmine-lily",
@@ -4238,7 +5992,21 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Blooming Tea Lily Fairy (Jasmine & Lily)",
+      "catKey": "products.catFlower",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🌸",
+      "relatedIds": [
+        "flower-blooming-tea-daqian-rihong-lychee",
+        "flower-blooming-tea-golden-altar",
+        "flower-blooming-tea-dragon-pearl"
+      ],
+      "descriptionKey": "Blooming Tea Lily Fairy (Jasmine & Lily) — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "oolong-minbei-oolong-floral-da-hong-pao-a",
@@ -4279,7 +6047,21 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Minbei Oolong Floral Da Hong Pao A",
+      "catKey": "products.catOolong",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "oolong-minbei-oolong-floral-da-hong-pao",
+        "oolong-minbei-oolong-da-hong-pao-no-2",
+        "oolong-minbei-oolong-da-hong-pao-no-1"
+      ],
+      "descriptionKey": "Minbei Oolong Floral Da Hong Pao A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "oolong-minbei-oolong-floral-da-hong-pao",
@@ -4320,7 +6102,21 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Minbei Oolong Floral Da Hong Pao",
+      "catKey": "products.catOolong",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "oolong-minbei-oolong-floral-da-hong-pao-a",
+        "oolong-minbei-oolong-da-hong-pao-no-2",
+        "oolong-minbei-oolong-da-hong-pao-no-1"
+      ],
+      "descriptionKey": "Minbei Oolong Floral Da Hong Pao — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "oolong-minbei-oolong-da-hong-pao-no-2",
@@ -4361,7 +6157,21 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Minbei Oolong Da Hong Pao No.2",
+      "catKey": "products.catOolong",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "oolong-minbei-oolong-floral-da-hong-pao-a",
+        "oolong-minbei-oolong-floral-da-hong-pao",
+        "oolong-minbei-oolong-da-hong-pao-no-1"
+      ],
+      "descriptionKey": "Minbei Oolong Da Hong Pao No.2 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "oolong-minbei-oolong-da-hong-pao-no-1",
@@ -4402,7 +6212,21 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Minbei Oolong Da Hong Pao No.1",
+      "catKey": "products.catOolong",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "oolong-minbei-oolong-floral-da-hong-pao-a",
+        "oolong-minbei-oolong-floral-da-hong-pao",
+        "oolong-minbei-oolong-da-hong-pao-no-2"
+      ],
+      "descriptionKey": "Minbei Oolong Da Hong Pao No.1 — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "oolong-minnan-oolong-dongding-oolong",
@@ -4442,7 +6266,23 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU"
-      }
+      },
+      "nameKey": "Minnan Oolong Dongding Oolong",
+      "catKey": "products.catOolong",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "oolong-minnan-oolong-floral-tieguanyin-a",
+        "oolong-minnan-oolong-floral-tieguanyin",
+        "oolong-minnan-oolong-green-oolong-aa",
+        "oolong-minnan-oolong-green-oolong",
+        "oolong-minnan-oolong-rich-aroma-oolong"
+      ],
+      "descriptionKey": "Minnan Oolong Dongding Oolong — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "oolong-minnan-oolong-floral-tieguanyin-a",
@@ -4483,7 +6323,23 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Minnan Oolong Floral Tieguanyin A",
+      "catKey": "products.catOolong",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "oolong-minnan-oolong-dongding-oolong",
+        "oolong-minnan-oolong-floral-tieguanyin",
+        "oolong-minnan-oolong-green-oolong-aa",
+        "oolong-minnan-oolong-green-oolong",
+        "oolong-minnan-oolong-rich-aroma-oolong"
+      ],
+      "descriptionKey": "Minnan Oolong Floral Tieguanyin A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "oolong-minnan-oolong-floral-tieguanyin",
@@ -4524,7 +6380,23 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Minnan Oolong Floral Tieguanyin",
+      "catKey": "products.catOolong",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "oolong-minnan-oolong-dongding-oolong",
+        "oolong-minnan-oolong-floral-tieguanyin-a",
+        "oolong-minnan-oolong-green-oolong-aa",
+        "oolong-minnan-oolong-green-oolong",
+        "oolong-minnan-oolong-rich-aroma-oolong"
+      ],
+      "descriptionKey": "Minnan Oolong Floral Tieguanyin — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "oolong-minnan-oolong-green-oolong-aa",
@@ -4565,7 +6437,23 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Minnan Oolong Green Oolong AA",
+      "catKey": "products.catOolong",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "oolong-minnan-oolong-dongding-oolong",
+        "oolong-minnan-oolong-floral-tieguanyin-a",
+        "oolong-minnan-oolong-floral-tieguanyin",
+        "oolong-minnan-oolong-green-oolong",
+        "oolong-minnan-oolong-rich-aroma-oolong"
+      ],
+      "descriptionKey": "Minnan Oolong Green Oolong AA — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "oolong-minnan-oolong-green-oolong",
@@ -4606,7 +6494,23 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Minnan Oolong Green Oolong",
+      "catKey": "products.catOolong",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "oolong-minnan-oolong-dongding-oolong",
+        "oolong-minnan-oolong-floral-tieguanyin-a",
+        "oolong-minnan-oolong-floral-tieguanyin",
+        "oolong-minnan-oolong-green-oolong-aa",
+        "oolong-minnan-oolong-rich-aroma-oolong"
+      ],
+      "descriptionKey": "Minnan Oolong Green Oolong — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "oolong-minnan-oolong-rich-aroma-oolong",
@@ -4647,7 +6551,23 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Minnan Oolong Rich Aroma Oolong",
+      "catKey": "products.catOolong",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "oolong-minnan-oolong-dongding-oolong",
+        "oolong-minnan-oolong-floral-tieguanyin-a",
+        "oolong-minnan-oolong-floral-tieguanyin",
+        "oolong-minnan-oolong-green-oolong-aa",
+        "oolong-minnan-oolong-green-oolong"
+      ],
+      "descriptionKey": "Minnan Oolong Rich Aroma Oolong — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "oolong-milk-oolong",
@@ -4688,7 +6608,17 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Milk Oolong",
+      "catKey": "products.catOolong",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [],
+      "descriptionKey": "Milk Oolong — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "oolong-ginseng-oolong",
@@ -4727,7 +6657,17 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional"
-      }
+      },
+      "nameKey": "Ginseng Oolong",
+      "catKey": "products.catOolong",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [],
+      "descriptionKey": "Ginseng Oolong — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "oolong-oolong-tea-fannings-a",
@@ -4768,7 +6708,19 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Oolong tea Fannings A",
+      "catKey": "products.catOolong",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "oolong-oolong-tea-fannings"
+      ],
+      "descriptionKey": "Oolong tea Fannings A — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "oolong-oolong-tea-fannings",
@@ -4809,7 +6761,19 @@
         "packaging": "25kg/bag",
         "minOrder": "100kg",
         "certifications": "Conventional, EU, Organic"
-      }
+      },
+      "nameKey": "Oolong tea Fannings",
+      "catKey": "products.catOolong",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderBulk",
+        "products.orderSample"
+      ],
+      "emoji": "🍵",
+      "relatedIds": [
+        "oolong-oolong-tea-fannings-a"
+      ],
+      "descriptionKey": "Oolong tea Fannings — Xiangfeng Tea Group bulk export tea."
     },
     {
       "id": "oem-custom-blending",
@@ -4848,7 +6812,19 @@
         "packaging": "Custom / Per client",
         "minOrder": "Negotiable",
         "certifications": "Per client requirement"
-      }
+      },
+      "nameKey": "OEM Custom Tea Blending",
+      "catKey": "products.catOEM",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderOEM",
+        "products.orderBulk"
+      ],
+      "emoji": "🏭",
+      "relatedIds": [
+        "oem-private-label"
+      ],
+      "descriptionKey": "OEM Custom Tea Blending - tailored private-label tea solutions."
     },
     {
       "id": "oem-private-label",
@@ -4887,7 +6863,19 @@
         "packaging": "Custom / Per client",
         "minOrder": "Negotiable",
         "certifications": "Per client requirement"
-      }
+      },
+      "nameKey": "ODM Private Label Service",
+      "catKey": "products.catOEM",
+      "region": "products.regionHunan",
+      "orderTypes": [
+        "products.orderOEM",
+        "products.orderBulk"
+      ],
+      "emoji": "🏷",
+      "relatedIds": [
+        "oem-custom-blending"
+      ],
+      "descriptionKey": "ODM Private Label Service - turnkey tea solutions under your brand."
     }
   ]
 }

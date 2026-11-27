@@ -70,7 +70,7 @@
       <div class="hidden lg:flex items-center gap-6">
         <a href="index.html#about" class="nav-link text-[var(--text-dark)]/80 text-sm font-medium uppercase tracking-wide">About</a>
         <a href="index.html#products" class="nav-link text-[var(--primary)] text-sm font-medium uppercase tracking-wide">Products</a>
-        <a href="index.html#news" class="nav-link text-[var(--text-dark)]/80 text-sm font-medium uppercase tracking-wide">Latest Updates</a>
+        <a href="index.html#news" class="nav-link text-[var(--text-dark)]/80 text-sm font-medium uppercase tracking-wide">News</a>
         <a href="index.html#contact" class="nav-link text-[var(--text-dark)]/80 text-sm font-medium uppercase tracking-wide">Contact</a>
         <div class="flex items-center gap-1 ml-2">
           <button onclick="switchLang('en')" class="px-2.5 py-1 rounded-full border border-gray-300 text-xs text-gray-500 hover:bg-[var(--primary)] hover:text-white hover:border-[var(--primary)] transition-all">EN</button>
@@ -86,7 +86,7 @@
     <div id="mobile-menu" class="hidden lg:hidden flex-col bg-white/98 backdrop-blur-md px-6 py-6 gap-4 shadow-lg">
       <a href="index.html#about" class="text-sm font-medium uppercase">About</a>
       <a href="index.html#products" class="text-sm font-medium uppercase">Products</a>
-      <a href="index.html#news" class="text-sm font-medium uppercase">Latest Updates</a>
+      <a href="index.html#news" class="text-sm font-medium uppercase">News</a>
       <a href="index.html#contact" class="text-sm font-medium uppercase">Contact</a>
     </div>
   </nav>
@@ -136,7 +136,7 @@
 
   <!-- FLOATING INQUIRY -->
   <div class="fixed bottom-6 right-6 z-40 flex flex-col gap-2">
-    <a id="float-wa" href="tel:400-059-8108" class="w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform" style="background:#30b4a8;" title="Phone">
+    <a id="float-wa" href="tel:+8673184652476" class="w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform" style="background:#30b4a8;" title="Phone">
       <i class="fas fa-phone text-white text-xl"></i>
     </a>
     <a id="float-email" href="#" class="w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform" style="background:var(--primary);" title="Email">
@@ -167,7 +167,7 @@
       document.title = (currentLang === 'zh' ? getCategoryNameCN() : getCategoryName()) + ' | Xiangfeng Tea';
 
       if (DATA.inquiry) {
-        document.getElementById('float-wa').href = 'tel:400-059-8108';
+        document.getElementById('float-wa').href = 'tel:+8673184652476';
         document.getElementById('float-email').href = 'mailto:' + DATA.inquiry.email;
       }
 

@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
   <link rel="icon" type="image/png" href="https://video.aultras-tea.com/%E6%B9%98%E4%B8%B0logo%E5%B9%BF%E5%91%8A%E8%AF%AD-06.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Xiangfeng Tea Group Certifications & Honors - EU Organic, USDA Organic, Rainforest Alliance, ISO 22000, HACCP, and World Tea Expo Gold Award.">
-    <title data-i18n="certs.title">Certifications & Honors - Xiangfeng Tea Group</title>
+    <meta name="description" content="Xiangfeng Tea Group Certificates & Honors - EU Organic, USDA Organic, Rainforest Alliance, ISO 22000, HACCP, and World Tea Expo Gold Award.">
+    <title data-i18n="certs.title">Certificates & Honors - Xiangfeng Tea Group</title>
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -298,7 +298,62 @@
                 gap: 1rem;
             }
         }
-    </style>
+
+        /* ===== Grouped Certificates Grid ===== */
+        #certsGrid { display: block; }
+        .cert-group-title { text-align:center; margin:2.5rem 0 1.5rem; color:var(--dark,#1a3a2e); font-size:1.4rem; }
+        .cert-group-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:1.5rem; margin-bottom:1rem; }
+        .cert-badge-numbered { position:relative; text-align:center; }
+        .cert-order-badge { position:absolute; top:8px; left:8px; width:26px; height:26px; border-radius:50%; background:var(--primary,#30b4a8); color:#fff; font-size:0.85rem; display:flex; align-items:center; justify-content:center; }
+        .cert-sub { color:#888; font-size:0.9rem; margin-top:0.25rem; }
+
+        /* ---- Certificate photo card + multi-page lightbox ---- */
+        .cert-badge-photo { position: relative; padding: 0.5rem; }
+        .cert-photo-clickable { cursor: pointer; }
+        .cert-photo-clickable img { transition: var(--transition); }
+        .cert-photo-clickable:hover img { transform: scale(1.04); }
+        .cert-page-badge {
+            position: absolute; top: 8px; right: 8px;
+            background: var(--primary, #2e7d32); color: #fff;
+            font-size: 0.72rem; padding: 2px 8px; border-radius: 999px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+        }
+        .cert-view-hint {
+            display: block; text-align: center; font-size: 0.74rem;
+            color: var(--primary, #2e7d32); margin-top: 0.4rem; opacity: 0.85;
+        }
+        .lightbox-overlay {
+            display: none; position: fixed; inset: 0;
+            background: rgba(0,0,0,0.92); z-index: 10000;
+            align-items: center; justify-content: center; flex-direction: column; padding: 2rem 1rem;
+        }
+        .lightbox-overlay.active { display: flex; }
+        .lightbox-content { position: relative; max-width: 92vw; display: flex; flex-direction: column; align-items: center; }
+        .lightbox-content img {
+            max-width: 92vw; max-height: 76vh; object-fit: contain;
+            border-radius: 8px; box-shadow: 0 8px 40px rgba(0,0,0,0.5); background: #fff;
+        }
+        .lightbox-caption { color: #fff; font-size: 0.95rem; margin-top: 0.85rem; text-align: center; }
+        .lightbox-close, .lightbox-prev, .lightbox-next {
+            position: absolute; background: rgba(255,255,255,0.15); color: #fff; border: none;
+            cursor: pointer; display: flex; align-items: center; justify-content: center;
+            border-radius: 50%; transition: var(--transition); z-index: 2;
+        }
+        .lightbox-close { top: 20px; right: 24px; width: 44px; height: 44px; font-size: 1.8rem; line-height: 1; }
+        .lightbox-prev, .lightbox-next { top: 50%; transform: translateY(-50%); width: 50px; height: 50px; font-size: 2rem; line-height: 1; }
+        .lightbox-prev { left: 18px; } .lightbox-next { right: 18px; }
+        .lightbox-close:hover, .lightbox-prev:hover, .lightbox-next:hover { background: var(--primary, #2e7d32); }
+        .lightbox-dots { display: flex; gap: 8px; margin-top: 1.1rem; z-index: 2; }
+        .lightbox-dot {
+            width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.4);
+            border: none; cursor: pointer; padding: 0; transition: var(--transition);
+        }
+        .lightbox-dot.active { background: var(--accent, #ffc107); width: 28px; border-radius: 5px; }
+        @media (max-width: 768px) {
+            .lightbox-prev { left: 6px; } .lightbox-next { right: 6px; }
+            .lightbox-close { top: 12px; right: 12px; }
+        }
+        </style>
 </head>
 <body>
     <!-- ==================== TOP BAR ==================== -->
@@ -306,13 +361,15 @@
         <div class="container">
             <div class="topbar-left">
                 <a href="mailto:admin@xf-tea.com" title="Email"><i class="fas fa-envelope"></i> admin@xf-tea.com</a>
-                <a href="tel:400-059-8108" title="Phone"><i class="fas fa-phone-alt"></i> 400-059-8108</a>
+                <a href="tel:+8673184652476" title="Phone"><i class="fas fa-phone-alt"></i> +86 731 8465 2476</a>
+                <a href="mailto:admin@aultrastea.com" title="Email (Guizhou Office)"><i class="fas fa-envelope"></i> admin@aultrastea.com</a>
+                <a href="https://wa.me/8613975899978" target="_blank" rel="noopener" title="WhatsApp"><i class="fab fa-whatsapp"></i> +86 139 7589 9978</a>
             </div>
             <div class="topbar-right">
                 <a href="https://www.linkedin.com" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
                 <a href="https://www.facebook.com" target="_blank" rel="noopener" title="Facebook"><i class="fab fa-facebook-f"></i></a>
                 <a href="https://www.instagram.com" target="_blank" rel="noopener" title="Instagram"><i class="fab fa-instagram"></i></a>
-                <a href="tel:400-059-8108" target="_blank" rel="noopener" title="Phone"><i class="fas fa-phone"></i></a>
+                <a href="tel:+8673184652476" target="_blank" rel="noopener" title="Phone"><i class="fas fa-phone"></i></a>
                 <span id="lang-selector"></span>
             </div>
         </div>
@@ -329,7 +386,7 @@
                     <a href="index.html" class="nav-link" data-i18n="common.home">Home</a>
                 </div>
                 <div class="nav-item">
-                    <a href="certs.html" class="nav-link active" data-i18n="common.certsHonors">Certifications</a>
+                    <a href="certs.html" class="nav-link active" data-i18n="common.certsHonors">Certificates</a>
                 </div>
                 <div class="nav-item">
                     <a href="about.html" class="nav-link" data-i18n="common.about">About Us</a>
@@ -350,7 +407,7 @@
                     </div>
                 </div>
                 <div class="nav-item">
-                    <a href="news.html" class="nav-link" data-i18n="common.latestUpdates">Latest Updates</a>
+                    <a href="news.html" class="nav-link" data-i18n="common.latestUpdates">News</a>
                 </div>
                 <div class="nav-item">
                     <a href="contact.html" class="nav-link" data-i18n="common.contact">Contact Us</a>
@@ -369,12 +426,12 @@
     <!-- ==================== PAGE HERO ==================== -->
     <section class="page-banner">
         <div class="container">
-            <h1 data-i18n="certs.title">Certifications &amp; Honors</h1>
+            <h1 data-i18n="certs.title">Certificates &amp; Honors</h1>
             <p data-i18n="certs.subtitle">Our commitment to quality is validated by international authorities</p>
             <div class="breadcrumb">
                 <a href="index.html" data-i18n="common.home">Home</a>
                 <span>/</span>
-                <span data-i18n="common.certsHonors">Certifications &amp; Honors</span>
+                <span data-i18n="common.certsHonors">Certificates &amp; Honors</span>
             </div>
         </div>
     </section>
@@ -383,7 +440,7 @@
     <section class="section" style="background: white;">
         <div class="container">
             <div class="section-title">
-                <h2 data-i18n="sectionTitle">International Certifications</h2>
+                <h2 data-i18n="sectionTitle">International Certificates</h2>
                 <p data-i18n="sectionDesc">Every certificate represents our unwavering commitment to quality, safety, and sustainability</p>
             </div>
             <div class="certs-grid" id="certsGrid">
@@ -392,11 +449,23 @@
         </div>
     </section>
 
+    <!-- Certificate image lightbox (multi-page) -->
+    <div class="lightbox-overlay" id="certLightbox" onclick="certCloseLightbox(event)">
+      <button class="lightbox-close" id="certLbClose" onclick="certCloseLightbox()" aria-label="Close">&times;</button>
+      <button class="lightbox-prev" id="certLbPrev" onclick="certLbNav(-1)" aria-label="Previous">&#8249;</button>
+      <div class="lightbox-content" onclick="event.stopPropagation()">
+        <img id="certLbImg" src="" alt="Certificate">
+        <div class="lightbox-caption" id="certLbCaption"></div>
+      </div>
+      <button class="lightbox-next" id="certLbNext" onclick="certLbNav(1)" aria-label="Next">&#8250;</button>
+      <div class="lightbox-dots" id="certLbDots"></div>
+    </div>
+
     <!-- ==================== QUALITY CONTROL & CERTIFICATIONS (从 about.html 移入) ==================== -->
     <section class="about-quality-section" style="background: var(--bg-light);">
         <div class="container">
             <div class="section-title">
-                <h2 data-i18n="about.qcTitle">Quality Control &amp; Certifications</h2>
+                <h2 data-i18n="about.qcTitle">Quality Control &amp; Certificates</h2>
                 <p data-i18n="about.qcDesc">Rigorous quality standards backed by international certifications</p>
             </div>
             <div class="qc-process">
@@ -424,44 +493,6 @@
                     <i class="fas fa-globe"></i>
                     <h4 data-i18n="about.qcGlobalTitle">Global Standards</h4>
                     <p data-i18n="about.qcGlobalDesc">Compliance with EU MRL, FDA, and destination country regulations</p>
-                </div>
-            </div>
-            <h3 style="text-align:center; margin-bottom: 2rem; color: var(--dark);" data-i18n="about.certSectionTitle">Our Certifications</h3>
-            <div class="cert-badges-grid">
-                <div class="cert-badge-card">
-                    <div class="cert-icon"><i class="fas fa-leaf"></i></div>
-                    <h4 data-i18n="certs.euOrganic">EU Organic Certification</h4>
-                    <p data-i18n="about.certEuDesc">Compliant with EU Regulation (EC) No 834/2007</p>
-                </div>
-                <div class="cert-badge-card">
-                    <div class="cert-icon"><i class="fas fa-seedling"></i></div>
-                    <h4 data-i18n="certs.usdaOrganic">USDA Organic Certification</h4>
-                    <p data-i18n="about.certUsdaDesc">NOP certified for the United States market</p>
-                </div>
-                <div class="cert-badge-card">
-                    <div class="cert-icon"><i class="fas fa-tree"></i></div>
-                    <h4 data-i18n="certs.rainforest">Rainforest Alliance</h4>
-                    <p data-i18n="about.certRainDesc">Sustainable farming &amp; ethical sourcing certified</p>
-                </div>
-                <div class="cert-badge-card">
-                    <div class="cert-icon"><i class="fas fa-shield-halved"></i></div>
-                    <h4 data-i18n="certs.iso22000">ISO 22000 Food Safety</h4>
-                    <p data-i18n="about.certIsoDesc">International food safety management system</p>
-                </div>
-                <div class="cert-badge-card">
-                    <div class="cert-icon"><i class="fas fa-check-double"></i></div>
-                    <h4 data-i18n="certs.haccp">HACCP Certification</h4>
-                    <p data-i18n="about.certHaccpDesc">Hazard analysis and critical control points</p>
-                </div>
-                <div class="cert-badge-card">
-                    <div class="cert-icon"><i class="fas fa-trophy"></i></div>
-                    <h4 data-i18n="certs.goldAward">World Tea Expo Gold Award</h4>
-                    <p data-i18n="about.certGoldDesc">Highest honor at the 2026 World Tea Expo</p>
-                </div>
-                <div class="cert-badge-card">
-                    <div class="cert-icon"><i class="fas fa-shield"></i></div>
-                    <h4 data-i18n="certs.fssc22000">FSSC 22000 Food Safety</h4>
-                    <p data-i18n="about.certFsscDesc">FSSC 22000 certified food safety management system</p>
                 </div>
             </div>
         </div>
@@ -526,8 +557,8 @@
                     <ul class="footer-links">
                         <li><a href="about.html" data-i18n="common.about">About Us</a></li>
                         <li><a href="products.html" data-i18n="common.products">Products</a></li>
-                        <li><a href="news.html" data-i18n="common.latestUpdates">Latest Updates</a></li>
-                        <li><a href="certs.html" data-i18n="common.certsHonors">Certifications &amp; Honors</a></li>
+                        <li><a href="news.html" data-i18n="common.latestUpdates">News</a></li>
+                        <li><a href="certs.html" data-i18n="common.certsHonors">Certificates &amp; Honors</a></li>
                         <li><a href="contact.html" data-i18n="common.contact">Contact</a></li>
                     </ul>
                 </div>
@@ -546,10 +577,11 @@
                 <div>
                     <h4 class="footer-title" data-i18n="footer.contactTitle">Contact Us</h4>
                     <ul class="footer-contact">
-                        <li><i class="fas fa-map-marker-alt"></i> Xiangfeng Tea Innovation Industrial Park, No.12 Dongshi'er Rd., Changsha County, Changsha, Hunan, China</li>
-                        <li><i class="fas fa-phone"></i> 400-059-8108</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 4/F, Building 1, Xiangfeng Tea Innovation Industry Park, No.12 Dongshi'er Road, Changsha County, Changsha, Hunan, China</li>
+                        <li><i class="fas fa-phone"></i> +86 731 8465 2476</li>
                         <li><i class="fas fa-envelope"></i> admin@xf-tea.com</li>
-                        <li><i class="fas fa-phone"></i> 400-059-8108</li>
+                        <li><i class="fas fa-envelope"></i> admin@aultrastea.com</li>
+                        <li><i class="fab fa-whatsapp"></i> <a href="https://wa.me/8613975899978" target="_blank" rel="noopener">+86 139 7589 9978</a></li>
                     </ul>
                 </div>
             </div>
@@ -666,35 +698,24 @@
     }
 
     /* Fallback content shown when data.json has no certificates (admin can override) */
+    var GROUP_TITLES = {
+      1: { en: 'Quality & Food Safety Standards', zh: '质量与食品安全标准' },
+      2: { en: 'Organic Certification', zh: '有机认证' },
+      3: { en: 'Sustainability & Social Responsibility', zh: '可持续发展与社会责任' }
+    };
     var DEFAULT_CERTS = [
-      { id:1, order:1, icon:'', image:'',
-        name:{en:'EU Organic Certification',ru:'',de:'',zh:''},
-        desc:{en:'Certified compliant with EU Regulation (EC) No 834/2007 and 889/2008. Our organic tea plantations undergo annual inspections by EU-accredited certification bodies to ensure zero pesticide residues and sustainable farming practices.',ru:'',de:'',zh:''},
-        year:{en:'Certified since 2005',ru:'',de:'',zh:''} },
-      { id:2, order:2, icon:'', image:'',
-        name:{en:'USDA Organic Certification',ru:'',de:'',zh:''},
-        desc:{en:'Certified under the USDA National Organic Program (NOP) standards. Our products meet the strict requirements for the United States organic market, verified by USDA-accredited certifying agents.',ru:'',de:'',zh:''},
-        year:{en:'Certified since 2008',ru:'',de:'',zh:''} },
-      { id:3, order:3, icon:'', image:'',
-        name:{en:'Rainforest Alliance',ru:'',de:'',zh:''},
-        desc:{en:'Rainforest Alliance Certified™ for sustainable agriculture. This certification verifies that our tea is grown and harvested to meet rigorous environmental, social, and economic standards that conserve biodiversity.',ru:'',de:'',zh:''},
-        year:{en:'Certified since 2012',ru:'',de:'',zh:''} },
-      { id:4, order:4, icon:'', image:'',
-        name:{en:'ISO 22000 Food Safety',ru:'',de:'',zh:''},
-        desc:{en:'ISO 22000:2018 certified food safety management system. Covers the entire supply chain from primary production to final consumer, ensuring systematic hazard control at every stage.',ru:'',de:'',zh:''},
-        year:{en:'Certified since 2010',ru:'',de:'',zh:''} },
-      { id:5, order:5, icon:'', image:'',
-        name:{en:'HACCP Certification',ru:'',de:'',zh:''},
-        desc:{en:'Hazard Analysis and Critical Control Points (HACCP) certified. A systematic preventive approach to food safety that addresses physical, chemical, and biological hazards throughout production.',ru:'',de:'',zh:''},
-        year:{en:'Certified since 2009',ru:'',de:'',zh:''} },
-      { id:6, order:6, icon:'', image:'',
-        name:{en:'World Tea Expo Gold Award',ru:'',de:'',zh:''},
-        desc:{en:'The highest honor awarded at the 2026 World Tea Expo, recognizing our premium Maojian green tea for exceptional quality, flavor, and packaging. Selected from over 1,500 entries worldwide.',ru:'',de:'',zh:''},
-        year:{en:'Awarded 2026',ru:'',de:'',zh:''} },
-      { id:7, order:7, icon:'', image:'',
-        name:{en:'FSSC 22000 Food Safety',ru:'FSSC 22000 Пищевая безопасность',de:'FSSC 22000 Lebensmittelsicherheit',zh:'FSSC 22000 食品安全'},
-        desc:{en:'FSSC 22000 certified food safety management system. Covers the entire supply chain from primary production to final consumer, ensuring systematic hazard control and full compliance with global food safety standards.',ru:'Сертифицированная система менеджмента пищевой безопасности FSSC 22000. Охватывает всю цепочку поставок от первичного производства до конечного потребителя.',de:'FSSC 22000 zertifiziertes Lebensmittelsicherheits-Managementsystem. Deckt die gesamte Lieferkette ab.',zh:'FSSC 22000 食品安全管理体系认证，覆盖从初级生产到最终消费的全供应链。'},
-        year:{en:'Certified since 2018',ru:'Сертифицировано с 2018',de:'Zertifiziert seit 2018',zh:'自 2018 年获得认证'} }
+      { id:1,  order:1,  group:1, icon:'', image:'https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-IQNET%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%E4%BD%93%E7%B3%BB%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-20260512_%E7%AC%AC1%E9%A1%B5.jpg', images:['https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-IQNET%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%E4%BD%93%E7%B3%BB%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-20260512_%E7%AC%AC1%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-IQNET%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%E4%BD%93%E7%B3%BB%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-20260512_%E7%AC%AC2%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-IQNET%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%E4%BD%93%E7%B3%BB%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-20260512_%E7%AC%AC3%E9%A1%B5.jpg'], name:{en:'ISO',ru:'',de:'',zh:'ISO'},        sub:{en:'ISO 9001 Quality Management',zh:'ISO 9001 质量管理体系'} },
+      { id:2,  order:2,  group:1, icon:'', image:'https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-HACCP%E4%BD%93%E7%B3%BB%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-20260512_%E7%AC%AC1%E9%A1%B5.jpg', images:['https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-HACCP%E4%BD%93%E7%B3%BB%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-20260512_%E7%AC%AC1%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-HACCP%E4%BD%93%E7%B3%BB%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-20260512_%E7%AC%AC2%E9%A1%B5.jpg'], name:{en:'HACCP',ru:'',de:'',zh:'HACCP'},    sub:{en:'HACCP System Certification',zh:'HACCP 体系认证'} },
+      { id:3,  order:3,  group:1, icon:'', image:'https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-%E9%A3%9F%E5%93%81%E5%AE%89%E5%85%A8%E4%BD%93%E7%B3%BB%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-20260513_%E7%AC%AC1%E9%A1%B5.jpg', images:['https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-%E9%A3%9F%E5%93%81%E5%AE%89%E5%85%A8%E4%BD%93%E7%B3%BB%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-20260513_%E7%AC%AC1%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-%E9%A3%9F%E5%93%81%E5%AE%89%E5%85%A8%E4%BD%93%E7%B3%BB%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-20260513_%E7%AC%AC2%E9%A1%B5.jpg'], name:{en:'FSSC 22000',ru:'',de:'',zh:'FSSC 22000'}, sub:{en:'ISO 22000 / FSSC 22000',zh:'ISO 22000 / FSSC 22000 食品安全'} },
+      { id:4,  order:4,  group:2, icon:'', image:'https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-%E4%B8%AD%E5%9B%BD%E6%9C%89%E6%9C%BA%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2026_%E7%AC%AC1%E9%A1%B5.jpg', images:['https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-%E4%B8%AD%E5%9B%BD%E6%9C%89%E6%9C%BA%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2026_%E7%AC%AC1%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-%E4%B8%AD%E5%9B%BD%E6%9C%89%E6%9C%BA%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2026_%E7%AC%AC2%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-%E4%B8%AD%E5%9B%BD%E6%9C%89%E6%9C%BA%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2026_%E7%AC%AC3%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-%E4%B8%AD%E5%9B%BD%E6%9C%89%E6%9C%BA%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2026_%E7%AC%AC4%E9%A1%B5.jpg'], name:{en:'CN ORGANIC',ru:'',de:'',zh:'CN ORGANIC'}, sub:{en:'China Organic',zh:'中国有机'} },
+      { id:5,  order:5,  group:2, icon:'', image:'https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%B8%89%E6%AC%A1%E8%A1%A5%E5%85%85/Hunan%20Xiangfeng%202026%E5%B9%B4%E5%8A%A0%E5%B7%A5%E8%B4%B8%E6%98%93%E9%A1%B9%E7%9B%AE%E4%BE%8B%E8%A1%8C%E6%A3%80%E6%9F%A5EU%E8%AF%81%E4%B9%A6_%E7%AC%AC1%E9%A1%B5.jpg', images:['https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%B8%89%E6%AC%A1%E8%A1%A5%E5%85%85/Hunan%20Xiangfeng%202026%E5%B9%B4%E5%8A%A0%E5%B7%A5%E8%B4%B8%E6%98%93%E9%A1%B9%E7%9B%AE%E4%BE%8B%E8%A1%8C%E6%A3%80%E6%9F%A5EU%E8%AF%81%E4%B9%A6_%E7%AC%AC1%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%B8%89%E6%AC%A1%E8%A1%A5%E5%85%85/Hunan%20Xiangfeng%202026%E5%B9%B4%E5%8A%A0%E5%B7%A5%E8%B4%B8%E6%98%93%E9%A1%B9%E7%9B%AE%E4%BE%8B%E8%A1%8C%E6%A3%80%E6%9F%A5EU%E8%AF%81%E4%B9%A6_%E7%AC%AC2%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%B8%89%E6%AC%A1%E8%A1%A5%E5%85%85/Hunan%20Xiangfeng%202026%E5%B9%B4%E5%8A%A0%E5%B7%A5%E8%B4%B8%E6%98%93%E9%A1%B9%E7%9B%AE%E4%BE%8B%E8%A1%8C%E6%A3%80%E6%9F%A5EU%E8%AF%81%E4%B9%A6_%E7%AC%AC3%E9%A1%B5.jpg'], name:{en:'EU ORGANIC',ru:'',de:'',zh:'EU ORGANIC'}, sub:{en:'EU Organic',zh:'欧盟有机'} },
+      { id:6,  order:6,  group:2, icon:'', image:'https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-NATURLAND%E6%9C%89%E6%9C%BA%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2026_%E7%AC%AC1%E9%A1%B5.jpg', images:['https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-NATURLAND%E6%9C%89%E6%9C%BA%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2026_%E7%AC%AC1%E9%A1%B5.jpg'], name:{en:'NATURLAND',ru:'',de:'',zh:'NATURLAND'},   sub:{en:'German Private Standard',zh:'德国私有标准'} },
+      { id:7,  order:7,  group:2, icon:'', image:'https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%B8%89%E6%AC%A1%E8%A1%A5%E5%85%85/Hunan%20Xiangfeng%202026%E5%B9%B4%E5%8A%A0%E5%B7%A5%E8%B4%B8%E6%98%93%E9%A1%B9%E7%9B%AE%E4%BE%8B%E8%A1%8C%E6%A3%80%E6%9F%A5NOP%E8%AF%81%E4%B9%A6_%E7%AC%AC1%E9%A1%B5.jpg', images:['https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%B8%89%E6%AC%A1%E8%A1%A5%E5%85%85/Hunan%20Xiangfeng%202026%E5%B9%B4%E5%8A%A0%E5%B7%A5%E8%B4%B8%E6%98%93%E9%A1%B9%E7%9B%AE%E4%BE%8B%E8%A1%8C%E6%A3%80%E6%9F%A5NOP%E8%AF%81%E4%B9%A6_%E7%AC%AC1%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%B8%89%E6%AC%A1%E8%A1%A5%E5%85%85/Hunan%20Xiangfeng%202026%E5%B9%B4%E5%8A%A0%E5%B7%A5%E8%B4%B8%E6%98%93%E9%A1%B9%E7%9B%AE%E4%BE%8B%E8%A1%8C%E6%A3%80%E6%9F%A5NOP%E8%AF%81%E4%B9%A6_%E7%AC%AC2%E9%A1%B5.jpg'], name:{en:'US ORGANIC',ru:'',de:'',zh:'US ORGANIC'}, sub:{en:'US NOP',zh:'美国 NOP'} },
+      { id:8,  order:8,  group:2, icon:'', image:'https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-%E6%97%A5%E6%9C%ACJAS%E6%9C%89%E6%9C%BA%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2026_%E7%AC%AC1%E9%A1%B5.jpg', images:['https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-%E6%97%A5%E6%9C%ACJAS%E6%9C%89%E6%9C%BA%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2026_%E7%AC%AC1%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-%E6%97%A5%E6%9C%ACJAS%E6%9C%89%E6%9C%BA%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2026_%E7%AC%AC2%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E8%B4%B5%E5%B7%9E%E6%B9%98%E4%B8%B0-%E6%97%A5%E6%9C%ACJAS%E6%9C%89%E6%9C%BA%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2026_%E7%AC%AC1%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E8%B4%B5%E5%B7%9E%E6%B9%98%E4%B8%B0-%E6%97%A5%E6%9C%ACJAS%E6%9C%89%E6%9C%BA%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2026_%E7%AC%AC2%E9%A1%B5.jpg'], name:{en:'JAPAN ORGANIC',ru:'',de:'',zh:'JAPAN ORGANIC'}, sub:{en:'Japan JAS',zh:'日本 JAS'} },
+      { id:9,  order:9,  group:3, icon:'', image:'https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-%E9%9B%A8%E6%9E%97%E8%81%94%E7%9B%9F%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2026_%E7%AC%AC1%E9%A1%B5.jpg', images:['https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-%E9%9B%A8%E6%9E%97%E8%81%94%E7%9B%9F%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2026_%E7%AC%AC1%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-%E9%9B%A8%E6%9E%97%E8%81%94%E7%9B%9F%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2026_%E7%AC%AC2%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-%E9%9B%A8%E6%9E%97%E8%81%94%E7%9B%9F%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2026_%E7%AC%AC3%E9%A1%B5.jpg'], name:{en:'RAINFOREST ALLIANCE',ru:'',de:'',zh:'RAINFOREST ALLIANCE'}, sub:{en:'Rainforest Alliance',zh:'雨林联盟'} },
+      { id:10, order:10, group:3, icon:'', image:'https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-%E5%85%AC%E5%B9%B3%E8%B4%B8%E6%98%93FLO%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2023_%E7%AC%AC1%E9%A1%B5.jpg', images:['https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-%E5%85%AC%E5%B9%B3%E8%B4%B8%E6%98%93FLO%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2023_%E7%AC%AC1%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-%E5%85%AC%E5%B9%B3%E8%B4%B8%E6%98%93FLO%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2023_%E7%AC%AC2%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-%E5%85%AC%E5%B9%B3%E8%B4%B8%E6%98%93FLO%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2023_%E7%AC%AC3%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%A1%A5%E5%85%85/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-%E5%85%AC%E5%B9%B3%E8%B4%B8%E6%98%93FLO%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-2023_%E7%AC%AC4%E9%A1%B5.jpg'], name:{en:'FAIRTRADE',ru:'',de:'',zh:'FAIRTRADE'},   sub:{en:'Fairtrade',zh:'公平贸易'} },
+      { id:11, order:11, group:1, icon:'', image:'https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-IQNET%E7%8E%AF%E5%A2%83%E7%AE%A1%E7%90%86%E4%BD%93%E7%B3%BB%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-20260513_%E7%AC%AC1%E9%A1%B5.jpg', images:['https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-IQNET%E7%8E%AF%E5%A2%83%E7%AE%A1%E7%90%86%E4%BD%93%E7%B3%BB%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-20260513_%E7%AC%AC1%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-IQNET%E7%8E%AF%E5%A2%83%E7%AE%A1%E7%90%86%E4%BD%93%E7%B3%BB%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-20260513_%E7%AC%AC2%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0-IQNET%E7%8E%AF%E5%A2%83%E7%AE%A1%E7%90%86%E4%BD%93%E7%B3%BB%E8%AE%A4%E8%AF%81%E8%AF%81%E4%B9%A6-20260513_%E7%AC%AC3%E9%A1%B5.jpg'], name:{en:'ISO 14001',ru:'',de:'',zh:'ISO 14001'}, sub:{en:'Environmental Management System',zh:'环境管理体系'} },
+      { id:12, order:12, group:1, icon:'', image:'https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0%E8%8C%B6%E4%B8%9A%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%9B%BD%E9%99%85HALAL%E8%AF%81%E4%B9%A6_%E7%AC%AC1%E9%A1%B5.jpg', images:['https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0%E8%8C%B6%E4%B8%9A%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%9B%BD%E9%99%85HALAL%E8%AF%81%E4%B9%A6_%E7%AC%AC1%E9%A1%B5.jpg','https://video.aultras-tea.com/xiangfeng%E8%AE%A4%E8%AF%81%E5%9B%BE/%E6%B9%96%E5%8D%97%E6%B9%98%E4%B8%B0%E8%8C%B6%E4%B8%9A%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%9B%BD%E9%99%85HALAL%E8%AF%81%E4%B9%A6_%E7%AC%AC2%E9%A1%B5.jpg'], name:{en:'HALAL',ru:'',de:'',zh:'HALAL'}, sub:{en:'International Halal Certification',zh:'国际清真认证'} }
     ];
 
     var CERTS_DATA = [];
@@ -703,22 +724,100 @@
       var grid = document.getElementById('certsGrid');
       if (!grid) return;
       if (!list || !list.length) list = DEFAULT_CERTS;
+      var lang = (typeof XF_i18n !== 'undefined' && XF_i18n.getLang) ? XF_i18n.getLang() : 'en';
+      if (lang !== 'zh') lang = 'en';
       list = list.slice().sort(function(a, b) { return (a.order || 0) - (b.order || 0); });
-      grid.innerHTML = list.map(function(c) {
-        var iconHtml = c.icon
-          ? '<img src="' + __esc(c.icon) + '" alt="' + __esc(certField(c.name)) + '">'
-          : '<i class="fas fa-award"></i>';
-        var photoHtml = c.image ? '<div class="cert-badge-photo"><img src="' + __esc(c.image) + '" alt="' + __esc(certField(c.name)) + '"></div>' : '';
-        var year = certField(c.year);
-        var yearHtml = year ? '<div class="cert-badge-year">' + __esc(year) + '</div>' : '';
-        return '<div class="cert-badge-card">'
-          + '<div class="cert-badge-icon">' + iconHtml + '</div>'
-          + photoHtml
-          + '<h4>' + __esc(certField(c.name)) + '</h4>'
-          + '<p>' + __esc(certField(c.desc)) + '</p>'
-          + yearHtml
-          + '</div>';
-      }).join('');
+      var groups = [1, 2, 3];
+      var html = '';
+      groups.forEach(function(g) {
+        var items = list.filter(function(c) { return (c.group || 1) === g; });
+        if (!items.length) return;
+        var gt = GROUP_TITLES[g] ? (GROUP_TITLES[g][lang] || GROUP_TITLES[g].en) : '';
+        html += '<h3 class="cert-group-title">' + __esc(gt) + '</h3>';
+        html += '<div class="cert-group-grid">';
+        items.forEach(function(c) {
+          var iconHtml = c.icon
+            ? '<img src="' + __esc(c.icon) + '" alt="' + __esc(certField(c.name)) + '">'
+            : '<i class="fas fa-award"></i>';
+          // 证书图片：数据层 certificates[].image 有值时显示真实证书图（支持多页灯箱）
+          var pages = (c.images && c.images.length) ? c.images : (c.image ? [c.image] : []);
+          var photoHtml = '';
+          if (pages.length) {
+            var pageBadge = pages.length > 1
+              ? '<span class="cert-page-badge"><i class="fas fa-images"></i> ' + pages.length + ' 页</span>' : '';
+            photoHtml = '<div class="cert-badge-photo cert-photo-clickable" data-cert-pages=\"' + __esc(JSON.stringify(pages)) + '\" data-cert-title=\"' + __esc(certField(c.name)) + '\">'
+              + '<img src="' + __esc(pages[0]) + '" alt="' + __esc(certField(c.name)) + '" loading="lazy">'
+              + pageBadge
+              + '<span class="cert-view-hint"><i class="fas fa-search-plus"></i> 点击查看完整证书</span>'
+              + '</div>';
+          }
+          var sub = c.sub ? (c.sub[lang] || c.sub.en || '') : '';
+          html += '<div class="cert-badge-card cert-badge-numbered">'
+            + '<span class="cert-order-badge">' + (c.order || '') + '</span>'
+            + (pages.length ? photoHtml : '<div class="cert-badge-icon">' + iconHtml + '</div>')
+            + '<h4>' + __esc(certField(c.name)) + '</h4>'
+            + (pages.length ? '<p class="cert-sub">' + __esc(sub) + '</p>' : '<p class="cert-sub">' + __esc(sub) + '</p>')
+            + '</div>';
+        });
+        html += '</div>';
+      });
+      grid.innerHTML = html;
+      bindCertLightbox(grid);
+    }
+
+    /* ---------- Certificate multi-page lightbox ---------- */
+    var certLbPages = [], certLbIdx = 0, certLbTitle = '';
+    function bindCertLightbox(grid) {
+      grid.querySelectorAll('.cert-photo-clickable').forEach(function(el) {
+        el.addEventListener('click', function() {
+          var pages;
+          try { pages = JSON.parse(el.getAttribute('data-cert-pages') || '[]'); }
+          catch (e) { pages = []; }
+          if (!pages.length) return;
+          certOpenLightbox(pages, el.getAttribute('data-cert-title') || '');
+        });
+      });
+    }
+    function certOpenLightbox(pages, title) {
+      certLbPages = pages || []; certLbIdx = 0; certLbTitle = title || '';
+      var lb = document.getElementById('certLightbox');
+      if (!lb) return;
+      lb.classList.add('active');
+      document.body.style.overflow = 'hidden';
+      certLbRender();
+    }
+    function certCloseLightbox(e) {
+      if (e && e.target !== e.currentTarget) return;
+      var lb = document.getElementById('certLightbox');
+      if (lb) lb.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+    function certLbRender() {
+      var img = document.getElementById('certLbImg');
+      var cap = document.getElementById('certLbCaption');
+      var dots = document.getElementById('certLbDots');
+      var prev = document.getElementById('certLbPrev');
+      var next = document.getElementById('certLbNext');
+      if (img) img.src = certLbPages[certLbIdx] || '';
+      if (cap) cap.textContent = certLbTitle + (certLbPages.length > 1 ? '  ·  ' + (certLbIdx + 1) + ' / ' + certLbPages.length : '');
+      if (dots) {
+        var dh = '';
+        for (var i = 0; i < certLbPages.length; i++) {
+          dh += '<button class="lightbox-dot' + (i === certLbIdx ? ' active' : '') + '" data-idx="' + i + '" aria-label="Page ' + (i + 1) + '"></button>';
+        }
+        dots.innerHTML = certLbPages.length > 1 ? dh : '';
+        dots.querySelectorAll('.lightbox-dot').forEach(function(d) {
+          d.addEventListener('click', function() { certLbIdx = parseInt(d.getAttribute('data-idx'), 10); certLbRender(); });
+        });
+      }
+      var multi = certLbPages.length > 1;
+      if (prev) prev.style.display = multi ? 'flex' : 'none';
+      if (next) next.style.display = multi ? 'flex' : 'none';
+    }
+    function certLbNav(delta) {
+      if (certLbPages.length < 2) return;
+      certLbIdx = (certLbIdx + delta + certLbPages.length) % certLbPages.length;
+      certLbRender();
     }
 
     async function loadCerts() {
@@ -760,6 +859,8 @@
 
     /* ---------- Inquiry Popup ---------- */
     function openInquiry(productId) {
+  try { var _f = document.getElementById('contactFormCard'); if (_f) { _f.scrollIntoView({behavior:'smooth', block:'start'}); return; } window.location.href = 'contact.html#contactFormCard'; return; } catch(e) {}
+
   // Direct jump to the customer's email client (pre-filled inquiry).
   var email = INQUIRY_EMAIL;
   try {
@@ -932,10 +1033,16 @@
       }
     });
 
-    // Close inquiry on Escape key
+    // Close inquiry / certificate lightbox on Escape; arrow keys navigate certificate pages
     document.addEventListener('keydown', function(e) {
       if (e.key === 'Escape') {
         closeInquiry();
+        certCloseLightbox();
+      }
+      var lb = document.getElementById('certLightbox');
+      if (lb && lb.classList.contains('active')) {
+        if (e.key === 'ArrowLeft') certLbNav(-1);
+        if (e.key === 'ArrowRight') certLbNav(1);
       }
     });
     </script>

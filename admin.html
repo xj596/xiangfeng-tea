@@ -1231,6 +1231,46 @@ async function loadProductsJson() {
   }
 }
 
+
+// ===== 同步重建前端产品数据源（后台 products.json -> js/product-data.js） =====
+// 原理：product-data.js 由「静态产品数组 + 固定访问器」组成。
+// 后台改产品后，把最新 products.json 序列化为数组，拼回访问器部分，一并推送。
+async function syncProductDataJs() {
+  const path = `js/product-data.js`;
+  try {
+    // 读取当前线上版本，保留「数组之后的访问器代码」
+    const r = await githubApi(`/repos/${AUTH.owner}/${AUTH.repo}/contents/${path}?ref=${encodeURIComponent(AUTH.branch)}`);
+    const raw = decodeBase64Utf8(r.content);
+    const marker = 'const products = [';
+    const s = raw.indexOf(marker);
+    const e = raw.indexOf('\n  ];', s);
+    if (s < 0 || e < 0) throw new Error('product-data.js 结构异常，无法定位数组');
+    const suffix = raw.slice(e + 5); // 从 \n  ]; 之后到文件末尾
+    const header = raw.slice(0, raw.indexOf('const products = ['));
+    const arrText = JSON.stringify((PRODUCTS_DATA && PRODUCTS_DATA.products) || [], null, 2)
+      .split('\n').map(function(line, i){ return i === 0 ? '  const products = ' + line : '  ' + line; }).join('\n');
+    const newContent = header + arrText + suffix;
+    const body = {
+      message: 'Sync product-data.js from admin products edit',
+      content: toBase64(newContent),
+      branch: AUTH.branch,
+      sha: r.sha
+    };
+    await githubApi(`/repos/${AUTH.owner}/${AUTH.repo}/contents/${path}`, 'PUT', body);
+    showToast('前端产品数据 js/product-data.js 已同步更新。', 'success');
+  } catch (e2) {
+    showToast('products.json 已更新，但同步前端数据失败：' + e2.message + '（请手动同步或刷新后重试）', 'warning');
+  }
+}
+
+// Base64 -> UTF-8 字符串（GitHub Contents API content 为 base64）
+function decodeBase64Utf8(b64) {
+  const bin = atob(String(b64).replace(/\s/g, ''));
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new TextDecoder('utf-8').decode(bytes);
+}
+
 async function saveProductsJson() {
   if (PRODUCTS_READONLY) {
     showToast('当前为只读模式：GitHub 连接失败，无法保存产品。请检查 Token / 仓库 / 分支后刷新。', 'error');
@@ -1257,6 +1297,8 @@ async function saveProductsJson() {
     const res = await githubApi(`/repos/${AUTH.owner}/${AUTH.repo}/contents/products.json`, 'PUT', body);
     PRODUCTS_SHA = res.content.sha;
     showToast('已成功推送 products.json 到 GitHub！', 'success');
+    // 同步重建前端产品数据源 js/product-data.js（后台改动 -> 前端真正生效）
+    await syncProductDataJs();
   } catch (e) {
     showToast('保存失败：' + e.message, 'error');
   } finally {

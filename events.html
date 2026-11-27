@@ -210,13 +210,15 @@
   <div class="container">
     <div class="topbar-left">
       <a href="mailto:export@xiangfengtea.com" title="Email"><i class="fas fa-envelope"></i> export@xiangfengtea.com</a>
-      <a href="tel:+8673188000000" title="Phone"><i class="fas fa-phone-alt"></i> +86 731 8800 0000</a>
+      <a href="mailto:admin@aultrastea.com" title="Email (Guizhou Office)"><i class="fas fa-envelope"></i> admin@aultrastea.com</a>
+      <a href="tel:+8673184652476" title="Phone"><i class="fas fa-phone-alt"></i> +86 731 8465 2476</a>
+      <a href="https://wa.me/8613975899978" target="_blank" rel="noopener" title="WhatsApp"><i class="fab fa-whatsapp"></i> +86 139 7589 9978</a>
     </div>
     <div class="topbar-right">
       <a href="https://www.linkedin.com" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
       <a href="https://www.facebook.com" target="_blank" rel="noopener" title="Facebook"><i class="fab fa-facebook-f"></i></a>
       <a href="https://www.instagram.com" target="_blank" rel="noopener" title="Instagram"><i class="fab fa-instagram"></i></a>
-      <a href="https://wa.me/8613800000000" target="_blank" rel="noopener" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://wa.me/8613975899978" target="_blank" rel="noopener" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
       <span id="lang-selector"></span>
     </div>
   </div>
@@ -240,7 +242,7 @@
         <a href="index.html" class="nav-link" data-i18n="common.home">Home</a>
       </div>
       <div class="nav-item">
-        <a href="certs.html" class="nav-link" data-i18n="common.certsHonors">Certifications</a>
+        <a href="certs.html" class="nav-link" data-i18n="common.certsHonors">Certificates</a>
       </div>
       <div class="nav-item">
         <a href="about.html" class="nav-link" data-i18n="common.about">About Us</a>
@@ -505,7 +507,7 @@
           <a href="https://www.linkedin.com" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
           <a href="https://www.facebook.com" target="_blank" rel="noopener" title="Facebook"><i class="fab fa-facebook-f"></i></a>
           <a href="https://www.instagram.com" target="_blank" rel="noopener" title="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="https://wa.me/8613800000000" target="_blank" rel="noopener" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://wa.me/8613975899978" target="_blank" rel="noopener" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
         </div>
       </div>
       <div>
@@ -528,7 +530,7 @@
           <li><a href="products.html"><span data-i18n="common.products">Products</span></a></li>
           <li><a href="events.html"><span data-i18n="common.events">Exhibition Events</span></a></li>
           <li><a href="news.html"><span data-i18n="common.news">News</span></a></li>
-          <li><a href="certs.html"><span data-i18n="common.certsHonors">Certifications</span></a></li>
+          <li><a href="certs.html"><span data-i18n="common.certsHonors">Certificates</span></a></li>
           <li><a href="contact.html"><span data-i18n="common.contact">Contact</span></a></li>
         </ul>
       </div>
@@ -536,9 +538,10 @@
         <h4 class="footer-title" data-i18n="footer.contactTitle">Contact Us</h4>
         <ul class="footer-contact">
           <li><i class="fas fa-map-marker-alt"></i> <span>No.88 Tea Avenue, Changsha, Hunan, China 410000</span></li>
-          <li><i class="fas fa-phone-alt"></i> <span>+86 731 8800 0000</span></li>
+          <li><i class="fas fa-phone-alt"></i> <span>+86 731 8465 2476</span></li>
           <li><i class="fas fa-envelope"></i> <span>export@xiangfengtea.com</span></li>
-          <li><i class="fab fa-whatsapp"></i> <span>+86 138 0000 0000</span></li>
+          <li><i class="fas fa-envelope"></i> <span>admin@aultrastea.com</span></li>
+          <li><i class="fab fa-whatsapp"></i> <span><a href="https://wa.me/8613975899978" target="_blank" rel="noopener">+86 139 7589 9978</a></span></li>
         </ul>
       </div>
     </div>
@@ -667,6 +670,8 @@ function toggleMobileMenu() {
 
 /* ====== Inquiry Popup ====== */
 function openInquiry(productId) {
+  try { var _f = document.getElementById('contactFormCard'); if (_f) { _f.scrollIntoView({behavior:'smooth', block:'start'}); return; } window.location.href = 'contact.html#contactFormCard'; return; } catch(e) {}
+
   var overlay = document.getElementById('inquiryOverlay');
   var successDiv = document.getElementById('inquirySuccess');
   var form = document.getElementById('inquiryForm');
